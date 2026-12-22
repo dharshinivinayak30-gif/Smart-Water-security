@@ -1,0 +1,940 @@
+{
+  "project": "Smart Water Infrastructure Management System",
+  "version": "1.0.0",
+  "training_date_utc": "2026-12-22T05:30:01.453012+00:00",
+  "dataset_split": {
+    "train_rows": 600,
+    "train_runs": 60,
+    "val_rows": 200,
+    "val_runs": 20,
+    "test_rows": 200,
+    "test_runs": 20,
+    "train_leak_rows": 240
+  },
+  "input_features": [
+    "Flow_Rate_L_min",
+    "Pressure_bar",
+    "Vibration_g",
+    "Tank_Low_Switch",
+    "Flow_Rolling_Mean_L_min",
+    "Pressure_Rolling_Mean_bar",
+    "Vibration_Rolling_Std_g",
+    "Pressure_Change_bar"
+  ],
+  "excluded_columns": [
+    "Timestamp",
+    "Run_ID",
+    "Fault_Type",
+    "Risk_Level",
+    "Anomaly_Status",
+    "Leak_Status",
+    "Leak_Section",
+    "Source_Row_ID",
+    "Source_Sensor_ID",
+    "Data_Source"
+  ],
+  "rolling_window_size": 5,
+  "anomaly_threshold": 0.09850379448939317,
+  "library_versions": {
+    "python": "3.13.15",
+    "pandas": "3.0.5",
+    "numpy": "2.5.2",
+    "scikit-learn": "1.9.0",
+    "matplotlib": "3.11.1",
+    "seaborn": "0.13.2",
+    "joblib": "1.5.3",
+    "pyyaml": "6.0.3"
+  },
+  "data_quality": {
+    "initial_rows": 1000,
+    "missing_before": {},
+    "duplicates_found": 0,
+    "sensor_range_violations": {
+      "Flow_Rate_L_min": 0,
+      "Pressure_bar": 0,
+      "Vibration_g": 0,
+      "Tank_Low_Switch": 0
+    },
+    "leak_label_mismatches": 0,
+    "final_rows": 1000,
+    "missing_after": {}
+  },
+  "feature_formula_max_abs_diff": {
+    "Flow_Rolling_Mean_L_min": 0.005000000000000782,
+    "Pressure_Rolling_Mean_bar": 0.0005000000000000004,
+    "Vibration_Rolling_Std_g": 0.0005000000000000074,
+    "Pressure_Change_bar": 2.220446049250313e-16
+  },
+  "models": {
+    "anomaly_detector": {
+      "model_name": "anomaly_model.pkl",
+      "algorithm": "IsolationForest",
+      "training_date": "2026-12-22T05:30:01.453012+00:00",
+      "training_dataset_size": 120,
+      "input_features": [
+        "Flow_Rate_L_min",
+        "Pressure_bar",
+        "Vibration_g",
+        "Tank_Low_Switch",
+        "Flow_Rolling_Mean_L_min",
+        "Pressure_Rolling_Mean_bar",
+        "Vibration_Rolling_Std_g",
+        "Pressure_Change_bar"
+      ],
+      "target_classes": [
+        0,
+        1
+      ],
+      "hyperparameters": {
+        "n_estimators": 200,
+        "contamination": "auto",
+        "max_samples": "auto",
+        "random_state": 42,
+        "n_jobs": -1
+      },
+      "anomaly_threshold": 0.09850379448939317,
+      "calibration_info": {
+        "strategy": "max_f1_validation",
+        "val_f1_at_threshold": 0.9968652037617555,
+        "val_max_normal_score": 0.08660276348975371,
+        "val_min_abnormal_score": 0.03856809881623735,
+        "threshold": 0.09850379448939317
+      },
+      "training_time_sec": 0.17451330000767484,
+      "evaluation_metrics": {
+        "samples": 200,
+        "accuracy": 0.995,
+        "precision": 1.0,
+        "recall": 0.99375,
+        "f1_score": 0.9968652037617555,
+        "macro_precision": 0.9878048780487805,
+        "macro_recall": 0.996875,
+        "macro_f1": 0.9922597623747049,
+        "false_positive_rate": 0.0,
+        "false_negative_rate": 0.00625,
+        "labels": [
+          "0",
+          "1"
+        ],
+        "confusion_matrix": [
+          [
+            40,
+            0
+          ],
+          [
+            1,
+            159
+          ]
+        ],
+        "training_time_sec": 0.17451330000767484,
+        "prediction_time_sec": 0.013534899975638837,
+        "avg_prediction_time_ms": 0.06767449987819418,
+        "feature_importance": {},
+        "classification_report": {
+          "0": {
+            "precision": 0.975609756097561,
+            "recall": 1.0,
+            "f1-score": 0.9876543209876543,
+            "support": 40.0
+          },
+          "1": {
+            "precision": 1.0,
+            "recall": 0.99375,
+            "f1-score": 0.9968652037617555,
+            "support": 160.0
+          },
+          "accuracy": 0.995,
+          "macro avg": {
+            "precision": 0.9878048780487805,
+            "recall": 0.996875,
+            "f1-score": 0.9922597623747049,
+            "support": 200.0
+          },
+          "weighted avg": {
+            "precision": 0.9951219512195122,
+            "recall": 0.995,
+            "f1-score": 0.9950230272069353,
+            "support": 200.0
+          }
+        },
+        "classification_report_text": "              precision    recall  f1-score   support\n\n           0       0.98      1.00      0.99        40\n           1       1.00      0.99      1.00       160\n\n    accuracy                           0.99       200\n   macro avg       0.99      1.00      0.99       200\nweighted avg       1.00      0.99      1.00       200\n"
+      },
+      "validation_metrics": {
+        "samples": 200,
+        "accuracy": 0.995,
+        "precision": 1.0,
+        "recall": 0.99375,
+        "f1_score": 0.9968652037617555,
+        "macro_precision": 0.9878048780487805,
+        "macro_recall": 0.996875,
+        "macro_f1": 0.9922597623747049,
+        "false_positive_rate": 0.0,
+        "false_negative_rate": 0.00625,
+        "labels": [
+          "0",
+          "1"
+        ],
+        "confusion_matrix": [
+          [
+            40,
+            0
+          ],
+          [
+            1,
+            159
+          ]
+        ],
+        "training_time_sec": 0.17451330000767484,
+        "prediction_time_sec": 0.010816399997565895,
+        "avg_prediction_time_ms": 0.05408199998782948,
+        "feature_importance": {},
+        "classification_report": {
+          "0": {
+            "precision": 0.975609756097561,
+            "recall": 1.0,
+            "f1-score": 0.9876543209876543,
+            "support": 40.0
+          },
+          "1": {
+            "precision": 1.0,
+            "recall": 0.99375,
+            "f1-score": 0.9968652037617555,
+            "support": 160.0
+          },
+          "accuracy": 0.995,
+          "macro avg": {
+            "precision": 0.9878048780487805,
+            "recall": 0.996875,
+            "f1-score": 0.9922597623747049,
+            "support": 200.0
+          },
+          "weighted avg": {
+            "precision": 0.9951219512195122,
+            "recall": 0.995,
+            "f1-score": 0.9950230272069353,
+            "support": 200.0
+          }
+        },
+        "classification_report_text": "              precision    recall  f1-score   support\n\n           0       0.98      1.00      0.99        40\n           1       1.00      0.99      1.00       160\n\n    accuracy                           0.99       200\n   macro avg       0.99      1.00      0.99       200\nweighted avg       1.00      0.99      1.00       200\n"
+      }
+    },
+    "fault_classifier": {
+      "model_name": "fault_model.pkl",
+      "algorithm": "RandomForestClassifier",
+      "training_date": "2026-12-22T05:30:01.453012+00:00",
+      "training_dataset_size": 600,
+      "input_features": [
+        "Flow_Rate_L_min",
+        "Pressure_bar",
+        "Vibration_g",
+        "Tank_Low_Switch",
+        "Flow_Rolling_Mean_L_min",
+        "Pressure_Rolling_Mean_bar",
+        "Vibration_Rolling_Std_g",
+        "Pressure_Change_bar"
+      ],
+      "target_classes": [
+        "Blockage",
+        "Burst",
+        "Low Tank",
+        "Normal",
+        "Small Leak"
+      ],
+      "hyperparameters": {
+        "n_estimators": 400,
+        "random_state": 42,
+        "class_weight": "balanced",
+        "n_jobs": -1,
+        "min_samples_split": 5,
+        "min_samples_leaf": 2,
+        "max_features": "sqrt",
+        "max_depth": 5
+      },
+      "cv_best_macro_f1": 0.9982754372998276,
+      "training_time_sec": 11.201157100033015,
+      "feature_importance": {
+        "Pressure_Rolling_Mean_bar": 0.22058589500991757,
+        "Flow_Rolling_Mean_L_min": 0.20087805388045282,
+        "Pressure_bar": 0.19304995300662586,
+        "Flow_Rate_L_min": 0.17368027087435922,
+        "Vibration_g": 0.1224147605749699,
+        "Tank_Low_Switch": 0.08608309738418174,
+        "Vibration_Rolling_Std_g": 0.0016701740170035502,
+        "Pressure_Change_bar": 0.0016377952524893893
+      },
+      "evaluation_metrics": {
+        "samples": 200,
+        "accuracy": 0.95,
+        "precision": 0.96,
+        "recall": 0.95,
+        "f1_score": 0.949206349206349,
+        "macro_precision": 0.96,
+        "macro_recall": 0.95,
+        "macro_f1": 0.9492063492063492,
+        "false_positive_rate": 0.0125,
+        "false_negative_rate": 0.05,
+        "labels": [
+          "Normal",
+          "Small Leak",
+          "Burst",
+          "Blockage",
+          "Low Tank"
+        ],
+        "confusion_matrix": [
+          [
+            40,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            10,
+            30,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            40,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            40,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            40
+          ]
+        ],
+        "training_time_sec": 11.201157100033015,
+        "prediction_time_sec": 0.04651210003066808,
+        "avg_prediction_time_ms": 0.2325605001533404,
+        "feature_importance": {
+          "Pressure_Rolling_Mean_bar": 0.22058589500991757,
+          "Flow_Rolling_Mean_L_min": 0.20087805388045282,
+          "Pressure_bar": 0.19304995300662586,
+          "Flow_Rate_L_min": 0.17368027087435922,
+          "Vibration_g": 0.1224147605749699,
+          "Tank_Low_Switch": 0.08608309738418174,
+          "Vibration_Rolling_Std_g": 0.0016701740170035502,
+          "Pressure_Change_bar": 0.0016377952524893893
+        },
+        "classification_report": {
+          "Normal": {
+            "precision": 0.8,
+            "recall": 1.0,
+            "f1-score": 0.8888888888888888,
+            "support": 40.0
+          },
+          "Small Leak": {
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1-score": 0.8571428571428571,
+            "support": 40.0
+          },
+          "Burst": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 40.0
+          },
+          "Blockage": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 40.0
+          },
+          "Low Tank": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 40.0
+          },
+          "accuracy": 0.95,
+          "macro avg": {
+            "precision": 0.96,
+            "recall": 0.95,
+            "f1-score": 0.9492063492063492,
+            "support": 200.0
+          },
+          "weighted avg": {
+            "precision": 0.96,
+            "recall": 0.95,
+            "f1-score": 0.9492063492063493,
+            "support": 200.0
+          }
+        },
+        "classification_report_text": "              precision    recall  f1-score   support\n\n      Normal       0.80      1.00      0.89        40\n  Small Leak       1.00      0.75      0.86        40\n       Burst       1.00      1.00      1.00        40\n    Blockage       1.00      1.00      1.00        40\n    Low Tank       1.00      1.00      1.00        40\n\n    accuracy                           0.95       200\n   macro avg       0.96      0.95      0.95       200\nweighted avg       0.96      0.95      0.95       200\n"
+      },
+      "validation_metrics": {
+        "samples": 200,
+        "accuracy": 0.955,
+        "precision": 0.963265306122449,
+        "recall": 0.955,
+        "f1_score": 0.9544231682228201,
+        "macro_precision": 0.963265306122449,
+        "macro_recall": 0.9550000000000001,
+        "macro_f1": 0.9544231682228201,
+        "false_positive_rate": 0.01125,
+        "false_negative_rate": 0.045,
+        "labels": [
+          "Normal",
+          "Small Leak",
+          "Burst",
+          "Blockage",
+          "Low Tank"
+        ],
+        "confusion_matrix": [
+          [
+            40,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            9,
+            31,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            40,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            40,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            40
+          ]
+        ],
+        "training_time_sec": 11.201157100033015,
+        "prediction_time_sec": 0.05332329997327179,
+        "avg_prediction_time_ms": 0.26661649986635894,
+        "feature_importance": {
+          "Pressure_Rolling_Mean_bar": 0.22058589500991757,
+          "Flow_Rolling_Mean_L_min": 0.20087805388045282,
+          "Pressure_bar": 0.19304995300662586,
+          "Flow_Rate_L_min": 0.17368027087435922,
+          "Vibration_g": 0.1224147605749699,
+          "Tank_Low_Switch": 0.08608309738418174,
+          "Vibration_Rolling_Std_g": 0.0016701740170035502,
+          "Pressure_Change_bar": 0.0016377952524893893
+        },
+        "classification_report": {
+          "Normal": {
+            "precision": 0.8163265306122449,
+            "recall": 1.0,
+            "f1-score": 0.898876404494382,
+            "support": 40.0
+          },
+          "Small Leak": {
+            "precision": 1.0,
+            "recall": 0.775,
+            "f1-score": 0.8732394366197183,
+            "support": 40.0
+          },
+          "Burst": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 40.0
+          },
+          "Blockage": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 40.0
+          },
+          "Low Tank": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 40.0
+          },
+          "accuracy": 0.955,
+          "macro avg": {
+            "precision": 0.963265306122449,
+            "recall": 0.9550000000000001,
+            "f1-score": 0.9544231682228201,
+            "support": 200.0
+          },
+          "weighted avg": {
+            "precision": 0.963265306122449,
+            "recall": 0.955,
+            "f1-score": 0.9544231682228201,
+            "support": 200.0
+          }
+        },
+        "classification_report_text": "              precision    recall  f1-score   support\n\n      Normal       0.82      1.00      0.90        40\n  Small Leak       1.00      0.78      0.87        40\n       Burst       1.00      1.00      1.00        40\n    Blockage       1.00      1.00      1.00        40\n    Low Tank       1.00      1.00      1.00        40\n\n    accuracy                           0.95       200\n   macro avg       0.96      0.96      0.95       200\nweighted avg       0.96      0.95      0.95       200\n"
+      }
+    },
+    "risk_classifier": {
+      "model_name": "risk_model.pkl",
+      "algorithm": "RandomForestClassifier",
+      "training_date": "2026-12-22T05:30:01.453012+00:00",
+      "training_dataset_size": 600,
+      "input_features": [
+        "Flow_Rate_L_min",
+        "Pressure_bar",
+        "Vibration_g",
+        "Tank_Low_Switch",
+        "Flow_Rolling_Mean_L_min",
+        "Pressure_Rolling_Mean_bar",
+        "Vibration_Rolling_Std_g",
+        "Pressure_Change_bar"
+      ],
+      "target_classes": [
+        "High",
+        "Low",
+        "Medium",
+        "Normal"
+      ],
+      "hyperparameters": {
+        "n_estimators": 300,
+        "random_state": 42,
+        "class_weight": "balanced",
+        "n_jobs": -1,
+        "min_samples_split": 5,
+        "min_samples_leaf": 1,
+        "max_features": "sqrt",
+        "max_depth": 15
+      },
+      "cv_best_macro_f1": 0.9912864417719719,
+      "training_time_sec": 6.644341000006534,
+      "feature_importance": {
+        "Pressure_Rolling_Mean_bar": 0.2820034154335748,
+        "Pressure_bar": 0.23688898529454963,
+        "Flow_Rolling_Mean_L_min": 0.1747660517818802,
+        "Flow_Rate_L_min": 0.14015184949230858,
+        "Vibration_g": 0.13772402770257125,
+        "Tank_Low_Switch": 0.019815564099666488,
+        "Vibration_Rolling_Std_g": 0.005725619519183744,
+        "Pressure_Change_bar": 0.0029244866762653484
+      },
+      "evaluation_metrics": {
+        "samples": 200,
+        "accuracy": 0.95,
+        "precision": 0.96,
+        "recall": 0.95,
+        "f1_score": 0.9444444444444443,
+        "macro_precision": 0.95,
+        "macro_recall": 0.875,
+        "macro_f1": 0.8888888888888888,
+        "false_positive_rate": 0.015625,
+        "false_negative_rate": 0.125,
+        "labels": [
+          "Normal",
+          "Low",
+          "Medium",
+          "High"
+        ],
+        "confusion_matrix": [
+          [
+            40,
+            0,
+            0,
+            0
+          ],
+          [
+            10,
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            60,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            80
+          ]
+        ],
+        "training_time_sec": 6.644341000006534,
+        "prediction_time_sec": 0.037525099993217736,
+        "avg_prediction_time_ms": 0.18762549996608868,
+        "feature_importance": {
+          "Pressure_Rolling_Mean_bar": 0.2820034154335748,
+          "Pressure_bar": 0.23688898529454963,
+          "Flow_Rolling_Mean_L_min": 0.1747660517818802,
+          "Flow_Rate_L_min": 0.14015184949230858,
+          "Vibration_g": 0.13772402770257125,
+          "Tank_Low_Switch": 0.019815564099666488,
+          "Vibration_Rolling_Std_g": 0.005725619519183744,
+          "Pressure_Change_bar": 0.0029244866762653484
+        },
+        "classification_report": {
+          "Normal": {
+            "precision": 0.8,
+            "recall": 1.0,
+            "f1-score": 0.8888888888888888,
+            "support": 40.0
+          },
+          "Low": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1-score": 0.6666666666666666,
+            "support": 20.0
+          },
+          "Medium": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 60.0
+          },
+          "High": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 80.0
+          },
+          "accuracy": 0.95,
+          "macro avg": {
+            "precision": 0.95,
+            "recall": 0.875,
+            "f1-score": 0.8888888888888888,
+            "support": 200.0
+          },
+          "weighted avg": {
+            "precision": 0.96,
+            "recall": 0.95,
+            "f1-score": 0.9444444444444444,
+            "support": 200.0
+          }
+        },
+        "classification_report_text": "              precision    recall  f1-score   support\n\n      Normal       0.80      1.00      0.89        40\n         Low       1.00      0.50      0.67        20\n      Medium       1.00      1.00      1.00        60\n        High       1.00      1.00      1.00        80\n\n    accuracy                           0.95       200\n   macro avg       0.95      0.88      0.89       200\nweighted avg       0.96      0.95      0.94       200\n"
+      },
+      "validation_metrics": {
+        "samples": 200,
+        "accuracy": 0.92,
+        "precision": 0.9319220225403594,
+        "recall": 0.92,
+        "f1_score": 0.9074483875779512,
+        "macro_precision": 0.9279622296679866,
+        "macro_recall": 0.828125,
+        "macro_f1": 0.8357921331304757,
+        "false_positive_rate": 0.026562500000000003,
+        "false_negative_rate": 0.171875,
+        "labels": [
+          "Normal",
+          "Low",
+          "Medium",
+          "High"
+        ],
+        "confusion_matrix": [
+          [
+            40,
+            0,
+            0,
+            0
+          ],
+          [
+            9,
+            7,
+            4,
+            0
+          ],
+          [
+            0,
+            0,
+            60,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            77
+          ]
+        ],
+        "training_time_sec": 6.644341000006534,
+        "prediction_time_sec": 0.03844160004518926,
+        "avg_prediction_time_ms": 0.1922080002259463,
+        "feature_importance": {
+          "Pressure_Rolling_Mean_bar": 0.2820034154335748,
+          "Pressure_bar": 0.23688898529454963,
+          "Flow_Rolling_Mean_L_min": 0.1747660517818802,
+          "Flow_Rate_L_min": 0.14015184949230858,
+          "Vibration_g": 0.13772402770257125,
+          "Tank_Low_Switch": 0.019815564099666488,
+          "Vibration_Rolling_Std_g": 0.005725619519183744,
+          "Pressure_Change_bar": 0.0029244866762653484
+        },
+        "classification_report": {
+          "Normal": {
+            "precision": 0.8163265306122449,
+            "recall": 1.0,
+            "f1-score": 0.898876404494382,
+            "support": 40.0
+          },
+          "Low": {
+            "precision": 1.0,
+            "recall": 0.35,
+            "f1-score": 0.5185185185185185,
+            "support": 20.0
+          },
+          "Medium": {
+            "precision": 0.8955223880597015,
+            "recall": 1.0,
+            "f1-score": 0.9448818897637795,
+            "support": 60.0
+          },
+          "High": {
+            "precision": 1.0,
+            "recall": 0.9625,
+            "f1-score": 0.9808917197452229,
+            "support": 80.0
+          },
+          "accuracy": 0.92,
+          "macro avg": {
+            "precision": 0.9279622296679866,
+            "recall": 0.828125,
+            "f1-score": 0.8357921331304758,
+            "support": 200.0
+          },
+          "weighted avg": {
+            "precision": 0.9319220225403595,
+            "recall": 0.92,
+            "f1-score": 0.9074483875779512,
+            "support": 200.0
+          }
+        },
+        "classification_report_text": "              precision    recall  f1-score   support\n\n      Normal       0.82      1.00      0.90        40\n         Low       1.00      0.35      0.52        20\n      Medium       0.90      1.00      0.94        60\n        High       1.00      0.96      0.98        80\n\n    accuracy                           0.92       200\n   macro avg       0.93      0.83      0.84       200\nweighted avg       0.93      0.92      0.91       200\n"
+      }
+    },
+    "leak_localizer": {
+      "model_name": "location_model.pkl",
+      "algorithm": "RandomForestClassifier",
+      "training_date": "2026-12-22T05:30:01.453012+00:00",
+      "training_dataset_size": 240,
+      "input_features": [
+        "Flow_Rate_L_min",
+        "Pressure_bar",
+        "Vibration_g",
+        "Tank_Low_Switch",
+        "Flow_Rolling_Mean_L_min",
+        "Pressure_Rolling_Mean_bar",
+        "Vibration_Rolling_Std_g",
+        "Pressure_Change_bar"
+      ],
+      "target_classes": [
+        "Section A",
+        "Section B",
+        "Section C"
+      ],
+      "hyperparameters": {
+        "n_estimators": 300,
+        "random_state": 42,
+        "class_weight": "balanced",
+        "n_jobs": -1,
+        "min_samples_split": 10,
+        "min_samples_leaf": 1,
+        "max_features": 0.5,
+        "max_depth": 20
+      },
+      "cv_best_macro_f1": 0.6589196746655172,
+      "training_time_sec": 6.061738599964883,
+      "feature_importance": {
+        "Vibration_g": 0.4967905344700946,
+        "Pressure_Rolling_Mean_bar": 0.21688225881415435,
+        "Flow_Rolling_Mean_L_min": 0.14459219913001992,
+        "Pressure_bar": 0.06234166555985239,
+        "Flow_Rate_L_min": 0.045193071628723144,
+        "Vibration_Rolling_Std_g": 0.02784814066812928,
+        "Pressure_Change_bar": 0.006352129729026307,
+        "Tank_Low_Switch": 0.0
+      },
+      "evaluation_metrics": {
+        "samples": 80,
+        "accuracy": 0.775,
+        "precision": 0.7782312925170067,
+        "recall": 0.775,
+        "f1_score": 0.755421576687677,
+        "macro_precision": 0.779138321995465,
+        "macro_recall": 0.7166666666666667,
+        "macro_f1": 0.7225845741603484,
+        "false_positive_rate": 0.13055555555555556,
+        "false_negative_rate": 0.2833333333333333,
+        "labels": [
+          "Section A",
+          "Section B",
+          "Section C"
+        ],
+        "confusion_matrix": [
+          [
+            38,
+            2,
+            0
+          ],
+          [
+            2,
+            16,
+            2
+          ],
+          [
+            9,
+            3,
+            8
+          ]
+        ],
+        "training_time_sec": 6.061738599964883,
+        "prediction_time_sec": 0.04104390001157299,
+        "avg_prediction_time_ms": 0.5130487501446623,
+        "feature_importance": {
+          "Vibration_g": 0.4967905344700946,
+          "Pressure_Rolling_Mean_bar": 0.21688225881415435,
+          "Flow_Rolling_Mean_L_min": 0.14459219913001992,
+          "Pressure_bar": 0.06234166555985239,
+          "Flow_Rate_L_min": 0.045193071628723144,
+          "Vibration_Rolling_Std_g": 0.02784814066812928,
+          "Pressure_Change_bar": 0.006352129729026307,
+          "Tank_Low_Switch": 0.0
+        },
+        "classification_report": {
+          "Section A": {
+            "precision": 0.7755102040816326,
+            "recall": 0.95,
+            "f1-score": 0.8539325842696629,
+            "support": 40.0
+          },
+          "Section B": {
+            "precision": 0.7619047619047619,
+            "recall": 0.8,
+            "f1-score": 0.7804878048780488,
+            "support": 20.0
+          },
+          "Section C": {
+            "precision": 0.8,
+            "recall": 0.4,
+            "f1-score": 0.5333333333333333,
+            "support": 20.0
+          },
+          "accuracy": 0.775,
+          "macro avg": {
+            "precision": 0.779138321995465,
+            "recall": 0.7166666666666667,
+            "f1-score": 0.7225845741603484,
+            "support": 80.0
+          },
+          "weighted avg": {
+            "precision": 0.7782312925170067,
+            "recall": 0.775,
+            "f1-score": 0.755421576687677,
+            "support": 80.0
+          }
+        },
+        "classification_report_text": "              precision    recall  f1-score   support\n\n   Section A       0.78      0.95      0.85        40\n   Section B       0.76      0.80      0.78        20\n   Section C       0.80      0.40      0.53        20\n\n    accuracy                           0.78        80\n   macro avg       0.78      0.72      0.72        80\nweighted avg       0.78      0.78      0.76        80\n"
+      },
+      "validation_metrics": {
+        "samples": 80,
+        "accuracy": 0.675,
+        "precision": 0.8193108974358975,
+        "recall": 0.675,
+        "f1_score": 0.7051767676767676,
+        "macro_precision": 0.6955128205128206,
+        "macro_recall": 0.7527777777777778,
+        "macro_f1": 0.6537598204264871,
+        "false_positive_rate": 0.1369047619047619,
+        "false_negative_rate": 0.24722222222222223,
+        "labels": [
+          "Section A",
+          "Section B",
+          "Section C"
+        ],
+        "confusion_matrix": [
+          [
+            10,
+            0,
+            0
+          ],
+          [
+            10,
+            19,
+            1
+          ],
+          [
+            10,
+            5,
+            25
+          ]
+        ],
+        "training_time_sec": 6.061738599964883,
+        "prediction_time_sec": 0.02613680000649765,
+        "avg_prediction_time_ms": 0.32671000008122064,
+        "feature_importance": {
+          "Vibration_g": 0.4967905344700946,
+          "Pressure_Rolling_Mean_bar": 0.21688225881415435,
+          "Flow_Rolling_Mean_L_min": 0.14459219913001992,
+          "Pressure_bar": 0.06234166555985239,
+          "Flow_Rate_L_min": 0.045193071628723144,
+          "Vibration_Rolling_Std_g": 0.02784814066812928,
+          "Pressure_Change_bar": 0.006352129729026307,
+          "Tank_Low_Switch": 0.0
+        },
+        "classification_report": {
+          "Section A": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "f1-score": 0.5,
+            "support": 10.0
+          },
+          "Section B": {
+            "precision": 0.7916666666666666,
+            "recall": 0.6333333333333333,
+            "f1-score": 0.7037037037037037,
+            "support": 30.0
+          },
+          "Section C": {
+            "precision": 0.9615384615384616,
+            "recall": 0.625,
+            "f1-score": 0.7575757575757576,
+            "support": 40.0
+          },
+          "accuracy": 0.675,
+          "macro avg": {
+            "precision": 0.6955128205128206,
+            "recall": 0.7527777777777778,
+            "f1-score": 0.6537598204264871,
+            "support": 80.0
+          },
+          "weighted avg": {
+            "precision": 0.8193108974358975,
+            "recall": 0.675,
+            "f1-score": 0.7051767676767676,
+            "support": 80.0
+          }
+        },
+        "classification_report_text": "              precision    recall  f1-score   support\n\n   Section A       0.33      1.00      0.50        10\n   Section B       0.79      0.63      0.70        30\n   Section C       0.96      0.62      0.76        40\n\n    accuracy                           0.68        80\n   macro avg       0.70      0.75      0.65        80\nweighted avg       0.82      0.68      0.71        80\n"
+      }
+    }
+  }
+}

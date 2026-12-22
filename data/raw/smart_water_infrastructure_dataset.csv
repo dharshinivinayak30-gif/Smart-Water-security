@@ -1,0 +1,1001 @@
+Timestamp,Run_ID,Flow_Rate_L_min,Pressure_bar,Vibration_g,Tank_Low_Switch,Flow_Rolling_Mean_L_min,Pressure_Rolling_Mean_bar,Vibration_Rolling_Std_g,Pressure_Change_bar,Fault_Type,Risk_Level,Anomaly_Status,Leak_Status,Leak_Section,Source_Row_ID,Source_Sensor_ID,Data_Source
+2024-01-01 00:00:00,RUN001,6.53,0.82,0.057,0,6.53,0.82,0.0,0.0,Small Leak,Low,1,1,Section A,348,S001,Synthetic_Adapted
+2024-01-01 00:00:05,RUN001,6.69,0.739,0.1,0,6.61,0.779,0.022,-0.081,Small Leak,Low,1,1,Section A,180,S010,Synthetic_Adapted
+2024-01-01 00:00:10,RUN001,7.29,0.921,0.098,0,6.84,0.827,0.02,0.182,Small Leak,Low,1,1,Section A,397,S010,Synthetic_Adapted
+2024-01-01 00:00:15,RUN001,6.73,0.88,0.086,0,6.81,0.84,0.017,-0.041,Small Leak,Low,1,1,Section A,712,S003,Synthetic_Adapted
+2024-01-01 00:00:20,RUN001,7.11,0.93,0.063,0,6.87,0.858,0.018,0.05,Small Leak,Low,1,1,Section A,595,S007,Synthetic_Adapted
+2024-01-01 00:00:25,RUN001,6.3,0.808,0.041,0,6.82,0.856,0.023,-0.122,Small Leak,Low,1,1,Section A,591,S004,Synthetic_Adapted
+2024-01-01 00:00:30,RUN001,7.04,0.898,0.07,0,6.89,0.887,0.02,0.09,Small Leak,Low,1,1,Section A,1000,S003,Synthetic_Adapted
+2024-01-01 00:00:35,RUN001,6.56,0.866,0.114,0,6.75,0.876,0.024,-0.032,Small Leak,Low,1,1,Section A,663,S002,Synthetic_Adapted
+2024-01-01 00:00:40,RUN001,6.55,0.703,0.06,0,6.71,0.841,0.024,-0.163,Small Leak,Low,1,1,Section A,579,S001,Synthetic_Adapted
+2024-01-01 00:00:45,RUN001,6.84,0.881,0.066,0,6.66,0.831,0.024,0.178,Small Leak,Low,1,1,Section A,80,S009,Synthetic_Adapted
+2024-01-01 00:00:50,RUN002,2.4,0.413,0.137,1,2.4,0.413,0.0,0.0,Low Tank,High,1,0,None,483,S009,Synthetic_Adapted
+2024-01-01 00:00:55,RUN002,2.34,0.395,0.108,1,2.37,0.404,0.015,-0.018,Low Tank,High,1,0,None,273,S006,Synthetic_Adapted
+2024-01-01 00:01:00,RUN002,2.66,0.438,0.142,1,2.47,0.415,0.015,0.043,Low Tank,High,1,0,None,88,S003,Synthetic_Adapted
+2024-01-01 00:01:05,RUN002,2.65,0.394,0.145,1,2.51,0.41,0.015,-0.044,Low Tank,High,1,0,None,204,S002,Synthetic_Adapted
+2024-01-01 00:01:10,RUN002,1.92,0.286,0.15,1,2.39,0.385,0.015,-0.108,Low Tank,High,1,0,None,310,S010,Synthetic_Adapted
+2024-01-01 00:01:15,RUN002,2.26,0.338,0.142,1,2.37,0.37,0.015,0.052,Low Tank,High,1,0,None,407,S009,Synthetic_Adapted
+2024-01-01 00:01:20,RUN002,2.05,0.356,0.114,1,2.31,0.362,0.013,0.018,Low Tank,High,1,0,None,662,S003,Synthetic_Adapted
+2024-01-01 00:01:25,RUN002,2.71,0.311,0.136,1,2.32,0.337,0.013,-0.045,Low Tank,High,1,0,None,561,S002,Synthetic_Adapted
+2024-01-01 00:01:30,RUN002,2.49,0.266,0.1,1,2.29,0.311,0.019,-0.045,Low Tank,High,1,0,None,15,S001,Synthetic_Adapted
+2024-01-01 00:01:35,RUN002,2.59,0.372,0.161,1,2.42,0.329,0.021,0.106,Low Tank,High,1,0,None,573,S006,Synthetic_Adapted
+2024-01-01 00:01:40,RUN003,1.54,0.259,0.107,1,1.54,0.259,0.0,0.0,Low Tank,High,1,0,None,339,S004,Synthetic_Adapted
+2024-01-01 00:01:45,RUN003,2.46,0.358,0.136,1,2.0,0.308,0.015,0.099,Low Tank,High,1,0,None,762,S006,Synthetic_Adapted
+2024-01-01 00:01:50,RUN003,2.43,0.344,0.122,1,2.14,0.32,0.012,-0.014,Low Tank,High,1,0,None,352,S007,Synthetic_Adapted
+2024-01-01 00:01:55,RUN003,1.76,0.275,0.115,1,2.05,0.309,0.011,-0.069,Low Tank,High,1,0,None,506,S004,Synthetic_Adapted
+2024-01-01 00:02:00,RUN003,2.53,0.229,0.129,1,2.14,0.293,0.01,-0.046,Low Tank,High,1,0,None,779,S005,Synthetic_Adapted
+2024-01-01 00:02:05,RUN003,2.72,0.313,0.131,1,2.38,0.304,0.007,0.084,Low Tank,High,1,0,None,943,S008,Synthetic_Adapted
+2024-01-01 00:02:10,RUN003,2.88,0.348,0.102,1,2.46,0.302,0.011,0.035,Low Tank,High,1,0,None,233,S002,Synthetic_Adapted
+2024-01-01 00:02:15,RUN003,2.51,0.417,0.115,1,2.48,0.316,0.011,0.069,Low Tank,High,1,0,None,655,S002,Synthetic_Adapted
+2024-01-01 00:02:20,RUN003,2.51,0.42,0.13,1,2.63,0.345,0.011,0.003,Low Tank,High,1,0,None,472,S005,Synthetic_Adapted
+2024-01-01 00:02:25,RUN003,2.54,0.376,0.1,1,2.63,0.375,0.013,-0.044,Low Tank,High,1,0,None,171,S006,Synthetic_Adapted
+2024-01-01 00:02:30,RUN004,2.82,1.305,0.087,0,2.82,1.305,0.0,0.0,Blockage,Medium,1,0,None,197,S009,Synthetic_Adapted
+2024-01-01 00:02:35,RUN004,3.05,1.338,0.071,0,2.93,1.321,0.008,0.033,Blockage,Medium,1,0,None,612,S010,Synthetic_Adapted
+2024-01-01 00:02:40,RUN004,2.69,1.254,0.049,0,2.85,1.299,0.016,-0.084,Blockage,Medium,1,0,None,333,S001,Synthetic_Adapted
+2024-01-01 00:02:45,RUN004,2.95,1.211,0.044,0,2.88,1.277,0.017,-0.043,Blockage,Medium,1,0,None,368,S001,Synthetic_Adapted
+2024-01-01 00:02:50,RUN004,3.11,1.319,0.069,0,2.92,1.285,0.016,0.108,Blockage,Medium,1,0,None,632,S001,Synthetic_Adapted
+2024-01-01 00:02:55,RUN004,3.51,1.279,0.042,0,3.06,1.28,0.012,-0.04,Blockage,Medium,1,0,None,73,S004,Synthetic_Adapted
+2024-01-01 00:03:00,RUN004,3.04,1.36,0.025,0,3.06,1.285,0.014,0.081,Blockage,Medium,1,0,None,577,S003,Synthetic_Adapted
+2024-01-01 00:03:05,RUN004,2.74,1.258,0.084,0,3.07,1.285,0.021,-0.102,Blockage,Medium,1,0,None,645,S005,Synthetic_Adapted
+2024-01-01 00:03:10,RUN004,2.73,1.34,0.074,0,3.03,1.311,0.022,0.082,Blockage,Medium,1,0,None,871,S006,Synthetic_Adapted
+2024-01-01 00:03:15,RUN004,3.23,1.263,0.034,0,3.05,1.3,0.023,-0.077,Blockage,Medium,1,0,None,130,S007,Synthetic_Adapted
+2024-01-01 00:03:20,RUN005,8.8,0.688,0.418,0,8.8,0.688,0.0,0.0,Burst,High,1,1,Section C,351,S002,Synthetic_Adapted
+2024-01-01 00:03:25,RUN005,8.85,0.588,0.408,0,8.82,0.638,0.005,-0.1,Burst,High,1,1,Section C,639,S007,Synthetic_Adapted
+2024-01-01 00:03:30,RUN005,8.82,0.637,0.378,0,8.82,0.638,0.017,0.049,Burst,High,1,1,Section C,128,S006,Synthetic_Adapted
+2024-01-01 00:03:35,RUN005,8.77,0.65,0.369,0,8.81,0.641,0.02,0.013,Burst,High,1,1,Section C,184,S004,Synthetic_Adapted
+2024-01-01 00:03:40,RUN005,8.92,0.608,0.392,0,8.83,0.634,0.018,-0.042,Burst,High,1,1,Section C,461,S009,Synthetic_Adapted
+2024-01-01 00:03:45,RUN005,8.82,0.741,0.403,0,8.84,0.645,0.015,0.133,Burst,High,1,1,Section C,783,S010,Synthetic_Adapted
+2024-01-01 00:03:50,RUN005,9.25,0.608,0.385,0,8.92,0.649,0.012,-0.133,Burst,High,1,1,Section C,358,S008,Synthetic_Adapted
+2024-01-01 00:03:55,RUN005,8.86,0.677,0.392,0,8.92,0.657,0.011,0.069,Burst,High,1,1,Section C,150,S007,Synthetic_Adapted
+2024-01-01 00:04:00,RUN005,8.62,0.61,0.377,0,8.89,0.649,0.009,-0.067,Burst,High,1,1,Section C,336,S004,Synthetic_Adapted
+2024-01-01 00:04:05,RUN005,8.65,0.701,0.392,0,8.84,0.667,0.009,0.091,Burst,High,1,1,Section C,389,S007,Synthetic_Adapted
+2024-01-01 00:04:10,RUN006,3.29,1.299,0.078,0,3.29,1.299,0.0,0.0,Blockage,Medium,1,0,None,426,S009,Synthetic_Adapted
+2024-01-01 00:04:15,RUN006,3.22,1.263,0.066,0,3.25,1.281,0.006,-0.036,Blockage,Medium,1,0,None,231,S009,Synthetic_Adapted
+2024-01-01 00:04:20,RUN006,2.99,1.339,0.063,0,3.17,1.3,0.006,0.076,Blockage,Medium,1,0,None,355,S009,Synthetic_Adapted
+2024-01-01 00:04:25,RUN006,3.4,1.302,0.07,0,3.23,1.301,0.006,-0.037,Blockage,Medium,1,0,None,475,S008,Synthetic_Adapted
+2024-01-01 00:04:30,RUN006,2.78,1.346,0.034,0,3.14,1.31,0.015,0.044,Blockage,Medium,1,0,None,175,S005,Synthetic_Adapted
+2024-01-01 00:04:35,RUN006,3.23,1.257,0.066,0,3.12,1.301,0.013,-0.089,Blockage,Medium,1,0,None,108,S008,Synthetic_Adapted
+2024-01-01 00:04:40,RUN006,3.27,1.233,0.066,0,3.13,1.295,0.013,-0.024,Blockage,Medium,1,0,None,69,S005,Synthetic_Adapted
+2024-01-01 00:04:45,RUN006,2.82,1.28,0.075,0,3.1,1.284,0.014,0.047,Blockage,Medium,1,0,None,994,S002,Synthetic_Adapted
+2024-01-01 00:04:50,RUN006,2.54,1.355,0.053,0,2.93,1.294,0.014,0.075,Blockage,Medium,1,0,None,787,S008,Synthetic_Adapted
+2024-01-01 00:04:55,RUN006,3.01,1.28,0.072,0,2.97,1.281,0.008,-0.075,Blockage,Medium,1,0,None,399,S004,Synthetic_Adapted
+2024-01-01 00:05:00,RUN007,6.57,1.097,0.025,0,6.57,1.097,0.0,0.0,Normal,Normal,0,0,None,900,S004,Synthetic_Adapted
+2024-01-01 00:05:05,RUN007,6.85,0.994,0.044,0,6.71,1.046,0.009,-0.103,Normal,Normal,0,0,None,140,S001,Synthetic_Adapted
+2024-01-01 00:05:10,RUN007,6.21,1.009,0.033,0,6.54,1.033,0.008,0.015,Normal,Normal,0,0,None,888,S008,Synthetic_Adapted
+2024-01-01 00:05:15,RUN007,5.9,1.049,0.043,0,6.38,1.037,0.008,0.04,Normal,Normal,0,0,None,670,S005,Synthetic_Adapted
+2024-01-01 00:05:20,RUN007,5.74,1.045,0.014,0,6.25,1.039,0.011,-0.004,Normal,Normal,0,0,None,330,S007,Synthetic_Adapted
+2024-01-01 00:05:25,RUN007,6.56,0.993,0.018,0,6.25,1.018,0.012,-0.052,Normal,Normal,0,0,None,613,S006,Synthetic_Adapted
+2024-01-01 00:05:30,RUN007,5.79,1.075,0.005,0,6.04,1.034,0.014,0.082,Normal,Normal,0,0,None,110,S002,Synthetic_Adapted
+2024-01-01 00:05:35,RUN007,6.17,1.05,0.017,0,6.03,1.042,0.013,-0.025,Normal,Normal,0,0,None,505,S007,Synthetic_Adapted
+2024-01-01 00:05:40,RUN007,6.12,0.989,0.027,0,6.08,1.03,0.007,-0.061,Normal,Normal,0,0,None,109,S008,Synthetic_Adapted
+2024-01-01 00:05:45,RUN007,5.75,1.117,0.031,0,6.08,1.045,0.009,0.128,Normal,Normal,0,0,None,288,S010,Synthetic_Adapted
+2024-01-01 00:05:50,RUN008,9.15,0.474,0.369,0,9.15,0.474,0.0,0.0,Burst,High,1,1,Section B,49,S007,Synthetic_Adapted
+2024-01-01 00:05:55,RUN008,9.35,0.538,0.349,0,9.25,0.506,0.01,0.064,Burst,High,1,1,Section B,40,S008,Synthetic_Adapted
+2024-01-01 00:06:00,RUN008,8.84,0.496,0.373,0,9.11,0.503,0.01,-0.042,Burst,High,1,1,Section B,66,S002,Synthetic_Adapted
+2024-01-01 00:06:05,RUN008,8.59,0.546,0.362,0,8.98,0.514,0.009,0.05,Burst,High,1,1,Section B,854,S007,Synthetic_Adapted
+2024-01-01 00:06:10,RUN008,8.89,0.626,0.369,0,8.96,0.536,0.008,0.08,Burst,High,1,1,Section B,757,S003,Synthetic_Adapted
+2024-01-01 00:06:15,RUN008,9.27,0.497,0.335,0,8.99,0.541,0.014,-0.129,Burst,High,1,1,Section B,742,S006,Synthetic_Adapted
+2024-01-01 00:06:20,RUN008,9.16,0.473,0.357,0,8.95,0.528,0.013,-0.024,Burst,High,1,1,Section B,41,S005,Synthetic_Adapted
+2024-01-01 00:06:25,RUN008,9.19,0.506,0.378,0,9.02,0.53,0.014,0.033,Burst,High,1,1,Section B,370,S003,Synthetic_Adapted
+2024-01-01 00:06:30,RUN008,9.23,0.557,0.348,0,9.15,0.532,0.015,0.051,Burst,High,1,1,Section B,949,S009,Synthetic_Adapted
+2024-01-01 00:06:35,RUN008,8.84,0.462,0.389,0,9.14,0.499,0.02,-0.095,Burst,High,1,1,Section B,238,S010,Synthetic_Adapted
+2024-01-01 00:06:40,RUN009,5.78,0.983,0.027,0,5.78,0.983,0.0,0.0,Normal,Normal,0,0,None,163,S007,Synthetic_Adapted
+2024-01-01 00:06:45,RUN009,6.39,1.027,0.046,0,6.08,1.005,0.009,0.044,Normal,Normal,0,0,None,873,S008,Synthetic_Adapted
+2024-01-01 00:06:50,RUN009,6.32,1.031,0.042,0,6.16,1.014,0.008,0.004,Normal,Normal,0,0,None,123,S008,Synthetic_Adapted
+2024-01-01 00:06:55,RUN009,6.24,1.053,0.021,0,6.18,1.023,0.01,0.022,Normal,Normal,0,0,None,245,S007,Synthetic_Adapted
+2024-01-01 00:07:00,RUN009,6.22,1.043,0.036,0,6.19,1.027,0.009,-0.01,Normal,Normal,0,0,None,746,S006,Synthetic_Adapted
+2024-01-01 00:07:05,RUN009,5.98,1.137,0.025,0,6.23,1.058,0.01,0.094,Normal,Normal,0,0,None,895,S002,Synthetic_Adapted
+2024-01-01 00:07:10,RUN009,6.18,1.075,0.043,0,6.19,1.068,0.009,-0.062,Normal,Normal,0,0,None,91,S001,Synthetic_Adapted
+2024-01-01 00:07:15,RUN009,6.45,0.953,0.024,0,6.21,1.052,0.008,-0.122,Normal,Normal,0,0,None,724,S010,Synthetic_Adapted
+2024-01-01 00:07:20,RUN009,6.24,1.118,0.019,0,6.21,1.065,0.009,0.165,Normal,Normal,0,0,None,220,S001,Synthetic_Adapted
+2024-01-01 00:07:25,RUN009,5.75,1.057,0.008,0,6.12,1.068,0.011,-0.061,Normal,Normal,0,0,None,357,S009,Synthetic_Adapted
+2024-01-01 00:07:30,RUN010,7.8,0.773,0.216,0,7.8,0.773,0.0,0.0,Small Leak,Medium,1,1,Section B,784,S005,Synthetic_Adapted
+2024-01-01 00:07:35,RUN010,7.33,0.841,0.218,0,7.56,0.807,0.001,0.068,Small Leak,Medium,1,1,Section B,562,S004,Synthetic_Adapted
+2024-01-01 00:07:40,RUN010,7.96,0.87,0.194,0,7.7,0.828,0.011,0.029,Small Leak,Medium,1,1,Section B,966,S009,Synthetic_Adapted
+2024-01-01 00:07:45,RUN010,7.38,0.863,0.234,0,7.62,0.837,0.014,-0.007,Small Leak,Medium,1,1,Section B,250,S005,Synthetic_Adapted
+2024-01-01 00:07:50,RUN010,8.13,0.802,0.188,0,7.72,0.83,0.017,-0.061,Small Leak,Medium,1,1,Section B,836,S001,Synthetic_Adapted
+2024-01-01 00:07:55,RUN010,8.06,0.845,0.231,0,7.77,0.844,0.019,0.043,Small Leak,Medium,1,1,Section B,70,S001,Synthetic_Adapted
+2024-01-01 00:08:00,RUN010,7.33,0.865,0.245,0,7.77,0.849,0.023,0.02,Small Leak,Medium,1,1,Section B,954,S005,Synthetic_Adapted
+2024-01-01 00:08:05,RUN010,7.28,0.887,0.197,0,7.64,0.852,0.022,0.022,Small Leak,Medium,1,1,Section B,59,S005,Synthetic_Adapted
+2024-01-01 00:08:10,RUN010,7.05,0.901,0.212,0,7.57,0.86,0.021,0.014,Small Leak,Medium,1,1,Section B,81,S009,Synthetic_Adapted
+2024-01-01 00:08:15,RUN010,7.56,0.809,0.219,0,7.46,0.861,0.016,-0.092,Small Leak,Medium,1,1,Section B,274,S003,Synthetic_Adapted
+2024-01-01 00:08:20,RUN011,8.09,0.676,0.223,0,8.09,0.676,0.0,0.0,Small Leak,Medium,1,1,Section B,881,S001,Synthetic_Adapted
+2024-01-01 00:08:25,RUN011,7.82,0.78,0.193,0,7.96,0.728,0.015,0.104,Small Leak,Medium,1,1,Section B,177,S002,Synthetic_Adapted
+2024-01-01 00:08:30,RUN011,7.28,0.71,0.211,0,7.73,0.722,0.012,-0.07,Small Leak,Medium,1,1,Section B,790,S003,Synthetic_Adapted
+2024-01-01 00:08:35,RUN011,7.36,0.82,0.211,0,7.64,0.746,0.011,0.11,Small Leak,Medium,1,1,Section B,769,S002,Synthetic_Adapted
+2024-01-01 00:08:40,RUN011,8.21,0.69,0.206,0,7.75,0.735,0.01,-0.13,Small Leak,Medium,1,1,Section B,431,S009,Synthetic_Adapted
+2024-01-01 00:08:45,RUN011,7.75,0.833,0.203,0,7.68,0.767,0.007,0.143,Small Leak,Medium,1,1,Section B,570,S010,Synthetic_Adapted
+2024-01-01 00:08:50,RUN011,7.32,0.775,0.206,0,7.58,0.766,0.003,-0.058,Small Leak,Medium,1,1,Section B,918,S004,Synthetic_Adapted
+2024-01-01 00:08:55,RUN011,6.84,0.758,0.215,0,7.5,0.775,0.004,-0.017,Small Leak,Medium,1,1,Section B,567,S010,Synthetic_Adapted
+2024-01-01 00:09:00,RUN011,7.3,0.824,0.213,0,7.48,0.776,0.005,0.066,Small Leak,Medium,1,1,Section B,614,S006,Synthetic_Adapted
+2024-01-01 00:09:05,RUN011,7.04,0.729,0.203,0,7.25,0.784,0.005,-0.095,Small Leak,Medium,1,1,Section B,626,S008,Synthetic_Adapted
+2024-01-01 00:09:10,RUN012,9.17,0.43,0.326,0,9.17,0.43,0.0,0.0,Burst,High,1,1,Section A,256,S008,Synthetic_Adapted
+2024-01-01 00:09:15,RUN012,8.96,0.434,0.287,0,9.07,0.432,0.02,0.004,Burst,High,1,1,Section A,345,S002,Synthetic_Adapted
+2024-01-01 00:09:20,RUN012,8.75,0.436,0.349,0,8.96,0.433,0.026,0.002,Burst,High,1,1,Section A,141,S006,Synthetic_Adapted
+2024-01-01 00:09:25,RUN012,9.06,0.387,0.318,0,8.98,0.422,0.022,-0.049,Burst,High,1,1,Section A,580,S010,Synthetic_Adapted
+2024-01-01 00:09:30,RUN012,9.43,0.455,0.301,0,9.07,0.428,0.021,0.068,Burst,High,1,1,Section A,718,S004,Synthetic_Adapted
+2024-01-01 00:09:35,RUN012,9.0,0.402,0.339,0,9.04,0.423,0.023,-0.053,Burst,High,1,1,Section A,347,S008,Synthetic_Adapted
+2024-01-01 00:09:40,RUN012,9.49,0.447,0.297,0,9.15,0.425,0.02,0.045,Burst,High,1,1,Section A,11,S008,Synthetic_Adapted
+2024-01-01 00:09:45,RUN012,9.02,0.372,0.309,0,9.2,0.413,0.015,-0.075,Burst,High,1,1,Section A,121,S003,Synthetic_Adapted
+2024-01-01 00:09:50,RUN012,9.13,0.414,0.283,0,9.21,0.418,0.019,0.042,Burst,High,1,1,Section A,531,S001,Synthetic_Adapted
+2024-01-01 00:09:55,RUN012,9.05,0.411,0.327,0,9.14,0.409,0.02,-0.003,Burst,High,1,1,Section A,817,S001,Synthetic_Adapted
+2024-01-01 00:10:00,RUN013,3.14,1.322,0.072,0,3.14,1.322,0.0,0.0,Blockage,Medium,1,0,None,490,S003,Synthetic_Adapted
+2024-01-01 00:10:05,RUN013,3.22,1.373,0.035,0,3.18,1.348,0.018,0.051,Blockage,Medium,1,0,None,835,S005,Synthetic_Adapted
+2024-01-01 00:10:10,RUN013,3.63,1.374,0.038,0,3.33,1.356,0.017,0.001,Blockage,Medium,1,0,None,803,S005,Synthetic_Adapted
+2024-01-01 00:10:15,RUN013,3.44,1.289,0.034,0,3.36,1.34,0.016,-0.085,Blockage,Medium,1,0,None,940,S007,Synthetic_Adapted
+2024-01-01 00:10:20,RUN013,3.18,1.302,0.052,0,3.32,1.332,0.014,0.013,Blockage,Medium,1,0,None,377,S009,Synthetic_Adapted
+2024-01-01 00:10:25,RUN013,3.78,1.297,0.047,0,3.45,1.327,0.007,-0.005,Blockage,Medium,1,0,None,825,S007,Synthetic_Adapted
+2024-01-01 00:10:30,RUN013,3.05,1.387,0.047,0,3.42,1.33,0.007,0.09,Blockage,Medium,1,0,None,592,S004,Synthetic_Adapted
+2024-01-01 00:10:35,RUN013,3.44,1.278,0.055,0,3.38,1.311,0.007,-0.109,Blockage,Medium,1,0,None,892,S008,Synthetic_Adapted
+2024-01-01 00:10:40,RUN013,2.73,1.3,0.05,0,3.24,1.313,0.003,0.022,Blockage,Medium,1,0,None,185,S001,Synthetic_Adapted
+2024-01-01 00:10:45,RUN013,2.77,1.407,0.042,0,3.15,1.334,0.004,0.107,Blockage,Medium,1,0,None,897,S002,Synthetic_Adapted
+2024-01-01 00:10:50,RUN014,2.56,0.398,0.134,1,2.56,0.398,0.0,0.0,Low Tank,High,1,0,None,455,S005,Synthetic_Adapted
+2024-01-01 00:10:55,RUN014,1.89,0.308,0.159,1,2.23,0.353,0.012,-0.09,Low Tank,High,1,0,None,799,S009,Synthetic_Adapted
+2024-01-01 00:11:00,RUN014,2.37,0.424,0.111,1,2.27,0.377,0.02,0.116,Low Tank,High,1,0,None,137,S008,Synthetic_Adapted
+2024-01-01 00:11:05,RUN014,2.45,0.324,0.12,1,2.32,0.363,0.018,-0.1,Low Tank,High,1,0,None,144,S003,Synthetic_Adapted
+2024-01-01 00:11:10,RUN014,1.85,0.409,0.133,1,2.22,0.373,0.016,0.085,Low Tank,High,1,0,None,265,S008,Synthetic_Adapted
+2024-01-01 00:11:15,RUN014,2.68,0.409,0.141,1,2.25,0.375,0.017,0.0,Low Tank,High,1,0,None,569,S005,Synthetic_Adapted
+2024-01-01 00:11:20,RUN014,1.77,0.36,0.121,1,2.22,0.385,0.011,-0.049,Low Tank,High,1,0,None,796,S001,Synthetic_Adapted
+2024-01-01 00:11:25,RUN014,2.63,0.372,0.129,1,2.28,0.375,0.008,0.012,Low Tank,High,1,0,None,400,S010,Synthetic_Adapted
+2024-01-01 00:11:30,RUN014,2.73,0.312,0.12,1,2.33,0.372,0.008,-0.06,Low Tank,High,1,0,None,664,S005,Synthetic_Adapted
+2024-01-01 00:11:35,RUN014,2.27,0.392,0.114,1,2.42,0.369,0.009,0.08,Low Tank,High,1,0,None,234,S007,Synthetic_Adapted
+2024-01-01 00:11:40,RUN015,7.68,0.547,0.165,0,7.68,0.547,0.0,0.0,Small Leak,Medium,1,1,Section A,363,S007,Synthetic_Adapted
+2024-01-01 00:11:45,RUN015,7.51,0.644,0.154,0,7.59,0.596,0.006,0.097,Small Leak,Medium,1,1,Section A,194,S006,Synthetic_Adapted
+2024-01-01 00:11:50,RUN015,7.61,0.614,0.153,0,7.6,0.602,0.005,-0.03,Small Leak,Medium,1,1,Section A,708,S001,Synthetic_Adapted
+2024-01-01 00:11:55,RUN015,7.86,0.592,0.134,0,7.67,0.599,0.011,-0.022,Small Leak,Medium,1,1,Section A,398,S007,Synthetic_Adapted
+2024-01-01 00:12:00,RUN015,8.24,0.594,0.184,0,7.78,0.598,0.016,0.002,Small Leak,Medium,1,1,Section A,3,S002,Synthetic_Adapted
+2024-01-01 00:12:05,RUN015,7.84,0.647,0.17,0,7.81,0.618,0.017,0.053,Small Leak,Medium,1,1,Section A,83,S009,Synthetic_Adapted
+2024-01-01 00:12:10,RUN015,7.87,0.724,0.183,0,7.88,0.634,0.019,0.077,Small Leak,Medium,1,1,Section A,948,S005,Synthetic_Adapted
+2024-01-01 00:12:15,RUN015,7.88,0.654,0.158,0,7.94,0.642,0.019,-0.07,Small Leak,Medium,1,1,Section A,797,S006,Synthetic_Adapted
+2024-01-01 00:12:20,RUN015,7.99,0.666,0.153,0,7.96,0.657,0.013,0.012,Small Leak,Medium,1,1,Section A,514,S002,Synthetic_Adapted
+2024-01-01 00:12:25,RUN015,8.4,0.712,0.158,0,8.0,0.681,0.011,0.046,Small Leak,Medium,1,1,Section A,62,S007,Synthetic_Adapted
+2024-01-01 00:12:30,RUN016,6.0,1.014,0.029,0,6.0,1.014,0.0,0.0,Normal,Normal,0,0,None,782,S002,Synthetic_Adapted
+2024-01-01 00:12:35,RUN016,6.01,1.032,0.02,0,6.0,1.023,0.005,0.018,Normal,Normal,0,0,None,350,S001,Synthetic_Adapted
+2024-01-01 00:12:40,RUN016,6.74,1.114,0.032,0,6.25,1.053,0.005,0.082,Normal,Normal,0,0,None,248,S007,Synthetic_Adapted
+2024-01-01 00:12:45,RUN016,6.72,1.048,0.026,0,6.37,1.052,0.004,-0.066,Normal,Normal,0,0,None,853,S007,Synthetic_Adapted
+2024-01-01 00:12:50,RUN016,6.55,1.1,0.031,0,6.4,1.062,0.004,0.052,Normal,Normal,0,0,None,14,S005,Synthetic_Adapted
+2024-01-01 00:12:55,RUN016,6.21,1.046,0.036,0,6.45,1.068,0.006,-0.054,Normal,Normal,0,0,None,34,S007,Synthetic_Adapted
+2024-01-01 00:13:00,RUN016,6.16,1.095,0.012,0,6.48,1.081,0.008,0.049,Normal,Normal,0,0,None,922,S003,Synthetic_Adapted
+2024-01-01 00:13:05,RUN016,6.45,1.089,0.035,0,6.42,1.076,0.009,-0.006,Normal,Normal,0,0,None,477,S002,Synthetic_Adapted
+2024-01-01 00:13:10,RUN016,6.6,0.996,0.016,0,6.39,1.065,0.01,-0.093,Normal,Normal,0,0,None,30,S004,Synthetic_Adapted
+2024-01-01 00:13:15,RUN016,6.79,1.13,0.023,0,6.44,1.071,0.01,0.134,Normal,Normal,0,0,None,658,S001,Synthetic_Adapted
+2024-01-01 00:13:20,RUN017,6.19,0.773,0.055,0,6.19,0.773,0.0,0.0,Small Leak,Low,1,1,Section A,882,S007,Synthetic_Adapted
+2024-01-01 00:13:25,RUN017,6.79,0.822,0.082,0,6.49,0.797,0.014,0.049,Small Leak,Low,1,1,Section A,216,S008,Synthetic_Adapted
+2024-01-01 00:13:30,RUN017,6.53,0.875,0.073,0,6.5,0.823,0.011,0.053,Small Leak,Low,1,1,Section A,157,S010,Synthetic_Adapted
+2024-01-01 00:13:35,RUN017,6.08,0.78,0.06,0,6.4,0.812,0.011,-0.095,Small Leak,Low,1,1,Section A,181,S003,Synthetic_Adapted
+2024-01-01 00:13:40,RUN017,6.5,0.756,0.102,0,6.42,0.801,0.017,-0.024,Small Leak,Low,1,1,Section A,134,S008,Synthetic_Adapted
+2024-01-01 00:13:45,RUN017,6.94,0.876,0.096,0,6.57,0.822,0.015,0.12,Small Leak,Low,1,1,Section A,48,S004,Synthetic_Adapted
+2024-01-01 00:13:50,RUN017,6.87,0.785,0.073,0,6.58,0.814,0.016,-0.091,Small Leak,Low,1,1,Section A,479,S004,Synthetic_Adapted
+2024-01-01 00:13:55,RUN017,6.68,0.854,0.092,0,6.61,0.81,0.016,0.069,Small Leak,Low,1,1,Section A,744,S005,Synthetic_Adapted
+2024-01-01 00:14:00,RUN017,6.54,0.85,0.085,0,6.71,0.824,0.01,-0.004,Small Leak,Low,1,1,Section A,317,S009,Synthetic_Adapted
+2024-01-01 00:14:05,RUN017,6.59,0.829,0.084,0,6.72,0.839,0.008,-0.021,Small Leak,Low,1,1,Section A,440,S010,Synthetic_Adapted
+2024-01-01 00:14:10,RUN018,6.23,1.03,0.045,0,6.23,1.03,0.0,0.0,Normal,Normal,0,0,None,152,S008,Synthetic_Adapted
+2024-01-01 00:14:15,RUN018,5.33,1.003,0.052,0,5.78,1.016,0.003,-0.027,Normal,Normal,0,0,None,755,S005,Synthetic_Adapted
+2024-01-01 00:14:20,RUN018,5.44,1.004,0.034,0,5.67,1.012,0.007,0.001,Normal,Normal,0,0,None,188,S010,Synthetic_Adapted
+2024-01-01 00:14:25,RUN018,6.43,1.121,0.007,0,5.86,1.039,0.017,0.117,Normal,Normal,0,0,None,114,S006,Synthetic_Adapted
+2024-01-01 00:14:30,RUN018,5.51,1.012,0.025,0,5.79,1.034,0.016,-0.109,Normal,Normal,0,0,None,998,S002,Synthetic_Adapted
+2024-01-01 00:14:35,RUN018,6.02,1.028,0.05,0,5.75,1.034,0.017,0.016,Normal,Normal,0,0,None,44,S003,Synthetic_Adapted
+2024-01-01 00:14:40,RUN018,6.16,1.075,0.038,0,5.91,1.048,0.014,0.047,Normal,Normal,0,0,None,756,S002,Synthetic_Adapted
+2024-01-01 00:14:45,RUN018,6.01,1.021,0.007,0,6.03,1.051,0.017,-0.054,Normal,Normal,0,0,None,730,S001,Synthetic_Adapted
+2024-01-01 00:14:50,RUN018,5.29,1.018,0.051,0,5.8,1.031,0.017,-0.003,Normal,Normal,0,0,None,657,S004,Synthetic_Adapted
+2024-01-01 00:14:55,RUN018,5.91,1.13,0.064,0,5.88,1.054,0.019,0.112,Normal,Normal,0,0,None,546,S009,Synthetic_Adapted
+2024-01-01 00:15:00,RUN019,6.16,1.098,0.035,0,6.16,1.098,0.0,0.0,Normal,Normal,0,0,None,136,S008,Synthetic_Adapted
+2024-01-01 00:15:05,RUN019,6.83,1.031,0.029,0,6.5,1.065,0.003,-0.067,Normal,Normal,0,0,None,611,S008,Synthetic_Adapted
+2024-01-01 00:15:10,RUN019,6.8,1.096,0.018,0,6.6,1.075,0.007,0.065,Normal,Normal,0,0,None,341,S004,Synthetic_Adapted
+2024-01-01 00:15:15,RUN019,5.93,1.051,0.085,0,6.43,1.069,0.026,-0.045,Normal,Normal,0,0,None,955,S004,Synthetic_Adapted
+2024-01-01 00:15:20,RUN019,6.23,1.055,0.051,0,6.39,1.066,0.023,0.004,Normal,Normal,0,0,None,283,S002,Synthetic_Adapted
+2024-01-01 00:15:25,RUN019,6.48,1.144,0.032,0,6.45,1.075,0.024,0.089,Normal,Normal,0,0,None,457,S005,Synthetic_Adapted
+2024-01-01 00:15:30,RUN019,6.27,1.05,0.029,0,6.34,1.079,0.024,-0.094,Normal,Normal,0,0,None,493,S005,Synthetic_Adapted
+2024-01-01 00:15:35,RUN019,6.88,1.147,0.044,0,6.36,1.089,0.02,0.097,Normal,Normal,0,0,None,433,S009,Synthetic_Adapted
+2024-01-01 00:15:40,RUN019,6.5,1.048,0.057,0,6.47,1.089,0.011,-0.099,Normal,Normal,0,0,None,811,S008,Synthetic_Adapted
+2024-01-01 00:15:45,RUN019,6.73,1.068,0.022,0,6.57,1.091,0.012,0.02,Normal,Normal,0,0,None,656,S007,Synthetic_Adapted
+2024-01-01 00:15:50,RUN020,7.69,0.748,0.219,0,7.69,0.748,0.0,0.0,Small Leak,Medium,1,1,Section B,936,S003,Synthetic_Adapted
+2024-01-01 00:15:55,RUN020,7.88,0.856,0.197,0,7.79,0.802,0.011,0.108,Small Leak,Medium,1,1,Section B,541,S010,Synthetic_Adapted
+2024-01-01 00:16:00,RUN020,7.66,0.832,0.208,0,7.74,0.812,0.009,-0.024,Small Leak,Medium,1,1,Section B,463,S007,Synthetic_Adapted
+2024-01-01 00:16:05,RUN020,8.13,0.744,0.211,0,7.84,0.795,0.008,-0.088,Small Leak,Medium,1,1,Section B,794,S007,Synthetic_Adapted
+2024-01-01 00:16:10,RUN020,7.64,0.756,0.204,0,7.8,0.787,0.007,0.012,Small Leak,Medium,1,1,Section B,925,S010,Synthetic_Adapted
+2024-01-01 00:16:15,RUN020,7.75,0.826,0.2,0,7.81,0.803,0.005,0.07,Small Leak,Medium,1,1,Section B,973,S004,Synthetic_Adapted
+2024-01-01 00:16:20,RUN020,7.66,0.745,0.203,0,7.77,0.781,0.004,-0.081,Small Leak,Medium,1,1,Section B,237,S005,Synthetic_Adapted
+2024-01-01 00:16:25,RUN020,7.33,0.915,0.192,0,7.7,0.797,0.006,0.17,Small Leak,Medium,1,1,Section B,344,S002,Synthetic_Adapted
+2024-01-01 00:16:30,RUN020,7.18,0.784,0.192,0,7.51,0.805,0.005,-0.131,Small Leak,Medium,1,1,Section B,741,S004,Synthetic_Adapted
+2024-01-01 00:16:35,RUN020,7.06,0.782,0.193,0,7.4,0.81,0.005,-0.002,Small Leak,Medium,1,1,Section B,282,S002,Synthetic_Adapted
+2024-01-01 00:16:40,RUN021,1.86,0.379,0.123,1,1.86,0.379,0.0,0.0,Low Tank,High,1,0,None,492,S002,Synthetic_Adapted
+2024-01-01 00:16:45,RUN021,1.77,0.334,0.129,1,1.81,0.357,0.003,-0.045,Low Tank,High,1,0,None,498,S006,Synthetic_Adapted
+2024-01-01 00:16:50,RUN021,1.56,0.425,0.118,1,1.73,0.379,0.004,0.091,Low Tank,High,1,0,None,661,S008,Synthetic_Adapted
+2024-01-01 00:16:55,RUN021,2.2,0.257,0.143,1,1.85,0.349,0.009,-0.168,Low Tank,High,1,0,None,852,S004,Synthetic_Adapted
+2024-01-01 00:17:00,RUN021,1.97,0.362,0.128,1,1.87,0.351,0.008,0.105,Low Tank,High,1,0,None,369,S009,Synthetic_Adapted
+2024-01-01 00:17:05,RUN021,1.77,0.315,0.129,1,1.85,0.339,0.008,-0.047,Low Tank,High,1,0,None,115,S009,Synthetic_Adapted
+2024-01-01 00:17:10,RUN021,1.93,0.303,0.103,1,1.89,0.332,0.013,-0.012,Low Tank,High,1,0,None,419,S001,Synthetic_Adapted
+2024-01-01 00:17:15,RUN021,1.82,0.378,0.106,1,1.94,0.323,0.015,0.075,Low Tank,High,1,0,None,941,S009,Synthetic_Adapted
+2024-01-01 00:17:20,RUN021,2.22,0.37,0.099,1,1.94,0.346,0.013,-0.008,Low Tank,High,1,0,None,203,S001,Synthetic_Adapted
+2024-01-01 00:17:25,RUN021,1.99,0.36,0.14,1,1.95,0.345,0.016,-0.01,Low Tank,High,1,0,None,195,S003,Synthetic_Adapted
+2024-01-01 00:17:30,RUN022,2.08,0.39,0.135,1,2.08,0.39,0.0,0.0,Low Tank,High,1,0,None,814,S001,Synthetic_Adapted
+2024-01-01 00:17:35,RUN022,2.39,0.382,0.153,1,2.24,0.386,0.009,-0.008,Low Tank,High,1,0,None,851,S004,Synthetic_Adapted
+2024-01-01 00:17:40,RUN022,2.06,0.384,0.15,1,2.18,0.385,0.008,0.002,Low Tank,High,1,0,None,402,S003,Synthetic_Adapted
+2024-01-01 00:17:45,RUN022,1.95,0.35,0.126,1,2.12,0.377,0.011,-0.034,Low Tank,High,1,0,None,753,S009,Synthetic_Adapted
+2024-01-01 00:17:50,RUN022,2.17,0.368,0.117,1,2.13,0.375,0.014,0.018,Low Tank,High,1,0,None,970,S007,Synthetic_Adapted
+2024-01-01 00:17:55,RUN022,2.06,0.382,0.141,1,2.13,0.373,0.014,0.014,Low Tank,High,1,0,None,673,S005,Synthetic_Adapted
+2024-01-01 00:18:00,RUN022,2.08,0.33,0.147,1,2.06,0.363,0.013,-0.052,Low Tank,High,1,0,None,969,S001,Synthetic_Adapted
+2024-01-01 00:18:05,RUN022,2.3,0.411,0.093,1,2.11,0.368,0.019,0.081,Low Tank,High,1,0,None,829,S004,Synthetic_Adapted
+2024-01-01 00:18:10,RUN022,2.43,0.288,0.163,1,2.21,0.356,0.025,-0.123,Low Tank,High,1,0,None,313,S008,Synthetic_Adapted
+2024-01-01 00:18:15,RUN022,2.43,0.366,0.117,1,2.26,0.355,0.025,0.078,Low Tank,High,1,0,None,545,S001,Synthetic_Adapted
+2024-01-01 00:18:20,RUN023,9.35,0.599,0.405,0,9.35,0.599,0.0,0.0,Burst,High,1,1,Section C,518,S009,Synthetic_Adapted
+2024-01-01 00:18:25,RUN023,8.55,0.576,0.407,0,8.95,0.587,0.001,-0.023,Burst,High,1,1,Section C,654,S007,Synthetic_Adapted
+2024-01-01 00:18:30,RUN023,9.14,0.561,0.411,0,9.01,0.579,0.002,-0.015,Burst,High,1,1,Section C,511,S007,Synthetic_Adapted
+2024-01-01 00:18:35,RUN023,8.98,0.651,0.383,0,9.01,0.597,0.011,0.09,Burst,High,1,1,Section C,334,S009,Synthetic_Adapted
+2024-01-01 00:18:40,RUN023,9.11,0.446,0.399,0,9.03,0.567,0.01,-0.205,Burst,High,1,1,Section C,276,S003,Synthetic_Adapted
+2024-01-01 00:18:45,RUN023,8.94,0.547,0.412,0,8.94,0.556,0.011,0.101,Burst,High,1,1,Section C,906,S010,Synthetic_Adapted
+2024-01-01 00:18:50,RUN023,9.17,0.617,0.401,0,9.07,0.564,0.01,0.07,Burst,High,1,1,Section C,788,S007,Synthetic_Adapted
+2024-01-01 00:18:55,RUN023,9.29,0.575,0.43,0,9.1,0.567,0.016,-0.042,Burst,High,1,1,Section C,46,S010,Synthetic_Adapted
+2024-01-01 00:19:00,RUN023,9.26,0.628,0.43,0,9.15,0.563,0.013,0.053,Burst,High,1,1,Section C,35,S008,Synthetic_Adapted
+2024-01-01 00:19:05,RUN023,9.18,0.661,0.41,0,9.17,0.606,0.012,0.033,Burst,High,1,1,Section C,335,S006,Synthetic_Adapted
+2024-01-01 00:19:10,RUN024,3.22,1.215,0.065,0,3.22,1.215,0.0,0.0,Blockage,Medium,1,0,None,230,S005,Synthetic_Adapted
+2024-01-01 00:19:15,RUN024,3.6,1.206,0.055,0,3.41,1.211,0.005,-0.009,Blockage,Medium,1,0,None,82,S005,Synthetic_Adapted
+2024-01-01 00:19:20,RUN024,3.56,1.277,0.047,0,3.46,1.233,0.007,0.071,Blockage,Medium,1,0,None,950,S008,Synthetic_Adapted
+2024-01-01 00:19:25,RUN024,2.94,1.359,0.032,0,3.33,1.264,0.012,0.082,Blockage,Medium,1,0,None,634,S002,Synthetic_Adapted
+2024-01-01 00:19:30,RUN024,2.98,1.303,0.005,0,3.26,1.272,0.021,-0.056,Blockage,Medium,1,0,None,568,S009,Synthetic_Adapted
+2024-01-01 00:19:35,RUN024,3.71,1.332,0.083,0,3.36,1.295,0.026,0.029,Blockage,Medium,1,0,None,489,S004,Synthetic_Adapted
+2024-01-01 00:19:40,RUN024,2.81,1.243,0.032,0,3.2,1.303,0.025,-0.089,Blockage,Medium,1,0,None,745,S007,Synthetic_Adapted
+2024-01-01 00:19:45,RUN024,2.96,1.38,0.085,0,3.08,1.323,0.031,0.137,Blockage,Medium,1,0,None,394,S009,Synthetic_Adapted
+2024-01-01 00:19:50,RUN024,3.45,1.271,0.047,0,3.18,1.306,0.031,-0.109,Blockage,Medium,1,0,None,241,S008,Synthetic_Adapted
+2024-01-01 00:19:55,RUN024,3.15,1.255,0.067,0,3.22,1.296,0.021,-0.016,Blockage,Medium,1,0,None,338,S003,Synthetic_Adapted
+2024-01-01 00:20:00,RUN025,6.56,1.008,0.042,0,6.56,1.008,0.0,0.0,Normal,Normal,0,0,None,617,S007,Synthetic_Adapted
+2024-01-01 00:20:05,RUN025,5.47,1.041,0.069,0,6.01,1.024,0.014,0.033,Normal,Normal,0,0,None,485,S001,Synthetic_Adapted
+2024-01-01 00:20:10,RUN025,6.34,1.123,0.059,0,6.12,1.057,0.011,0.082,Normal,Normal,0,0,None,295,S004,Synthetic_Adapted
+2024-01-01 00:20:15,RUN025,5.65,1.146,0.016,0,6.0,1.079,0.02,0.023,Normal,Normal,0,0,None,301,S005,Synthetic_Adapted
+2024-01-01 00:20:20,RUN025,6.04,1.066,0.012,0,6.01,1.077,0.023,-0.08,Normal,Normal,0,0,None,417,S005,Synthetic_Adapted
+2024-01-01 00:20:25,RUN025,5.75,1.016,0.028,0,5.85,1.078,0.023,-0.05,Normal,Normal,0,0,None,773,S008,Synthetic_Adapted
+2024-01-01 00:20:30,RUN025,5.83,0.955,0.046,0,5.92,1.061,0.018,-0.061,Normal,Normal,0,0,None,659,S005,Synthetic_Adapted
+2024-01-01 00:20:35,RUN025,6.24,0.993,0.023,0,5.9,1.035,0.012,0.038,Normal,Normal,0,0,None,132,S001,Synthetic_Adapted
+2024-01-01 00:20:40,RUN025,5.74,1.031,0.039,0,5.92,1.012,0.012,0.038,Normal,Normal,0,0,None,39,S003,Synthetic_Adapted
+2024-01-01 00:20:45,RUN025,5.17,1.046,0.013,0,5.75,1.008,0.012,0.015,Normal,Normal,0,0,None,600,S002,Synthetic_Adapted
+2024-01-01 00:20:50,RUN026,2.05,0.367,0.126,1,2.05,0.367,0.0,0.0,Low Tank,High,1,0,None,388,S004,Synthetic_Adapted
+2024-01-01 00:20:55,RUN026,2.17,0.428,0.108,1,2.11,0.397,0.009,0.061,Low Tank,High,1,0,None,164,S002,Synthetic_Adapted
+2024-01-01 00:21:00,RUN026,2.37,0.382,0.133,1,2.2,0.392,0.011,-0.046,Low Tank,High,1,0,None,826,S009,Synthetic_Adapted
+2024-01-01 00:21:05,RUN026,2.51,0.264,0.13,1,2.27,0.36,0.01,-0.118,Low Tank,High,1,0,None,381,S009,Synthetic_Adapted
+2024-01-01 00:21:10,RUN026,1.29,0.407,0.112,1,2.08,0.37,0.01,0.143,Low Tank,High,1,0,None,392,S006,Synthetic_Adapted
+2024-01-01 00:21:15,RUN026,1.8,0.336,0.142,1,2.03,0.363,0.013,-0.071,Low Tank,High,1,0,None,914,S007,Synthetic_Adapted
+2024-01-01 00:21:20,RUN026,2.1,0.341,0.112,1,2.01,0.346,0.012,0.005,Low Tank,High,1,0,None,739,S005,Synthetic_Adapted
+2024-01-01 00:21:25,RUN026,2.3,0.304,0.144,1,2.0,0.33,0.014,-0.037,Low Tank,High,1,0,None,366,S009,Synthetic_Adapted
+2024-01-01 00:21:30,RUN026,1.77,0.396,0.148,1,1.85,0.357,0.016,0.092,Low Tank,High,1,0,None,71,S009,Synthetic_Adapted
+2024-01-01 00:21:35,RUN026,2.18,0.332,0.124,1,2.03,0.342,0.014,-0.064,Low Tank,High,1,0,None,205,S007,Synthetic_Adapted
+2024-01-01 00:21:40,RUN027,6.4,0.893,0.084,0,6.4,0.893,0.0,0.0,Small Leak,Low,1,1,Section A,920,S007,Synthetic_Adapted
+2024-01-01 00:21:45,RUN027,7.25,0.834,0.075,0,6.83,0.863,0.005,-0.059,Small Leak,Low,1,1,Section A,196,S006,Synthetic_Adapted
+2024-01-01 00:21:50,RUN027,7.29,0.842,0.073,0,6.98,0.856,0.005,0.008,Small Leak,Low,1,1,Section A,226,S003,Synthetic_Adapted
+2024-01-01 00:21:55,RUN027,7.04,0.866,0.09,0,7.0,0.859,0.007,0.024,Small Leak,Low,1,1,Section A,684,S004,Synthetic_Adapted
+2024-01-01 00:22:00,RUN027,7.1,0.817,0.085,0,7.02,0.85,0.006,-0.049,Small Leak,Low,1,1,Section A,51,S006,Synthetic_Adapted
+2024-01-01 00:22:05,RUN027,6.84,0.776,0.052,0,7.1,0.827,0.013,-0.041,Small Leak,Low,1,1,Section A,423,S006,Synthetic_Adapted
+2024-01-01 00:22:10,RUN027,6.98,0.789,0.089,0,7.05,0.818,0.014,0.013,Small Leak,Low,1,1,Section A,807,S002,Synthetic_Adapted
+2024-01-01 00:22:15,RUN027,7.27,0.847,0.099,0,7.05,0.819,0.016,0.058,Small Leak,Low,1,1,Section A,910,S002,Synthetic_Adapted
+2024-01-01 00:22:20,RUN027,6.6,0.896,0.101,0,6.96,0.825,0.018,0.049,Small Leak,Low,1,1,Section A,104,S002,Synthetic_Adapted
+2024-01-01 00:22:25,RUN027,7.36,0.846,0.092,0,7.01,0.831,0.018,-0.05,Small Leak,Low,1,1,Section A,126,S003,Synthetic_Adapted
+2024-01-01 00:22:30,RUN028,9.08,0.539,0.301,0,9.08,0.539,0.0,0.0,Burst,High,1,1,Section A,249,S008,Synthetic_Adapted
+2024-01-01 00:22:35,RUN028,8.98,0.47,0.303,0,9.03,0.504,0.001,-0.069,Burst,High,1,1,Section A,143,S006,Synthetic_Adapted
+2024-01-01 00:22:40,RUN028,9.27,0.46,0.35,0,9.11,0.49,0.023,-0.01,Burst,High,1,1,Section A,161,S004,Synthetic_Adapted
+2024-01-01 00:22:45,RUN028,9.13,0.45,0.345,0,9.12,0.48,0.023,-0.01,Burst,High,1,1,Section A,321,S006,Synthetic_Adapted
+2024-01-01 00:22:50,RUN028,8.72,0.414,0.291,0,9.04,0.467,0.024,-0.036,Burst,High,1,1,Section A,328,S008,Synthetic_Adapted
+2024-01-01 00:22:55,RUN028,8.76,0.471,0.321,0,8.97,0.453,0.023,0.057,Burst,High,1,1,Section A,869,S004,Synthetic_Adapted
+2024-01-01 00:23:00,RUN028,9.23,0.404,0.302,0,9.02,0.44,0.023,-0.067,Burst,High,1,1,Section A,850,S002,Synthetic_Adapted
+2024-01-01 00:23:05,RUN028,8.77,0.565,0.336,0,8.92,0.461,0.02,0.161,Burst,High,1,1,Section A,907,S008,Synthetic_Adapted
+2024-01-01 00:23:10,RUN028,8.75,0.446,0.357,0,8.85,0.46,0.024,-0.119,Burst,High,1,1,Section A,818,S007,Synthetic_Adapted
+2024-01-01 00:23:15,RUN028,9.43,0.427,0.356,0,8.99,0.463,0.021,-0.019,Burst,High,1,1,Section A,974,S010,Synthetic_Adapted
+2024-01-01 00:23:20,RUN029,7.71,0.771,0.196,0,7.71,0.771,0.0,0.0,Small Leak,Medium,1,1,Section A,68,S003,Synthetic_Adapted
+2024-01-01 00:23:25,RUN029,7.3,0.722,0.143,0,7.5,0.746,0.027,-0.049,Small Leak,Medium,1,1,Section A,384,S005,Synthetic_Adapted
+2024-01-01 00:23:30,RUN029,7.78,0.685,0.184,0,7.6,0.726,0.023,-0.037,Small Leak,Medium,1,1,Section A,636,S006,Synthetic_Adapted
+2024-01-01 00:23:35,RUN029,7.15,0.699,0.179,0,7.49,0.719,0.02,0.014,Small Leak,Medium,1,1,Section A,534,S010,Synthetic_Adapted
+2024-01-01 00:23:40,RUN029,7.79,0.635,0.17,0,7.55,0.702,0.018,-0.064,Small Leak,Medium,1,1,Section A,278,S009,Synthetic_Adapted
+2024-01-01 00:23:45,RUN029,8.02,0.662,0.16,0,7.61,0.681,0.015,0.027,Small Leak,Medium,1,1,Section A,978,S003,Synthetic_Adapted
+2024-01-01 00:23:50,RUN029,7.51,0.572,0.165,0,7.65,0.651,0.009,-0.09,Small Leak,Medium,1,1,Section A,992,S010,Synthetic_Adapted
+2024-01-01 00:23:55,RUN029,7.93,0.674,0.198,0,7.68,0.648,0.013,0.102,Small Leak,Medium,1,1,Section A,905,S002,Synthetic_Adapted
+2024-01-01 00:24:00,RUN029,7.89,0.72,0.159,0,7.83,0.653,0.014,0.046,Small Leak,Medium,1,1,Section A,167,S007,Synthetic_Adapted
+2024-01-01 00:24:05,RUN029,7.89,0.729,0.162,0,7.85,0.671,0.015,0.009,Small Leak,Medium,1,1,Section A,193,S002,Synthetic_Adapted
+2024-01-01 00:24:10,RUN030,3.13,1.281,0.056,0,3.13,1.281,0.0,0.0,Blockage,Medium,1,0,None,107,S001,Synthetic_Adapted
+2024-01-01 00:24:15,RUN030,2.87,1.282,0.047,0,3.0,1.281,0.005,0.001,Blockage,Medium,1,0,None,58,S009,Synthetic_Adapted
+2024-01-01 00:24:20,RUN030,3.12,1.291,0.061,0,3.04,1.285,0.006,0.009,Blockage,Medium,1,0,None,305,S002,Synthetic_Adapted
+2024-01-01 00:24:25,RUN030,3.69,1.282,0.045,0,3.2,1.284,0.007,-0.009,Blockage,Medium,1,0,None,648,S009,Synthetic_Adapted
+2024-01-01 00:24:30,RUN030,3.37,1.352,0.046,0,3.24,1.298,0.006,0.07,Blockage,Medium,1,0,None,93,S005,Synthetic_Adapted
+2024-01-01 00:24:35,RUN030,3.62,1.327,0.071,0,3.33,1.307,0.01,-0.025,Blockage,Medium,1,0,None,909,S009,Synthetic_Adapted
+2024-01-01 00:24:40,RUN030,3.22,1.371,0.088,0,3.4,1.325,0.016,0.044,Blockage,Medium,1,0,None,65,S003,Synthetic_Adapted
+2024-01-01 00:24:45,RUN030,3.75,1.284,0.055,0,3.53,1.323,0.016,-0.087,Blockage,Medium,1,0,None,445,S009,Synthetic_Adapted
+2024-01-01 00:24:50,RUN030,3.57,1.385,0.04,0,3.51,1.344,0.017,0.101,Blockage,Medium,1,0,None,367,S003,Synthetic_Adapted
+2024-01-01 00:24:55,RUN030,3.62,1.291,0.041,0,3.56,1.332,0.018,-0.094,Blockage,Medium,1,0,None,732,S003,Synthetic_Adapted
+2024-01-01 00:25:00,RUN031,2.45,0.42,0.13,1,2.45,0.42,0.0,0.0,Low Tank,High,1,0,None,785,S008,Synthetic_Adapted
+2024-01-01 00:25:05,RUN031,2.86,0.342,0.131,1,2.66,0.381,0.001,-0.078,Low Tank,High,1,0,None,599,S003,Synthetic_Adapted
+2024-01-01 00:25:10,RUN031,2.38,0.425,0.108,1,2.56,0.396,0.011,0.083,Low Tank,High,1,0,None,685,S006,Synthetic_Adapted
+2024-01-01 00:25:15,RUN031,2.22,0.282,0.163,1,2.48,0.367,0.02,-0.143,Low Tank,High,1,0,None,103,S004,Synthetic_Adapted
+2024-01-01 00:25:20,RUN031,1.98,0.404,0.126,1,2.38,0.375,0.018,0.122,Low Tank,High,1,0,None,643,S005,Synthetic_Adapted
+2024-01-01 00:25:25,RUN031,2.12,0.342,0.105,1,2.31,0.359,0.021,-0.062,Low Tank,High,1,0,None,733,S003,Synthetic_Adapted
+2024-01-01 00:25:30,RUN031,1.8,0.287,0.106,1,2.1,0.348,0.022,-0.055,Low Tank,High,1,0,None,804,S003,Synthetic_Adapted
+2024-01-01 00:25:35,RUN031,1.78,0.294,0.112,1,1.98,0.322,0.022,0.007,Low Tank,High,1,0,None,146,S004,Synthetic_Adapted
+2024-01-01 00:25:40,RUN031,2.48,0.454,0.096,1,2.03,0.356,0.01,0.16,Low Tank,High,1,0,None,142,S004,Synthetic_Adapted
+2024-01-01 00:25:45,RUN031,2.1,0.347,0.094,1,2.06,0.345,0.007,-0.107,Low Tank,High,1,0,None,412,S001,Synthetic_Adapted
+2024-01-01 00:25:50,RUN032,9.06,0.538,0.4,0,9.06,0.538,0.0,0.0,Burst,High,1,1,Section C,168,S008,Synthetic_Adapted
+2024-01-01 00:25:55,RUN032,9.03,0.625,0.424,0,9.04,0.582,0.012,0.087,Burst,High,1,1,Section C,326,S003,Synthetic_Adapted
+2024-01-01 00:26:00,RUN032,9.09,0.616,0.429,0,9.06,0.593,0.013,-0.009,Burst,High,1,1,Section C,916,S003,Synthetic_Adapted
+2024-01-01 00:26:05,RUN032,8.94,0.579,0.397,0,9.03,0.59,0.014,-0.037,Burst,High,1,1,Section C,703,S004,Synthetic_Adapted
+2024-01-01 00:26:10,RUN032,9.0,0.662,0.396,0,9.02,0.604,0.014,0.083,Burst,High,1,1,Section C,618,S004,Synthetic_Adapted
+2024-01-01 00:26:15,RUN032,8.79,0.624,0.413,0,8.97,0.621,0.014,-0.038,Burst,High,1,1,Section C,588,S007,Synthetic_Adapted
+2024-01-01 00:26:20,RUN032,9.13,0.502,0.4,0,8.99,0.597,0.013,-0.122,Burst,High,1,1,Section C,707,S005,Synthetic_Adapted
+2024-01-01 00:26:25,RUN032,8.49,0.555,0.399,0,8.87,0.584,0.006,0.053,Burst,High,1,1,Section C,86,S010,Synthetic_Adapted
+2024-01-01 00:26:30,RUN032,8.87,0.585,0.41,0,8.86,0.586,0.007,0.03,Burst,High,1,1,Section C,7,S005,Synthetic_Adapted
+2024-01-01 00:26:35,RUN032,9.57,0.543,0.377,0,8.97,0.562,0.013,-0.042,Burst,High,1,1,Section C,759,S007,Synthetic_Adapted
+2024-01-01 00:26:40,RUN033,3.02,1.271,0.071,0,3.02,1.271,0.0,0.0,Blockage,Medium,1,0,None,991,S009,Synthetic_Adapted
+2024-01-01 00:26:45,RUN033,2.31,1.285,0.027,0,2.67,1.278,0.022,0.014,Blockage,Medium,1,0,None,725,S009,Synthetic_Adapted
+2024-01-01 00:26:50,RUN033,2.72,1.263,0.023,0,2.68,1.273,0.022,-0.022,Blockage,Medium,1,0,None,56,S006,Synthetic_Adapted
+2024-01-01 00:26:55,RUN033,3.27,1.306,0.036,0,2.83,1.281,0.019,0.043,Blockage,Medium,1,0,None,411,S005,Synthetic_Adapted
+2024-01-01 00:27:00,RUN033,2.89,1.28,0.055,0,2.84,1.281,0.018,-0.026,Blockage,Medium,1,0,None,52,S005,Synthetic_Adapted
+2024-01-01 00:27:05,RUN033,2.91,1.256,0.033,0,2.82,1.278,0.011,-0.024,Blockage,Medium,1,0,None,87,S001,Synthetic_Adapted
+2024-01-01 00:27:10,RUN033,3.1,1.238,0.067,0,2.98,1.269,0.016,-0.018,Blockage,Medium,1,0,None,937,S009,Synthetic_Adapted
+2024-01-01 00:27:15,RUN033,2.35,1.229,0.054,0,2.9,1.262,0.013,-0.009,Blockage,Medium,1,0,None,584,S010,Synthetic_Adapted
+2024-01-01 00:27:20,RUN033,2.6,1.246,0.04,0,2.77,1.25,0.012,0.017,Blockage,Medium,1,0,None,683,S006,Synthetic_Adapted
+2024-01-01 00:27:25,RUN033,3.14,1.333,0.046,0,2.82,1.26,0.012,0.087,Blockage,Medium,1,0,None,858,S001,Synthetic_Adapted
+2024-01-01 00:27:30,RUN034,6.06,0.958,0.049,0,6.06,0.958,0.0,0.0,Normal,Normal,0,0,None,945,S002,Synthetic_Adapted
+2024-01-01 00:27:35,RUN034,5.92,1.027,0.046,0,5.99,0.992,0.002,0.069,Normal,Normal,0,0,None,548,S004,Synthetic_Adapted
+2024-01-01 00:27:40,RUN034,5.82,1.076,0.049,0,5.93,1.02,0.001,0.049,Normal,Normal,0,0,None,268,S007,Synthetic_Adapted
+2024-01-01 00:27:45,RUN034,6.29,1.107,0.057,0,6.02,1.042,0.004,0.031,Normal,Normal,0,0,None,125,S008,Synthetic_Adapted
+2024-01-01 00:27:50,RUN034,5.91,1.051,0.049,0,6.0,1.044,0.004,-0.056,Normal,Normal,0,0,None,50,S010,Synthetic_Adapted
+2024-01-01 00:27:55,RUN034,5.8,1.113,0.048,0,5.95,1.075,0.004,0.062,Normal,Normal,0,0,None,717,S008,Synthetic_Adapted
+2024-01-01 00:28:00,RUN034,6.82,1.077,0.034,0,6.13,1.085,0.007,-0.036,Normal,Normal,0,0,None,647,S010,Synthetic_Adapted
+2024-01-01 00:28:05,RUN034,6.63,0.942,0.065,0,6.29,1.058,0.01,-0.135,Normal,Normal,0,0,None,830,S001,Synthetic_Adapted
+2024-01-01 00:28:10,RUN034,6.19,0.964,0.065,0,6.27,1.029,0.012,0.022,Normal,Normal,0,0,None,236,S002,Synthetic_Adapted
+2024-01-01 00:28:15,RUN034,6.24,1.026,0.046,0,6.34,1.024,0.012,0.062,Normal,Normal,0,0,None,921,S004,Synthetic_Adapted
+2024-01-01 00:28:20,RUN035,5.95,0.991,0.02,0,5.95,0.991,0.0,0.0,Normal,Normal,0,0,None,302,S002,Synthetic_Adapted
+2024-01-01 00:28:25,RUN035,5.95,1.049,0.027,0,5.95,1.02,0.003,0.058,Normal,Normal,0,0,None,976,S002,Synthetic_Adapted
+2024-01-01 00:28:30,RUN035,6.41,1.008,0.039,0,6.1,1.016,0.008,-0.041,Normal,Normal,0,0,None,885,S002,Synthetic_Adapted
+2024-01-01 00:28:35,RUN035,6.15,0.946,0.01,0,6.12,0.998,0.011,-0.062,Normal,Normal,0,0,None,532,S003,Synthetic_Adapted
+2024-01-01 00:28:40,RUN035,5.85,0.991,0.026,0,6.06,0.997,0.009,0.045,Normal,Normal,0,0,None,678,S001,Synthetic_Adapted
+2024-01-01 00:28:45,RUN035,6.47,1.08,0.034,0,6.17,1.015,0.01,0.089,Normal,Normal,0,0,None,154,S008,Synthetic_Adapted
+2024-01-01 00:28:50,RUN035,6.78,1.051,0.04,0,6.33,1.015,0.011,-0.029,Normal,Normal,0,0,None,469,S001,Synthetic_Adapted
+2024-01-01 00:28:55,RUN035,6.17,1.08,0.023,0,6.28,1.03,0.01,0.029,Normal,Normal,0,0,None,27,S010,Synthetic_Adapted
+2024-01-01 00:29:00,RUN035,6.3,1.022,0.05,0,6.31,1.045,0.01,-0.058,Normal,Normal,0,0,None,60,S005,Synthetic_Adapted
+2024-01-01 00:29:05,RUN035,6.31,1.075,0.036,0,6.41,1.062,0.009,0.053,Normal,Normal,0,0,None,956,S010,Synthetic_Adapted
+2024-01-01 00:29:10,RUN036,2.86,1.354,0.068,0,2.86,1.354,0.0,0.0,Blockage,Medium,1,0,None,772,S003,Synthetic_Adapted
+2024-01-01 00:29:15,RUN036,2.78,1.369,0.072,0,2.82,1.361,0.002,0.015,Blockage,Medium,1,0,None,887,S005,Synthetic_Adapted
+2024-01-01 00:29:20,RUN036,3.42,1.343,0.068,0,3.02,1.355,0.002,-0.026,Blockage,Medium,1,0,None,620,S007,Synthetic_Adapted
+2024-01-01 00:29:25,RUN036,3.43,1.34,0.071,0,3.12,1.352,0.002,-0.003,Blockage,Medium,1,0,None,737,S002,Synthetic_Adapted
+2024-01-01 00:29:30,RUN036,2.86,1.309,0.051,0,3.07,1.343,0.008,-0.031,Blockage,Medium,1,0,None,890,S004,Synthetic_Adapted
+2024-01-01 00:29:35,RUN036,2.64,1.322,0.068,0,3.03,1.337,0.008,0.013,Blockage,Medium,1,0,None,54,S003,Synthetic_Adapted
+2024-01-01 00:29:40,RUN036,2.99,1.312,0.076,0,3.07,1.325,0.008,-0.01,Blockage,Medium,1,0,None,582,S005,Synthetic_Adapted
+2024-01-01 00:29:45,RUN036,3.29,1.341,0.053,0,3.04,1.325,0.01,0.029,Blockage,Medium,1,0,None,734,S010,Synthetic_Adapted
+2024-01-01 00:29:50,RUN036,3.19,1.351,0.083,0,2.99,1.327,0.013,0.01,Blockage,Medium,1,0,None,210,S001,Synthetic_Adapted
+2024-01-01 00:29:55,RUN036,3.65,1.387,0.05,0,3.15,1.343,0.013,0.036,Blockage,Medium,1,0,None,880,S007,Synthetic_Adapted
+2024-01-01 00:30:00,RUN037,8.43,0.564,0.374,0,8.43,0.564,0.0,0.0,Burst,High,1,1,Section B,646,S002,Synthetic_Adapted
+2024-01-01 00:30:05,RUN037,9.06,0.495,0.353,0,8.75,0.529,0.011,-0.069,Burst,High,1,1,Section B,418,S001,Synthetic_Adapted
+2024-01-01 00:30:10,RUN037,8.27,0.654,0.365,0,8.59,0.571,0.009,0.159,Burst,High,1,1,Section B,100,S001,Synthetic_Adapted
+2024-01-01 00:30:15,RUN037,9.06,0.606,0.356,0,8.71,0.58,0.008,-0.048,Burst,High,1,1,Section B,78,S003,Synthetic_Adapted
+2024-01-01 00:30:20,RUN037,8.72,0.562,0.334,0,8.71,0.576,0.013,-0.044,Burst,High,1,1,Section B,930,S001,Synthetic_Adapted
+2024-01-01 00:30:25,RUN037,9.07,0.627,0.336,0,8.84,0.589,0.012,0.065,Burst,High,1,1,Section B,311,S009,Synthetic_Adapted
+2024-01-01 00:30:30,RUN037,9.69,0.412,0.342,0,8.96,0.572,0.012,-0.215,Burst,High,1,1,Section B,777,S005,Synthetic_Adapted
+2024-01-01 00:30:35,RUN037,9.19,0.515,0.362,0,9.15,0.544,0.011,0.103,Burst,High,1,1,Section B,856,S009,Synthetic_Adapted
+2024-01-01 00:30:40,RUN037,8.74,0.57,0.359,0,9.08,0.537,0.012,0.055,Burst,High,1,1,Section B,438,S007,Synthetic_Adapted
+2024-01-01 00:30:45,RUN037,9.04,0.521,0.344,0,9.15,0.529,0.01,-0.049,Burst,High,1,1,Section B,218,S001,Synthetic_Adapted
+2024-01-01 00:30:50,RUN038,6.71,0.904,0.088,0,6.71,0.904,0.0,0.0,Small Leak,Low,1,1,Section A,565,S002,Synthetic_Adapted
+2024-01-01 00:30:55,RUN038,6.69,0.921,0.082,0,6.7,0.913,0.003,0.017,Small Leak,Low,1,1,Section A,155,S007,Synthetic_Adapted
+2024-01-01 00:31:00,RUN038,7.43,0.82,0.07,0,6.94,0.882,0.007,-0.101,Small Leak,Low,1,1,Section A,946,S009,Synthetic_Adapted
+2024-01-01 00:31:05,RUN038,6.89,0.882,0.093,0,6.93,0.882,0.009,0.062,Small Leak,Low,1,1,Section A,427,S004,Synthetic_Adapted
+2024-01-01 00:31:10,RUN038,6.71,0.783,0.09,0,6.89,0.862,0.008,-0.099,Small Leak,Low,1,1,Section A,721,S006,Synthetic_Adapted
+2024-01-01 00:31:15,RUN038,6.51,0.888,0.107,0,6.85,0.859,0.012,0.105,Small Leak,Low,1,1,Section A,304,S001,Synthetic_Adapted
+2024-01-01 00:31:20,RUN038,6.79,0.83,0.075,0,6.87,0.841,0.013,-0.058,Small Leak,Low,1,1,Section A,552,S008,Synthetic_Adapted
+2024-01-01 00:31:25,RUN038,7.01,0.854,0.092,0,6.78,0.847,0.01,0.024,Small Leak,Low,1,1,Section A,45,S008,Synthetic_Adapted
+2024-01-01 00:31:30,RUN038,7.01,0.869,0.101,0,6.81,0.845,0.011,0.015,Small Leak,Low,1,1,Section A,191,S009,Synthetic_Adapted
+2024-01-01 00:31:35,RUN038,6.36,0.845,0.09,0,6.74,0.857,0.011,-0.024,Small Leak,Low,1,1,Section A,810,S002,Synthetic_Adapted
+2024-01-01 00:31:40,RUN039,7.76,0.859,0.246,0,7.76,0.859,0.0,0.0,Small Leak,Medium,1,1,Section C,393,S007,Synthetic_Adapted
+2024-01-01 00:31:45,RUN039,7.58,0.774,0.242,0,7.67,0.817,0.002,-0.085,Small Leak,Medium,1,1,Section C,539,S007,Synthetic_Adapted
+2024-01-01 00:31:50,RUN039,7.53,0.75,0.268,0,7.62,0.794,0.011,-0.024,Small Leak,Medium,1,1,Section C,346,S010,Synthetic_Adapted
+2024-01-01 00:31:55,RUN039,8.04,0.83,0.248,0,7.73,0.803,0.01,0.08,Small Leak,Medium,1,1,Section C,470,S009,Synthetic_Adapted
+2024-01-01 00:32:00,RUN039,7.42,0.838,0.231,0,7.67,0.81,0.012,0.008,Small Leak,Medium,1,1,Section C,590,S008,Synthetic_Adapted
+2024-01-01 00:32:05,RUN039,7.48,0.777,0.246,0,7.61,0.794,0.012,-0.061,Small Leak,Medium,1,1,Section C,774,S009,Synthetic_Adapted
+2024-01-01 00:32:10,RUN039,7.79,0.834,0.261,0,7.65,0.806,0.013,0.057,Small Leak,Medium,1,1,Section C,975,S001,Synthetic_Adapted
+2024-01-01 00:32:15,RUN039,7.28,0.828,0.259,0,7.6,0.821,0.011,-0.006,Small Leak,Medium,1,1,Section C,257,S002,Synthetic_Adapted
+2024-01-01 00:32:20,RUN039,7.29,0.838,0.235,0,7.45,0.823,0.012,0.01,Small Leak,Medium,1,1,Section C,951,S005,Synthetic_Adapted
+2024-01-01 00:32:25,RUN039,7.29,0.825,0.226,0,7.43,0.82,0.014,-0.013,Small Leak,Medium,1,1,Section C,120,S001,Synthetic_Adapted
+2024-01-01 00:32:30,RUN040,7.17,0.863,0.089,0,7.17,0.863,0.0,0.0,Small Leak,Low,1,1,Section A,420,S003,Synthetic_Adapted
+2024-01-01 00:32:35,RUN040,7.15,0.866,0.061,0,7.16,0.865,0.014,0.003,Small Leak,Low,1,1,Section A,713,S002,Synthetic_Adapted
+2024-01-01 00:32:40,RUN040,7.15,0.86,0.07,0,7.16,0.863,0.012,-0.006,Small Leak,Low,1,1,Section A,847,S004,Synthetic_Adapted
+2024-01-01 00:32:45,RUN040,6.26,0.857,0.088,0,6.93,0.861,0.012,-0.003,Small Leak,Low,1,1,Section A,752,S002,Synthetic_Adapted
+2024-01-01 00:32:50,RUN040,6.8,0.807,0.072,0,6.91,0.851,0.011,-0.05,Small Leak,Low,1,1,Section A,977,S006,Synthetic_Adapted
+2024-01-01 00:32:55,RUN040,7.34,0.788,0.074,0,6.94,0.836,0.009,-0.019,Small Leak,Low,1,1,Section A,520,S006,Synthetic_Adapted
+2024-01-01 00:33:00,RUN040,7.03,0.836,0.1,0,6.92,0.83,0.011,0.048,Small Leak,Low,1,1,Section A,373,S005,Synthetic_Adapted
+2024-01-01 00:33:05,RUN040,7.34,0.86,0.108,0,6.95,0.83,0.014,0.024,Small Leak,Low,1,1,Section A,190,S002,Synthetic_Adapted
+2024-01-01 00:33:10,RUN040,7.45,0.922,0.087,0,7.19,0.843,0.014,0.062,Small Leak,Low,1,1,Section A,965,S005,Synthetic_Adapted
+2024-01-01 00:33:15,RUN040,6.39,0.913,0.078,0,7.11,0.864,0.013,-0.009,Small Leak,Low,1,1,Section A,219,S001,Synthetic_Adapted
+2024-01-01 00:33:20,RUN041,3.66,1.376,0.058,0,3.66,1.376,0.0,0.0,Blockage,Medium,1,0,None,179,S008,Synthetic_Adapted
+2024-01-01 00:33:25,RUN041,3.76,1.382,0.045,0,3.71,1.379,0.007,0.006,Blockage,Medium,1,0,None,709,S008,Synthetic_Adapted
+2024-01-01 00:33:30,RUN041,3.14,1.304,0.053,0,3.52,1.354,0.005,-0.078,Blockage,Medium,1,0,None,903,S001,Synthetic_Adapted
+2024-01-01 00:33:35,RUN041,3.56,1.24,0.067,0,3.53,1.325,0.008,-0.064,Blockage,Medium,1,0,None,989,S010,Synthetic_Adapted
+2024-01-01 00:33:40,RUN041,3.38,1.251,0.081,0,3.5,1.311,0.012,0.011,Blockage,Medium,1,0,None,413,S004,Synthetic_Adapted
+2024-01-01 00:33:45,RUN041,3.03,1.396,0.061,0,3.37,1.315,0.012,0.145,Blockage,Medium,1,0,None,738,S006,Synthetic_Adapted
+2024-01-01 00:33:50,RUN041,3.69,1.288,0.061,0,3.36,1.296,0.009,-0.108,Blockage,Medium,1,0,None,462,S010,Synthetic_Adapted
+2024-01-01 00:33:55,RUN041,3.34,1.32,0.051,0,3.4,1.299,0.01,0.032,Blockage,Medium,1,0,None,18,S007,Synthetic_Adapted
+2024-01-01 00:34:00,RUN041,3.5,1.345,0.051,0,3.39,1.32,0.011,0.025,Blockage,Medium,1,0,None,845,S007,Synthetic_Adapted
+2024-01-01 00:34:05,RUN041,3.22,1.329,0.042,0,3.36,1.336,0.007,-0.016,Blockage,Medium,1,0,None,442,S008,Synthetic_Adapted
+2024-01-01 00:34:10,RUN042,6.33,0.922,0.057,0,6.33,0.922,0.0,0.0,Normal,Normal,0,0,None,705,S007,Synthetic_Adapted
+2024-01-01 00:34:15,RUN042,5.68,0.986,0.043,0,6.0,0.954,0.007,0.064,Normal,Normal,0,0,None,292,S007,Synthetic_Adapted
+2024-01-01 00:34:20,RUN042,6.24,1.108,0.033,0,6.08,1.005,0.01,0.122,Normal,Normal,0,0,None,593,S005,Synthetic_Adapted
+2024-01-01 00:34:25,RUN042,6.29,1.103,0.023,0,6.13,1.03,0.013,-0.005,Normal,Normal,0,0,None,846,S010,Synthetic_Adapted
+2024-01-01 00:34:30,RUN042,5.89,1.065,0.072,0,6.09,1.037,0.017,-0.038,Normal,Normal,0,0,None,329,S001,Synthetic_Adapted
+2024-01-01 00:34:35,RUN042,6.02,1.05,0.036,0,6.02,1.062,0.017,-0.015,Normal,Normal,0,0,None,434,S004,Synthetic_Adapted
+2024-01-01 00:34:40,RUN042,6.74,0.999,0.046,0,6.24,1.065,0.017,-0.051,Normal,Normal,0,0,None,944,S006,Synthetic_Adapted
+2024-01-01 00:34:45,RUN042,6.02,1.082,0.059,0,6.19,1.06,0.017,0.083,Normal,Normal,0,0,None,735,S004,Synthetic_Adapted
+2024-01-01 00:34:50,RUN042,5.98,1.095,0.038,0,6.13,1.058,0.014,0.013,Normal,Normal,0,0,None,92,S006,Synthetic_Adapted
+2024-01-01 00:34:55,RUN042,6.11,1.014,0.061,0,6.17,1.048,0.01,-0.081,Normal,Normal,0,0,None,371,S007,Synthetic_Adapted
+2024-01-01 00:35:00,RUN043,2.53,0.433,0.088,1,2.53,0.433,0.0,0.0,Low Tank,High,1,0,None,481,S008,Synthetic_Adapted
+2024-01-01 00:35:05,RUN043,2.69,0.399,0.13,1,2.61,0.416,0.021,-0.034,Low Tank,High,1,0,None,748,S003,Synthetic_Adapted
+2024-01-01 00:35:10,RUN043,2.34,0.426,0.135,1,2.52,0.419,0.021,0.027,Low Tank,High,1,0,None,993,S003,Synthetic_Adapted
+2024-01-01 00:35:15,RUN043,2.25,0.29,0.126,1,2.45,0.387,0.019,-0.136,Low Tank,High,1,0,None,290,S002,Synthetic_Adapted
+2024-01-01 00:35:20,RUN043,2.27,0.376,0.115,1,2.42,0.385,0.017,0.086,Low Tank,High,1,0,None,933,S006,Synthetic_Adapted
+2024-01-01 00:35:25,RUN043,2.76,0.379,0.109,1,2.46,0.374,0.01,0.003,Low Tank,High,1,0,None,665,S006,Synthetic_Adapted
+2024-01-01 00:35:30,RUN043,2.35,0.363,0.094,1,2.39,0.367,0.014,-0.016,Low Tank,High,1,0,None,225,S010,Synthetic_Adapted
+2024-01-01 00:35:35,RUN043,1.83,0.45,0.121,1,2.29,0.372,0.011,0.087,Low Tank,High,1,0,None,786,S003,Synthetic_Adapted
+2024-01-01 00:35:40,RUN043,2.82,0.318,0.129,1,2.41,0.377,0.012,-0.132,Low Tank,High,1,0,None,446,S002,Synthetic_Adapted
+2024-01-01 00:35:45,RUN043,2.37,0.296,0.11,1,2.43,0.361,0.012,-0.022,Low Tank,High,1,0,None,720,S004,Synthetic_Adapted
+2024-01-01 00:35:50,RUN044,2.32,0.41,0.118,1,2.32,0.41,0.0,0.0,Low Tank,High,1,0,None,8,S003,Synthetic_Adapted
+2024-01-01 00:35:55,RUN044,2.12,0.36,0.123,1,2.22,0.385,0.003,-0.05,Low Tank,High,1,0,None,403,S008,Synthetic_Adapted
+2024-01-01 00:36:00,RUN044,2.47,0.31,0.121,1,2.3,0.36,0.002,-0.05,Low Tank,High,1,0,None,488,S003,Synthetic_Adapted
+2024-01-01 00:36:05,RUN044,2.02,0.318,0.139,1,2.23,0.349,0.008,0.008,Low Tank,High,1,0,None,547,S009,Synthetic_Adapted
+2024-01-01 00:36:10,RUN044,2.19,0.412,0.157,1,2.22,0.362,0.015,0.094,Low Tank,High,1,0,None,536,S006,Synthetic_Adapted
+2024-01-01 00:36:15,RUN044,2.77,0.322,0.123,1,2.31,0.344,0.014,-0.09,Low Tank,High,1,0,None,629,S008,Synthetic_Adapted
+2024-01-01 00:36:20,RUN044,2.62,0.397,0.119,1,2.41,0.352,0.014,0.075,Low Tank,High,1,0,None,97,S007,Synthetic_Adapted
+2024-01-01 00:36:25,RUN044,2.17,0.36,0.146,1,2.35,0.362,0.014,-0.037,Low Tank,High,1,0,None,158,S009,Synthetic_Adapted
+2024-01-01 00:36:30,RUN044,2.14,0.312,0.133,1,2.38,0.361,0.014,-0.048,Low Tank,High,1,0,None,563,S010,Synthetic_Adapted
+2024-01-01 00:36:35,RUN044,2.46,0.378,0.097,1,2.43,0.354,0.016,0.066,Low Tank,High,1,0,None,628,S005,Synthetic_Adapted
+2024-01-01 00:36:40,RUN045,8.17,0.518,0.365,0,8.17,0.518,0.0,0.0,Burst,High,1,1,Section B,451,S009,Synthetic_Adapted
+2024-01-01 00:36:45,RUN045,8.31,0.574,0.367,0,8.24,0.546,0.001,0.056,Burst,High,1,1,Section B,174,S009,Synthetic_Adapted
+2024-01-01 00:36:50,RUN045,8.84,0.569,0.345,0,8.44,0.554,0.01,-0.005,Burst,High,1,1,Section B,694,S006,Synthetic_Adapted
+2024-01-01 00:36:55,RUN045,8.75,0.44,0.35,0,8.52,0.525,0.009,-0.129,Burst,High,1,1,Section B,780,S008,Synthetic_Adapted
+2024-01-01 00:37:00,RUN045,8.28,0.504,0.324,0,8.47,0.521,0.016,0.064,Burst,High,1,1,Section B,876,S010,Synthetic_Adapted
+2024-01-01 00:37:05,RUN045,8.94,0.553,0.376,0,8.62,0.528,0.018,0.049,Burst,High,1,1,Section B,408,S004,Synthetic_Adapted
+2024-01-01 00:37:10,RUN045,8.83,0.437,0.344,0,8.73,0.501,0.017,-0.116,Burst,High,1,1,Section B,908,S005,Synthetic_Adapted
+2024-01-01 00:37:15,RUN045,8.85,0.579,0.374,0,8.73,0.503,0.019,0.142,Burst,High,1,1,Section B,382,S009,Synthetic_Adapted
+2024-01-01 00:37:20,RUN045,8.92,0.597,0.378,0,8.76,0.534,0.022,0.018,Burst,High,1,1,Section B,1,S007,Synthetic_Adapted
+2024-01-01 00:37:25,RUN045,9.35,0.52,0.336,0,8.98,0.537,0.018,-0.077,Burst,High,1,1,Section B,131,S007,Synthetic_Adapted
+2024-01-01 00:37:30,RUN046,8.64,0.359,0.289,0,8.64,0.359,0.0,0.0,Burst,High,1,1,Section A,359,S008,Synthetic_Adapted
+2024-01-01 00:37:35,RUN046,8.42,0.522,0.33,0,8.53,0.441,0.021,0.163,Burst,High,1,1,Section A,615,S009,Synthetic_Adapted
+2024-01-01 00:37:40,RUN046,8.62,0.415,0.28,0,8.56,0.432,0.022,-0.107,Burst,High,1,1,Section A,979,S004,Synthetic_Adapted
+2024-01-01 00:37:45,RUN046,8.87,0.418,0.315,0,8.64,0.428,0.02,0.003,Burst,High,1,1,Section A,729,S010,Synthetic_Adapted
+2024-01-01 00:37:50,RUN046,8.73,0.356,0.318,0,8.66,0.414,0.019,-0.062,Burst,High,1,1,Section A,555,S007,Synthetic_Adapted
+2024-01-01 00:37:55,RUN046,9.11,0.345,0.296,0,8.75,0.411,0.018,-0.011,Burst,High,1,1,Section A,607,S008,Synthetic_Adapted
+2024-01-01 00:38:00,RUN046,8.62,0.375,0.301,0,8.79,0.382,0.014,0.03,Burst,High,1,1,Section A,240,S009,Synthetic_Adapted
+2024-01-01 00:38:05,RUN046,9.16,0.466,0.32,0,8.9,0.392,0.01,0.091,Burst,High,1,1,Section A,556,S007,Synthetic_Adapted
+2024-01-01 00:38:10,RUN046,8.57,0.491,0.297,0,8.84,0.407,0.01,0.025,Burst,High,1,1,Section A,89,S008,Synthetic_Adapted
+2024-01-01 00:38:15,RUN046,8.82,0.386,0.323,0,8.86,0.413,0.012,-0.105,Burst,High,1,1,Section A,480,S005,Synthetic_Adapted
+2024-01-01 00:38:20,RUN047,9.35,0.572,0.42,0,9.35,0.572,0.0,0.0,Burst,High,1,1,Section C,96,S001,Synthetic_Adapted
+2024-01-01 00:38:25,RUN047,9.6,0.662,0.43,0,9.47,0.617,0.005,0.09,Burst,High,1,1,Section C,76,S009,Synthetic_Adapted
+2024-01-01 00:38:30,RUN047,9.26,0.654,0.401,0,9.4,0.629,0.012,-0.008,Burst,High,1,1,Section C,864,S001,Synthetic_Adapted
+2024-01-01 00:38:35,RUN047,9.23,0.579,0.424,0,9.36,0.617,0.011,-0.075,Burst,High,1,1,Section C,575,S004,Synthetic_Adapted
+2024-01-01 00:38:40,RUN047,8.75,0.539,0.408,0,9.24,0.601,0.011,-0.04,Burst,High,1,1,Section C,507,S002,Synthetic_Adapted
+2024-01-01 00:38:45,RUN047,9.79,0.609,0.381,0,9.33,0.609,0.017,0.07,Burst,High,1,1,Section C,213,S005,Synthetic_Adapted
+2024-01-01 00:38:50,RUN047,9.26,0.617,0.42,0,9.26,0.6,0.015,0.008,Burst,High,1,1,Section C,841,S001,Synthetic_Adapted
+2024-01-01 00:38:55,RUN047,8.79,0.516,0.415,0,9.16,0.572,0.015,-0.101,Burst,High,1,1,Section C,849,S004,Synthetic_Adapted
+2024-01-01 00:39:00,RUN047,8.79,0.667,0.442,0,9.08,0.59,0.02,0.151,Burst,High,1,1,Section C,676,S010,Synthetic_Adapted
+2024-01-01 00:39:05,RUN047,8.73,0.715,0.432,0,9.07,0.625,0.021,0.048,Burst,High,1,1,Section C,271,S009,Synthetic_Adapted
+2024-01-01 00:39:10,RUN048,6.36,1.091,0.044,0,6.36,1.091,0.0,0.0,Normal,Normal,0,0,None,28,S006,Synthetic_Adapted
+2024-01-01 00:39:15,RUN048,6.25,1.113,0.065,0,6.3,1.102,0.011,0.022,Normal,Normal,0,0,None,627,S010,Synthetic_Adapted
+2024-01-01 00:39:20,RUN048,6.16,1.118,0.038,0,6.26,1.107,0.012,0.005,Normal,Normal,0,0,None,589,S009,Synthetic_Adapted
+2024-01-01 00:39:25,RUN048,6.09,1.098,0.069,0,6.21,1.105,0.013,-0.02,Normal,Normal,0,0,None,263,S007,Synthetic_Adapted
+2024-01-01 00:39:30,RUN048,5.9,1.067,0.052,0,6.15,1.097,0.012,-0.031,Normal,Normal,0,0,None,995,S008,Synthetic_Adapted
+2024-01-01 00:39:35,RUN048,6.21,1.158,0.083,0,6.12,1.111,0.015,0.091,Normal,Normal,0,0,None,763,S007,Synthetic_Adapted
+2024-01-01 00:39:40,RUN048,6.16,1.113,0.035,0,6.1,1.111,0.018,-0.045,Normal,Normal,0,0,None,701,S010,Synthetic_Adapted
+2024-01-01 00:39:45,RUN048,6.06,1.171,0.038,0,6.08,1.121,0.018,0.058,Normal,Normal,0,0,None,266,S009,Synthetic_Adapted
+2024-01-01 00:39:50,RUN048,6.24,1.128,0.052,0,6.11,1.127,0.017,-0.043,Normal,Normal,0,0,None,952,S001,Synthetic_Adapted
+2024-01-01 00:39:55,RUN048,6.09,1.113,0.028,0,6.15,1.137,0.02,-0.015,Normal,Normal,0,0,None,162,S005,Synthetic_Adapted
+2024-01-01 00:40:00,RUN049,7.57,0.804,0.191,0,7.57,0.804,0.0,0.0,Small Leak,Medium,1,1,Section A,754,S003,Synthetic_Adapted
+2024-01-01 00:40:05,RUN049,7.46,0.707,0.176,0,7.52,0.756,0.008,-0.097,Small Leak,Medium,1,1,Section A,500,S010,Synthetic_Adapted
+2024-01-01 00:40:10,RUN049,7.5,0.612,0.182,0,7.51,0.708,0.006,-0.095,Small Leak,Medium,1,1,Section A,795,S009,Synthetic_Adapted
+2024-01-01 00:40:15,RUN049,7.57,0.721,0.17,0,7.53,0.711,0.008,0.109,Small Leak,Medium,1,1,Section A,252,S004,Synthetic_Adapted
+2024-01-01 00:40:20,RUN049,8.06,0.608,0.147,0,7.63,0.69,0.015,-0.113,Small Leak,Medium,1,1,Section A,416,S004,Synthetic_Adapted
+2024-01-01 00:40:25,RUN049,7.04,0.697,0.153,0,7.53,0.669,0.013,0.089,Small Leak,Medium,1,1,Section A,674,S009,Synthetic_Adapted
+2024-01-01 00:40:30,RUN049,7.59,0.727,0.162,0,7.55,0.673,0.012,0.03,Small Leak,Medium,1,1,Section A,669,S007,Synthetic_Adapted
+2024-01-01 00:40:35,RUN049,7.95,0.807,0.153,0,7.64,0.712,0.008,0.08,Small Leak,Medium,1,1,Section A,228,S008,Synthetic_Adapted
+2024-01-01 00:40:40,RUN049,7.08,0.806,0.152,0,7.54,0.729,0.005,-0.001,Small Leak,Medium,1,1,Section A,64,S001,Synthetic_Adapted
+2024-01-01 00:40:45,RUN049,8.1,0.813,0.171,0,7.55,0.77,0.007,0.007,Small Leak,Medium,1,1,Section A,251,S009,Synthetic_Adapted
+2024-01-01 00:40:50,RUN050,6.13,1.078,0.052,0,6.13,1.078,0.0,0.0,Normal,Normal,0,0,None,805,S004,Synthetic_Adapted
+2024-01-01 00:40:55,RUN050,5.91,1.167,0.047,0,6.02,1.123,0.002,0.089,Normal,Normal,0,0,None,447,S008,Synthetic_Adapted
+2024-01-01 00:41:00,RUN050,6.04,1.161,0.043,0,6.03,1.135,0.004,-0.006,Normal,Normal,0,0,None,896,S004,Synthetic_Adapted
+2024-01-01 00:41:05,RUN050,6.45,0.996,0.005,0,6.13,1.101,0.019,-0.165,Normal,Normal,0,0,None,101,S008,Synthetic_Adapted
+2024-01-01 00:41:10,RUN050,6.6,1.121,0.038,0,6.23,1.105,0.017,0.125,Normal,Normal,0,0,None,749,S006,Synthetic_Adapted
+2024-01-01 00:41:15,RUN050,5.5,1.143,0.046,0,6.1,1.118,0.016,0.022,Normal,Normal,0,0,None,574,S005,Synthetic_Adapted
+2024-01-01 00:41:20,RUN050,6.54,1.146,0.02,0,6.23,1.113,0.016,0.003,Normal,Normal,0,0,None,361,S008,Synthetic_Adapted
+2024-01-01 00:41:25,RUN050,6.26,1.064,0.057,0,6.27,1.094,0.019,-0.082,Normal,Normal,0,0,None,458,S003,Synthetic_Adapted
+2024-01-01 00:41:30,RUN050,6.04,1.129,0.046,0,6.19,1.121,0.012,0.065,Normal,Normal,0,0,None,682,S004,Synthetic_Adapted
+2024-01-01 00:41:35,RUN050,6.15,1.066,0.024,0,6.1,1.11,0.014,-0.063,Normal,Normal,0,0,None,309,S003,Synthetic_Adapted
+2024-01-01 00:41:40,RUN051,9.28,0.375,0.301,0,9.28,0.375,0.0,0.0,Burst,High,1,1,Section A,616,S005,Synthetic_Adapted
+2024-01-01 00:41:45,RUN051,8.95,0.471,0.304,0,9.11,0.423,0.002,0.096,Burst,High,1,1,Section A,912,S010,Synthetic_Adapted
+2024-01-01 00:41:50,RUN051,8.91,0.374,0.335,0,9.05,0.407,0.015,-0.097,Burst,High,1,1,Section A,166,S003,Synthetic_Adapted
+2024-01-01 00:41:55,RUN051,8.62,0.291,0.296,0,8.94,0.378,0.015,-0.083,Burst,High,1,1,Section A,322,S008,Synthetic_Adapted
+2024-01-01 00:42:00,RUN051,8.96,0.41,0.311,0,8.94,0.384,0.014,0.119,Burst,High,1,1,Section A,942,S006,Synthetic_Adapted
+2024-01-01 00:42:05,RUN051,9.3,0.46,0.318,0,8.95,0.401,0.013,0.05,Burst,High,1,1,Section A,176,S008,Synthetic_Adapted
+2024-01-01 00:42:10,RUN051,9.38,0.395,0.334,0,9.03,0.386,0.015,-0.065,Burst,High,1,1,Section A,638,S010,Synthetic_Adapted
+2024-01-01 00:42:15,RUN051,9.46,0.406,0.32,0,9.14,0.392,0.012,0.011,Burst,High,1,1,Section A,510,S007,Synthetic_Adapted
+2024-01-01 00:42:20,RUN051,9.08,0.453,0.316,0,9.24,0.425,0.008,0.047,Burst,High,1,1,Section A,621,S001,Synthetic_Adapted
+2024-01-01 00:42:25,RUN051,8.79,0.417,0.286,0,9.2,0.426,0.016,-0.036,Burst,High,1,1,Section A,551,S010,Synthetic_Adapted
+2024-01-01 00:42:30,RUN052,1.68,0.323,0.1,1,1.68,0.323,0.0,0.0,Low Tank,High,1,0,None,390,S006,Synthetic_Adapted
+2024-01-01 00:42:35,RUN052,1.94,0.419,0.132,1,1.81,0.371,0.016,0.096,Low Tank,High,1,0,None,183,S004,Synthetic_Adapted
+2024-01-01 00:42:40,RUN052,2.5,0.387,0.118,1,2.04,0.376,0.013,-0.032,Low Tank,High,1,0,None,306,S003,Synthetic_Adapted
+2024-01-01 00:42:45,RUN052,2.22,0.34,0.131,1,2.08,0.367,0.013,-0.047,Low Tank,High,1,0,None,695,S009,Synthetic_Adapted
+2024-01-01 00:42:50,RUN052,1.91,0.465,0.115,1,2.05,0.387,0.012,0.125,Low Tank,High,1,0,None,809,S008,Synthetic_Adapted
+2024-01-01 00:42:55,RUN052,1.62,0.453,0.102,1,2.04,0.413,0.011,-0.012,Low Tank,High,1,0,None,644,S009,Synthetic_Adapted
+2024-01-01 00:43:00,RUN052,2.25,0.379,0.135,1,2.1,0.405,0.012,-0.074,Low Tank,High,1,0,None,635,S008,Synthetic_Adapted
+2024-01-01 00:43:05,RUN052,2.63,0.465,0.082,1,2.13,0.42,0.019,0.086,Low Tank,High,1,0,None,32,S002,Synthetic_Adapted
+2024-01-01 00:43:10,RUN052,2.13,0.412,0.128,1,2.11,0.435,0.019,-0.053,Low Tank,High,1,0,None,262,S004,Synthetic_Adapted
+2024-01-01 00:43:15,RUN052,1.56,0.394,0.143,1,2.04,0.421,0.023,-0.018,Low Tank,High,1,0,None,679,S004,Synthetic_Adapted
+2024-01-01 00:43:20,RUN053,3.36,1.363,0.03,0,3.36,1.363,0.0,0.0,Blockage,Medium,1,0,None,587,S010,Synthetic_Adapted
+2024-01-01 00:43:25,RUN053,3.96,1.274,0.041,0,3.66,1.319,0.006,-0.089,Blockage,Medium,1,0,None,454,S002,Synthetic_Adapted
+2024-01-01 00:43:30,RUN053,3.16,1.274,0.052,0,3.49,1.304,0.009,0.0,Blockage,Medium,1,0,None,598,S004,Synthetic_Adapted
+2024-01-01 00:43:35,RUN053,3.34,1.255,0.015,0,3.46,1.292,0.014,-0.019,Blockage,Medium,1,0,None,299,S010,Synthetic_Adapted
+2024-01-01 00:43:40,RUN053,3.49,1.356,0.085,0,3.46,1.304,0.024,0.101,Blockage,Medium,1,0,None,680,S010,Synthetic_Adapted
+2024-01-01 00:43:45,RUN053,2.98,1.284,0.024,0,3.39,1.289,0.024,-0.072,Blockage,Medium,1,0,None,861,S009,Synthetic_Adapted
+2024-01-01 00:43:50,RUN053,3.49,1.295,0.046,0,3.29,1.293,0.024,0.011,Blockage,Medium,1,0,None,430,S010,Synthetic_Adapted
+2024-01-01 00:43:55,RUN053,3.85,1.36,0.039,0,3.43,1.31,0.024,0.065,Blockage,Medium,1,0,None,279,S008,Synthetic_Adapted
+2024-01-01 00:44:00,RUN053,3.3,1.232,0.057,0,3.42,1.305,0.02,-0.128,Blockage,Medium,1,0,None,308,S005,Synthetic_Adapted
+2024-01-01 00:44:05,RUN053,3.57,1.345,0.049,0,3.44,1.303,0.011,0.113,Blockage,Medium,1,0,None,760,S001,Synthetic_Adapted
+2024-01-01 00:44:10,RUN054,8.75,0.582,0.397,0,8.75,0.582,0.0,0.0,Burst,High,1,1,Section C,877,S006,Synthetic_Adapted
+2024-01-01 00:44:15,RUN054,8.63,0.471,0.405,0,8.69,0.526,0.004,-0.111,Burst,High,1,1,Section C,886,S004,Synthetic_Adapted
+2024-01-01 00:44:20,RUN054,8.54,0.534,0.399,0,8.64,0.529,0.003,0.063,Burst,High,1,1,Section C,182,S009,Synthetic_Adapted
+2024-01-01 00:44:25,RUN054,9.43,0.662,0.39,0,8.84,0.562,0.005,0.128,Burst,High,1,1,Section C,456,S009,Synthetic_Adapted
+2024-01-01 00:44:30,RUN054,9.17,0.567,0.418,0,8.9,0.563,0.009,-0.095,Burst,High,1,1,Section C,379,S004,Synthetic_Adapted
+2024-01-01 00:44:35,RUN054,9.16,0.62,0.423,0,8.99,0.571,0.012,0.053,Burst,High,1,1,Section C,997,S010,Synthetic_Adapted
+2024-01-01 00:44:40,RUN054,8.84,0.65,0.418,0,9.03,0.607,0.013,0.03,Burst,High,1,1,Section C,533,S002,Synthetic_Adapted
+2024-01-01 00:44:45,RUN054,8.67,0.672,0.431,0,9.05,0.634,0.014,0.022,Burst,High,1,1,Section C,284,S004,Synthetic_Adapted
+2024-01-01 00:44:50,RUN054,8.63,0.635,0.434,0,8.89,0.629,0.007,-0.037,Burst,High,1,1,Section C,927,S003,Synthetic_Adapted
+2024-01-01 00:44:55,RUN054,9.02,0.509,0.422,0,8.86,0.617,0.006,-0.126,Burst,High,1,1,Section C,700,S002,Synthetic_Adapted
+2024-01-01 00:45:00,RUN055,6.01,0.967,0.029,0,6.01,0.967,0.0,0.0,Normal,Normal,0,0,None,459,S004,Synthetic_Adapted
+2024-01-01 00:45:05,RUN055,6.17,0.999,0.012,0,6.09,0.983,0.009,0.032,Normal,Normal,0,0,None,928,S010,Synthetic_Adapted
+2024-01-01 00:45:10,RUN055,6.09,1.015,0.053,0,6.09,0.994,0.017,0.016,Normal,Normal,0,0,None,247,S008,Synthetic_Adapted
+2024-01-01 00:45:15,RUN055,5.56,0.986,0.062,0,5.96,0.992,0.02,-0.029,Normal,Normal,0,0,None,449,S001,Synthetic_Adapted
+2024-01-01 00:45:20,RUN055,6.92,0.985,0.027,0,6.15,0.99,0.018,-0.001,Normal,Normal,0,0,None,529,S009,Synthetic_Adapted
+2024-01-01 00:45:25,RUN055,6.28,1.091,0.056,0,6.2,1.015,0.019,0.106,Normal,Normal,0,0,None,106,S010,Synthetic_Adapted
+2024-01-01 00:45:30,RUN055,6.59,1.077,0.03,0,6.29,1.031,0.014,-0.014,Normal,Normal,0,0,None,280,S005,Synthetic_Adapted
+2024-01-01 00:45:35,RUN055,6.31,1.091,0.04,0,6.33,1.046,0.014,0.014,Normal,Normal,0,0,None,550,S010,Synthetic_Adapted
+2024-01-01 00:45:40,RUN055,6.54,0.959,0.031,0,6.53,1.041,0.011,-0.132,Normal,Normal,0,0,None,192,S009,Synthetic_Adapted
+2024-01-01 00:45:45,RUN055,6.76,1.076,0.042,0,6.5,1.059,0.009,0.117,Normal,Normal,0,0,None,710,S006,Synthetic_Adapted
+2024-01-01 00:45:50,RUN056,3.03,0.399,0.079,1,3.03,0.399,0.0,0.0,Low Tank,High,1,0,None,775,S008,Synthetic_Adapted
+2024-01-01 00:45:55,RUN056,2.1,0.458,0.133,1,2.56,0.428,0.027,0.059,Low Tank,High,1,0,None,691,S010,Synthetic_Adapted
+2024-01-01 00:46:00,RUN056,2.43,0.317,0.116,1,2.52,0.391,0.023,-0.141,Low Tank,High,1,0,None,560,S003,Synthetic_Adapted
+2024-01-01 00:46:05,RUN056,2.57,0.465,0.083,1,2.53,0.41,0.023,0.148,Low Tank,High,1,0,None,610,S009,Synthetic_Adapted
+2024-01-01 00:46:10,RUN056,2.99,0.396,0.075,1,2.62,0.407,0.023,-0.069,Low Tank,High,1,0,None,232,S006,Synthetic_Adapted
+2024-01-01 00:46:15,RUN056,2.86,0.385,0.111,1,2.59,0.404,0.022,-0.011,Low Tank,High,1,0,None,693,S008,Synthetic_Adapted
+2024-01-01 00:46:20,RUN056,2.07,0.423,0.097,1,2.58,0.397,0.016,0.038,Low Tank,High,1,0,None,947,S010,Synthetic_Adapted
+2024-01-01 00:46:25,RUN056,2.45,0.332,0.114,1,2.59,0.4,0.015,-0.091,Low Tank,High,1,0,None,559,S003,Synthetic_Adapted
+2024-01-01 00:46:30,RUN056,2.64,0.379,0.112,1,2.6,0.383,0.015,0.047,Low Tank,High,1,0,None,478,S010,Synthetic_Adapted
+2024-01-01 00:46:35,RUN056,2.19,0.4,0.116,1,2.44,0.384,0.007,0.021,Low Tank,High,1,0,None,464,S008,Synthetic_Adapted
+2024-01-01 00:46:40,RUN057,2.07,0.43,0.12,1,2.07,0.43,0.0,0.0,Low Tank,High,1,0,None,294,S009,Synthetic_Adapted
+2024-01-01 00:46:45,RUN057,2.57,0.403,0.135,1,2.32,0.416,0.008,-0.027,Low Tank,High,1,0,None,731,S004,Synthetic_Adapted
+2024-01-01 00:46:50,RUN057,2.06,0.324,0.123,1,2.23,0.386,0.006,-0.079,Low Tank,High,1,0,None,953,S004,Synthetic_Adapted
+2024-01-01 00:46:55,RUN057,2.66,0.399,0.125,1,2.34,0.389,0.006,0.075,Low Tank,High,1,0,None,239,S001,Synthetic_Adapted
+2024-01-01 00:47:00,RUN057,2.19,0.411,0.162,1,2.31,0.393,0.015,0.012,Low Tank,High,1,0,None,187,S007,Synthetic_Adapted
+2024-01-01 00:47:05,RUN057,2.22,0.349,0.105,1,2.34,0.377,0.019,-0.062,Low Tank,High,1,0,None,875,S005,Synthetic_Adapted
+2024-01-01 00:47:10,RUN057,2.48,0.351,0.13,1,2.32,0.367,0.019,0.002,Low Tank,High,1,0,None,211,S008,Synthetic_Adapted
+2024-01-01 00:47:15,RUN057,2.27,0.304,0.144,1,2.36,0.363,0.019,-0.047,Low Tank,High,1,0,None,726,S001,Synthetic_Adapted
+2024-01-01 00:47:20,RUN057,2.85,0.331,0.153,1,2.4,0.349,0.02,0.027,Low Tank,High,1,0,None,117,S006,Synthetic_Adapted
+2024-01-01 00:47:25,RUN057,2.65,0.43,0.127,1,2.49,0.353,0.016,0.099,Low Tank,High,1,0,None,828,S007,Synthetic_Adapted
+2024-01-01 00:47:30,RUN058,7.45,0.947,0.163,0,7.45,0.947,0.0,0.0,Small Leak,Low,1,1,Section C,173,S005,Synthetic_Adapted
+2024-01-01 00:47:35,RUN058,6.83,0.982,0.175,0,7.14,0.964,0.006,0.035,Small Leak,Low,1,1,Section C,297,S007,Synthetic_Adapted
+2024-01-01 00:47:40,RUN058,6.69,1.058,0.167,0,6.99,0.996,0.005,0.076,Small Leak,Low,1,1,Section C,527,S010,Synthetic_Adapted
+2024-01-01 00:47:45,RUN058,7.03,0.997,0.182,0,7.0,0.996,0.007,-0.061,Small Leak,Low,1,1,Section C,224,S004,Synthetic_Adapted
+2024-01-01 00:47:50,RUN058,6.8,1.046,0.193,0,6.96,1.006,0.011,0.049,Small Leak,Low,1,1,Section C,831,S009,Synthetic_Adapted
+2024-01-01 00:47:55,RUN058,6.67,0.937,0.19,0,6.8,1.004,0.01,-0.109,Small Leak,Low,1,1,Section C,957,S001,Synthetic_Adapted
+2024-01-01 00:48:00,RUN058,6.71,0.957,0.181,0,6.78,0.999,0.009,0.02,Small Leak,Low,1,1,Section C,728,S006,Synthetic_Adapted
+2024-01-01 00:48:05,RUN058,7.06,1.012,0.151,0,6.85,0.99,0.015,0.055,Small Leak,Low,1,1,Section C,542,S004,Synthetic_Adapted
+2024-01-01 00:48:10,RUN058,6.48,1.023,0.16,0,6.74,0.995,0.017,0.011,Small Leak,Low,1,1,Section C,642,S005,Synthetic_Adapted
+2024-01-01 00:48:15,RUN058,7.23,1.014,0.143,0,6.83,0.989,0.018,-0.009,Small Leak,Low,1,1,Section C,111,S010,Synthetic_Adapted
+2024-01-01 00:48:20,RUN059,2.73,1.292,0.03,0,2.73,1.292,0.0,0.0,Blockage,Medium,1,0,None,604,S008,Synthetic_Adapted
+2024-01-01 00:48:25,RUN059,2.71,1.388,0.063,0,2.72,1.34,0.017,0.096,Blockage,Medium,1,0,None,229,S001,Synthetic_Adapted
+2024-01-01 00:48:30,RUN059,3.0,1.312,0.044,0,2.81,1.331,0.014,-0.076,Blockage,Medium,1,0,None,270,S003,Synthetic_Adapted
+2024-01-01 00:48:35,RUN059,3.38,1.334,0.079,0,2.96,1.332,0.019,0.022,Blockage,Medium,1,0,None,74,S010,Synthetic_Adapted
+2024-01-01 00:48:40,RUN059,2.5,1.292,0.048,0,2.86,1.324,0.017,-0.042,Blockage,Medium,1,0,None,410,S003,Synthetic_Adapted
+2024-01-01 00:48:45,RUN059,2.76,1.369,0.039,0,2.87,1.339,0.015,0.077,Blockage,Medium,1,0,None,549,S006,Synthetic_Adapted
+2024-01-01 00:48:50,RUN059,3.55,1.292,0.066,0,3.04,1.32,0.015,-0.077,Blockage,Medium,1,0,None,260,S003,Synthetic_Adapted
+2024-01-01 00:48:55,RUN059,2.83,1.404,0.049,0,3.0,1.338,0.014,0.112,Blockage,Medium,1,0,None,453,S009,Synthetic_Adapted
+2024-01-01 00:49:00,RUN059,2.56,1.28,0.022,0,2.84,1.327,0.014,-0.124,Blockage,Medium,1,0,None,298,S007,Synthetic_Adapted
+2024-01-01 00:49:05,RUN059,3.24,1.343,0.053,0,2.99,1.338,0.015,0.063,Blockage,Medium,1,0,None,244,S005,Synthetic_Adapted
+2024-01-01 00:49:10,RUN060,5.97,1.035,0.03,0,5.97,1.035,0.0,0.0,Normal,Normal,0,0,None,789,S009,Synthetic_Adapted
+2024-01-01 00:49:15,RUN060,6.11,1.092,0.04,0,6.04,1.063,0.005,0.057,Normal,Normal,0,0,None,699,S001,Synthetic_Adapted
+2024-01-01 00:49:20,RUN060,5.36,1.085,0.023,0,5.81,1.071,0.007,-0.007,Normal,Normal,0,0,None,640,S004,Synthetic_Adapted
+2024-01-01 00:49:25,RUN060,5.66,1.041,0.055,0,5.78,1.063,0.012,-0.044,Normal,Normal,0,0,None,508,S001,Synthetic_Adapted
+2024-01-01 00:49:30,RUN060,5.51,1.04,0.03,0,5.72,1.059,0.011,-0.001,Normal,Normal,0,0,None,815,S009,Synthetic_Adapted
+2024-01-01 00:49:35,RUN060,5.72,1.036,0.014,0,5.67,1.059,0.014,-0.004,Normal,Normal,0,0,None,667,S004,Synthetic_Adapted
+2024-01-01 00:49:40,RUN060,5.73,1.032,0.005,0,5.6,1.047,0.017,-0.004,Normal,Normal,0,0,None,149,S001,Synthetic_Adapted
+2024-01-01 00:49:45,RUN060,5.37,1.141,0.046,0,5.6,1.058,0.019,0.109,Normal,Normal,0,0,None,122,S008,Synthetic_Adapted
+2024-01-01 00:49:50,RUN060,5.76,1.051,0.013,0,5.62,1.06,0.015,-0.09,Normal,Normal,0,0,None,98,S002,Synthetic_Adapted
+2024-01-01 00:49:55,RUN060,6.12,1.05,0.045,0,5.74,1.062,0.017,-0.001,Normal,Normal,0,0,None,374,S002,Synthetic_Adapted
+2024-01-01 00:50:00,RUN061,9.4,0.595,0.366,0,9.4,0.595,0.0,0.0,Burst,High,1,1,Section B,404,S010,Synthetic_Adapted
+2024-01-01 00:50:05,RUN061,8.94,0.553,0.347,0,9.17,0.574,0.01,-0.042,Burst,High,1,1,Section B,750,S008,Synthetic_Adapted
+2024-01-01 00:50:10,RUN061,8.66,0.556,0.353,0,9.0,0.568,0.008,0.003,Burst,High,1,1,Section B,960,S003,Synthetic_Adapted
+2024-01-01 00:50:15,RUN061,8.78,0.529,0.365,0,8.95,0.558,0.008,-0.027,Burst,High,1,1,Section B,622,S005,Synthetic_Adapted
+2024-01-01 00:50:20,RUN061,8.77,0.466,0.372,0,8.91,0.54,0.009,-0.063,Burst,High,1,1,Section B,651,S008,Synthetic_Adapted
+2024-01-01 00:50:25,RUN061,9.57,0.455,0.362,0,8.94,0.512,0.009,-0.011,Burst,High,1,1,Section B,189,S005,Synthetic_Adapted
+2024-01-01 00:50:30,RUN061,8.72,0.484,0.348,0,8.9,0.498,0.009,0.029,Burst,High,1,1,Section B,572,S002,Synthetic_Adapted
+2024-01-01 00:50:35,RUN061,8.57,0.473,0.389,0,8.88,0.481,0.013,-0.011,Burst,High,1,1,Section B,435,S002,Synthetic_Adapted
+2024-01-01 00:50:40,RUN061,9.14,0.484,0.37,0,8.95,0.472,0.013,0.011,Burst,High,1,1,Section B,207,S007,Synthetic_Adapted
+2024-01-01 00:50:45,RUN061,9.11,0.484,0.396,0,9.02,0.476,0.018,0.0,Burst,High,1,1,Section B,528,S002,Synthetic_Adapted
+2024-01-01 00:50:50,RUN062,5.68,1.088,0.048,0,5.68,1.088,0.0,0.0,Normal,Normal,0,0,None,863,S006,Synthetic_Adapted
+2024-01-01 00:50:55,RUN062,5.28,0.986,0.037,0,5.48,1.037,0.006,-0.102,Normal,Normal,0,0,None,837,S007,Synthetic_Adapted
+2024-01-01 00:51:00,RUN062,5.49,1.063,0.035,0,5.48,1.046,0.006,0.077,Normal,Normal,0,0,None,468,S010,Synthetic_Adapted
+2024-01-01 00:51:05,RUN062,5.54,0.948,0.071,0,5.5,1.021,0.014,-0.115,Normal,Normal,0,0,None,904,S009,Synthetic_Adapted
+2024-01-01 00:51:10,RUN062,5.29,1.104,0.051,0,5.46,1.038,0.013,0.156,Normal,Normal,0,0,None,360,S003,Synthetic_Adapted
+2024-01-01 00:51:15,RUN062,6.6,1.005,0.038,0,5.64,1.021,0.014,-0.099,Normal,Normal,0,0,None,129,S002,Synthetic_Adapted
+2024-01-01 00:51:20,RUN062,5.6,0.998,0.081,0,5.7,1.024,0.018,-0.007,Normal,Normal,0,0,None,296,S006,Synthetic_Adapted
+2024-01-01 00:51:25,RUN062,6.09,1.002,0.038,0,5.82,1.011,0.017,0.004,Normal,Normal,0,0,None,848,S001,Synthetic_Adapted
+2024-01-01 00:51:30,RUN062,5.5,1.058,0.034,0,5.82,1.033,0.017,0.056,Normal,Normal,0,0,None,148,S008,Synthetic_Adapted
+2024-01-01 00:51:35,RUN062,5.99,1.065,0.025,0,5.96,1.026,0.019,0.007,Normal,Normal,0,0,None,138,S004,Synthetic_Adapted
+2024-01-01 00:51:40,RUN063,2.98,1.306,0.058,0,2.98,1.306,0.0,0.0,Blockage,Medium,1,0,None,258,S005,Synthetic_Adapted
+2024-01-01 00:51:45,RUN063,3.2,1.323,0.017,0,3.09,1.315,0.021,0.017,Blockage,Medium,1,0,None,37,S002,Synthetic_Adapted
+2024-01-01 00:51:50,RUN063,2.91,1.362,0.05,0,3.03,1.33,0.018,0.039,Blockage,Medium,1,0,None,564,S004,Synthetic_Adapted
+2024-01-01 00:51:55,RUN063,3.46,1.326,0.051,0,3.14,1.329,0.016,-0.036,Blockage,Medium,1,0,None,84,S006,Synthetic_Adapted
+2024-01-01 00:52:00,RUN063,2.54,1.3,0.025,0,3.02,1.323,0.016,-0.026,Blockage,Medium,1,0,None,139,S010,Synthetic_Adapted
+2024-01-01 00:52:05,RUN063,2.62,1.333,0.059,0,2.95,1.329,0.016,0.033,Blockage,Medium,1,0,None,316,S001,Synthetic_Adapted
+2024-01-01 00:52:10,RUN063,2.81,1.324,0.071,0,2.87,1.329,0.015,-0.009,Blockage,Medium,1,0,None,401,S003,Synthetic_Adapted
+2024-01-01 00:52:15,RUN063,2.38,1.263,0.019,0,2.76,1.309,0.02,-0.061,Blockage,Medium,1,0,None,476,S003,Synthetic_Adapted
+2024-01-01 00:52:20,RUN063,3.14,1.238,0.046,0,2.7,1.292,0.02,-0.025,Blockage,Medium,1,0,None,214,S007,Synthetic_Adapted
+2024-01-01 00:52:25,RUN063,2.59,1.387,0.037,0,2.71,1.309,0.018,0.149,Blockage,Medium,1,0,None,677,S008,Synthetic_Adapted
+2024-01-01 00:52:30,RUN064,7.7,0.805,0.247,0,7.7,0.805,0.0,0.0,Small Leak,Medium,1,1,Section B,902,S010,Synthetic_Adapted
+2024-01-01 00:52:35,RUN064,7.71,0.765,0.217,0,7.71,0.785,0.015,-0.04,Small Leak,Medium,1,1,Section B,2,S007,Synthetic_Adapted
+2024-01-01 00:52:40,RUN064,7.46,0.892,0.207,0,7.62,0.821,0.017,0.127,Small Leak,Medium,1,1,Section B,964,S008,Synthetic_Adapted
+2024-01-01 00:52:45,RUN064,7.6,0.82,0.201,0,7.62,0.821,0.018,-0.072,Small Leak,Medium,1,1,Section B,524,S010,Synthetic_Adapted
+2024-01-01 00:52:50,RUN064,8.01,0.872,0.228,0,7.7,0.831,0.016,0.052,Small Leak,Medium,1,1,Section B,186,S006,Synthetic_Adapted
+2024-01-01 00:52:55,RUN064,7.86,0.831,0.214,0,7.73,0.836,0.009,-0.041,Small Leak,Medium,1,1,Section B,499,S007,Synthetic_Adapted
+2024-01-01 00:53:00,RUN064,8.27,0.846,0.173,0,7.84,0.852,0.018,0.015,Small Leak,Medium,1,1,Section B,839,S008,Synthetic_Adapted
+2024-01-01 00:53:05,RUN064,7.31,0.807,0.214,0,7.81,0.835,0.019,-0.039,Small Leak,Medium,1,1,Section B,842,S001,Synthetic_Adapted
+2024-01-01 00:53:10,RUN064,7.63,0.779,0.224,0,7.82,0.827,0.02,-0.028,Small Leak,Medium,1,1,Section B,124,S002,Synthetic_Adapted
+2024-01-01 00:53:15,RUN064,7.28,0.813,0.201,0,7.67,0.815,0.018,0.034,Small Leak,Medium,1,1,Section B,652,S006,Synthetic_Adapted
+2024-01-01 00:53:20,RUN065,1.22,0.419,0.115,1,1.22,0.419,0.0,0.0,Low Tank,High,1,0,None,840,S005,Synthetic_Adapted
+2024-01-01 00:53:25,RUN065,2.18,0.3,0.116,1,1.7,0.359,0.001,-0.119,Low Tank,High,1,0,None,127,S010,Synthetic_Adapted
+2024-01-01 00:53:30,RUN065,2.27,0.332,0.129,1,1.89,0.35,0.006,0.032,Low Tank,High,1,0,None,558,S009,Synthetic_Adapted
+2024-01-01 00:53:35,RUN065,1.75,0.249,0.076,1,1.85,0.325,0.02,-0.083,Low Tank,High,1,0,None,606,S007,Synthetic_Adapted
+2024-01-01 00:53:40,RUN065,2.28,0.376,0.094,1,1.94,0.335,0.019,0.127,Low Tank,High,1,0,None,929,S003,Synthetic_Adapted
+2024-01-01 00:53:45,RUN065,2.05,0.312,0.129,1,2.11,0.314,0.021,-0.064,Low Tank,High,1,0,None,47,S007,Synthetic_Adapted
+2024-01-01 00:53:50,RUN065,2.02,0.307,0.156,1,2.07,0.315,0.028,-0.005,Low Tank,High,1,0,None,963,S006,Synthetic_Adapted
+2024-01-01 00:53:55,RUN065,1.67,0.312,0.107,1,1.95,0.311,0.028,0.005,Low Tank,High,1,0,None,893,S006,Synthetic_Adapted
+2024-01-01 00:54:00,RUN065,2.36,0.392,0.138,1,2.08,0.34,0.022,0.08,Low Tank,High,1,0,None,766,S005,Synthetic_Adapted
+2024-01-01 00:54:05,RUN065,2.24,0.395,0.126,1,2.07,0.344,0.016,0.003,Low Tank,High,1,0,None,147,S007,Synthetic_Adapted
+2024-01-01 00:54:10,RUN066,5.74,1.038,0.04,0,5.74,1.038,0.0,0.0,Normal,Normal,0,0,None,12,S009,Synthetic_Adapted
+2024-01-01 00:54:15,RUN066,6.14,0.993,0.023,0,5.94,1.016,0.009,-0.045,Normal,Normal,0,0,None,603,S004,Synthetic_Adapted
+2024-01-01 00:54:20,RUN066,6.27,0.992,0.028,0,6.05,1.008,0.007,-0.001,Normal,Normal,0,0,None,281,S006,Synthetic_Adapted
+2024-01-01 00:54:25,RUN066,6.24,1.075,0.05,0,6.1,1.024,0.011,0.083,Normal,Normal,0,0,None,383,S003,Synthetic_Adapted
+2024-01-01 00:54:30,RUN066,6.7,1.01,0.045,0,6.22,1.022,0.01,-0.065,Normal,Normal,0,0,None,285,S004,Synthetic_Adapted
+2024-01-01 00:54:35,RUN066,5.84,1.121,0.037,0,6.24,1.038,0.01,0.111,Normal,Normal,0,0,None,722,S003,Synthetic_Adapted
+2024-01-01 00:54:40,RUN066,6.06,1.045,0.038,0,6.22,1.049,0.007,-0.076,Normal,Normal,0,0,None,375,S006,Synthetic_Adapted
+2024-01-01 00:54:45,RUN066,6.43,1.031,0.014,0,6.25,1.056,0.012,-0.014,Normal,Normal,0,0,None,17,S007,Synthetic_Adapted
+2024-01-01 00:54:50,RUN066,6.1,1.066,0.059,0,6.23,1.055,0.015,0.035,Normal,Normal,0,0,None,609,S002,Synthetic_Adapted
+2024-01-01 00:54:55,RUN066,6.11,1.099,0.052,0,6.11,1.072,0.015,0.033,Normal,Normal,0,0,None,671,S009,Synthetic_Adapted
+2024-01-01 00:55:00,RUN067,7.16,0.796,0.264,0,7.16,0.796,0.0,0.0,Small Leak,Medium,1,1,Section C,935,S004,Synthetic_Adapted
+2024-01-01 00:55:05,RUN067,7.75,0.851,0.239,0,7.46,0.824,0.013,0.055,Small Leak,Medium,1,1,Section C,672,S009,Synthetic_Adapted
+2024-01-01 00:55:10,RUN067,7.33,0.888,0.262,0,7.41,0.845,0.011,0.037,Small Leak,Medium,1,1,Section C,55,S009,Synthetic_Adapted
+2024-01-01 00:55:15,RUN067,7.64,0.786,0.301,0,7.47,0.83,0.022,-0.102,Small Leak,Medium,1,1,Section C,968,S002,Synthetic_Adapted
+2024-01-01 00:55:20,RUN067,7.67,0.689,0.237,0,7.51,0.802,0.023,-0.097,Small Leak,Medium,1,1,Section C,415,S010,Synthetic_Adapted
+2024-01-01 00:55:25,RUN067,7.51,0.842,0.238,0,7.58,0.811,0.025,0.153,Small Leak,Medium,1,1,Section C,72,S010,Synthetic_Adapted
+2024-01-01 00:55:30,RUN067,8.01,0.874,0.247,0,7.63,0.816,0.024,0.032,Small Leak,Medium,1,1,Section C,22,S009,Synthetic_Adapted
+2024-01-01 00:55:35,RUN067,7.55,0.894,0.207,0,7.68,0.817,0.031,0.02,Small Leak,Medium,1,1,Section C,343,S010,Synthetic_Adapted
+2024-01-01 00:55:40,RUN067,7.76,0.872,0.226,0,7.7,0.834,0.014,-0.022,Small Leak,Medium,1,1,Section C,209,S005,Synthetic_Adapted
+2024-01-01 00:55:45,RUN067,8.21,0.878,0.261,0,7.81,0.872,0.018,0.006,Small Leak,Medium,1,1,Section C,872,S007,Synthetic_Adapted
+2024-01-01 00:55:50,RUN068,6.7,0.99,0.158,0,6.7,0.99,0.0,0.0,Small Leak,Low,1,1,Section C,19,S004,Synthetic_Adapted
+2024-01-01 00:55:55,RUN068,6.29,1.057,0.176,0,6.5,1.023,0.009,0.067,Small Leak,Low,1,1,Section C,272,S007,Synthetic_Adapted
+2024-01-01 00:56:00,RUN068,7.3,0.967,0.171,0,6.76,1.005,0.008,-0.09,Small Leak,Low,1,1,Section C,504,S006,Synthetic_Adapted
+2024-01-01 00:56:05,RUN068,6.88,1.092,0.127,0,6.79,1.026,0.019,0.125,Small Leak,Low,1,1,Section C,365,S005,Synthetic_Adapted
+2024-01-01 00:56:10,RUN068,7.1,0.901,0.169,0,6.85,1.001,0.018,-0.191,Small Leak,Low,1,1,Section C,706,S007,Synthetic_Adapted
+2024-01-01 00:56:15,RUN068,7.16,0.99,0.169,0,6.95,1.001,0.018,0.089,Small Leak,Low,1,1,Section C,79,S003,Synthetic_Adapted
+2024-01-01 00:56:20,RUN068,6.98,0.938,0.157,0,7.08,0.978,0.017,-0.052,Small Leak,Low,1,1,Section C,687,S002,Synthetic_Adapted
+2024-01-01 00:56:25,RUN068,6.38,0.921,0.114,0,6.9,0.968,0.023,-0.017,Small Leak,Low,1,1,Section C,743,S007,Synthetic_Adapted
+2024-01-01 00:56:30,RUN068,6.78,0.98,0.164,0,6.88,0.946,0.021,0.059,Small Leak,Low,1,1,Section C,801,S008,Synthetic_Adapted
+2024-01-01 00:56:35,RUN068,6.3,0.995,0.148,0,6.72,0.965,0.02,0.015,Small Leak,Low,1,1,Section C,206,S007,Synthetic_Adapted
+2024-01-01 00:56:40,RUN069,2.85,1.211,0.024,0,2.85,1.211,0.0,0.0,Blockage,Medium,1,0,None,653,S001,Synthetic_Adapted
+2024-01-01 00:56:45,RUN069,3.52,1.188,0.076,0,3.19,1.2,0.026,-0.023,Blockage,Medium,1,0,None,13,S008,Synthetic_Adapted
+2024-01-01 00:56:50,RUN069,2.98,1.162,0.06,0,3.12,1.187,0.022,-0.026,Blockage,Medium,1,0,None,747,S010,Synthetic_Adapted
+2024-01-01 00:56:55,RUN069,3.13,1.261,0.052,0,3.12,1.206,0.019,0.099,Blockage,Medium,1,0,None,151,S007,Synthetic_Adapted
+2024-01-01 00:57:00,RUN069,3.24,1.312,0.064,0,3.14,1.227,0.017,0.051,Blockage,Medium,1,0,None,29,S001,Synthetic_Adapted
+2024-01-01 00:57:05,RUN069,2.42,1.361,0.04,0,3.06,1.257,0.012,0.049,Blockage,Medium,1,0,None,353,S003,Synthetic_Adapted
+2024-01-01 00:57:10,RUN069,3.45,1.318,0.05,0,3.04,1.283,0.008,-0.043,Blockage,Medium,1,0,None,303,S001,Synthetic_Adapted
+2024-01-01 00:57:15,RUN069,3.3,1.331,0.091,0,3.11,1.317,0.018,0.013,Blockage,Medium,1,0,None,911,S007,Synthetic_Adapted
+2024-01-01 00:57:20,RUN069,2.85,1.279,0.053,0,3.05,1.32,0.017,-0.052,Blockage,Medium,1,0,None,112,S004,Synthetic_Adapted
+2024-01-01 00:57:25,RUN069,2.83,1.321,0.067,0,2.97,1.322,0.018,0.042,Blockage,Medium,1,0,None,862,S008,Synthetic_Adapted
+2024-01-01 00:57:30,RUN070,5.93,1.097,0.011,0,5.93,1.097,0.0,0.0,Normal,Normal,0,0,None,428,S001,Synthetic_Adapted
+2024-01-01 00:57:35,RUN070,5.96,1.052,0.005,0,5.95,1.075,0.003,-0.045,Normal,Normal,0,0,None,38,S005,Synthetic_Adapted
+2024-01-01 00:57:40,RUN070,5.44,1.067,0.03,0,5.78,1.072,0.011,0.015,Normal,Normal,0,0,None,275,S002,Synthetic_Adapted
+2024-01-01 00:57:45,RUN070,6.04,1.006,0.038,0,5.84,1.055,0.013,-0.061,Normal,Normal,0,0,None,961,S002,Synthetic_Adapted
+2024-01-01 00:57:50,RUN070,5.51,1.008,0.053,0,5.78,1.046,0.018,0.002,Normal,Normal,0,0,None,704,S007,Synthetic_Adapted
+2024-01-01 00:57:55,RUN070,6.15,1.029,0.07,0,5.82,1.032,0.022,0.021,Normal,Normal,0,0,None,791,S007,Synthetic_Adapted
+2024-01-01 00:58:00,RUN070,5.97,1.11,0.034,0,5.82,1.044,0.015,0.081,Normal,Normal,0,0,None,436,S002,Synthetic_Adapted
+2024-01-01 00:58:05,RUN070,5.34,1.159,0.025,0,5.8,1.062,0.016,0.049,Normal,Normal,0,0,None,43,S003,Synthetic_Adapted
+2024-01-01 00:58:10,RUN070,5.73,1.106,0.05,0,5.74,1.082,0.016,-0.053,Normal,Normal,0,0,None,509,S003,Synthetic_Adapted
+2024-01-01 00:58:15,RUN070,5.86,1.07,0.054,0,5.81,1.095,0.016,-0.036,Normal,Normal,0,0,None,441,S004,Synthetic_Adapted
+2024-01-01 00:58:20,RUN071,2.7,1.295,0.058,0,2.7,1.295,0.0,0.0,Blockage,Medium,1,0,None,816,S003,Synthetic_Adapted
+2024-01-01 00:58:25,RUN071,3.04,1.29,0.055,0,2.87,1.292,0.002,-0.005,Blockage,Medium,1,0,None,765,S008,Synthetic_Adapted
+2024-01-01 00:58:30,RUN071,3.34,1.339,0.068,0,3.03,1.308,0.006,0.049,Blockage,Medium,1,0,None,36,S003,Synthetic_Adapted
+2024-01-01 00:58:35,RUN071,2.94,1.363,0.048,0,3.0,1.322,0.007,0.024,Blockage,Medium,1,0,None,217,S009,Synthetic_Adapted
+2024-01-01 00:58:40,RUN071,2.9,1.256,0.071,0,2.98,1.309,0.008,-0.107,Blockage,Medium,1,0,None,581,S003,Synthetic_Adapted
+2024-01-01 00:58:45,RUN071,2.86,1.359,0.076,0,3.02,1.321,0.01,0.103,Blockage,Medium,1,0,None,692,S005,Synthetic_Adapted
+2024-01-01 00:58:50,RUN071,2.55,1.341,0.026,0,2.92,1.332,0.019,-0.018,Blockage,Medium,1,0,None,834,S005,Synthetic_Adapted
+2024-01-01 00:58:55,RUN071,3.13,1.254,0.075,0,2.88,1.315,0.019,-0.087,Blockage,Medium,1,0,None,199,S007,Synthetic_Adapted
+2024-01-01 00:59:00,RUN071,2.77,1.366,0.039,0,2.84,1.315,0.021,0.112,Blockage,Medium,1,0,None,535,S001,Synthetic_Adapted
+2024-01-01 00:59:05,RUN071,3.32,1.385,0.058,0,2.93,1.341,0.02,0.019,Blockage,Medium,1,0,None,583,S007,Synthetic_Adapted
+2024-01-01 00:59:10,RUN072,6.32,1.012,0.011,0,6.32,1.012,0.0,0.0,Normal,Normal,0,0,None,838,S002,Synthetic_Adapted
+2024-01-01 00:59:15,RUN072,6.45,1.023,0.025,0,6.38,1.018,0.007,0.011,Normal,Normal,0,0,None,889,S005,Synthetic_Adapted
+2024-01-01 00:59:20,RUN072,5.88,1.127,0.005,0,6.22,1.054,0.008,0.104,Normal,Normal,0,0,None,630,S001,Synthetic_Adapted
+2024-01-01 00:59:25,RUN072,6.54,1.057,0.005,0,6.3,1.055,0.008,-0.07,Normal,Normal,0,0,None,385,S001,Synthetic_Adapted
+2024-01-01 00:59:30,RUN072,6.35,1.102,0.013,0,6.31,1.064,0.007,0.045,Normal,Normal,0,0,None,806,S001,Synthetic_Adapted
+2024-01-01 00:59:35,RUN072,5.48,1.06,0.005,0,6.14,1.074,0.008,-0.042,Normal,Normal,0,0,None,331,S003,Synthetic_Adapted
+2024-01-01 00:59:40,RUN072,5.84,1.005,0.005,0,6.02,1.07,0.003,-0.055,Normal,Normal,0,0,None,808,S006,Synthetic_Adapted
+2024-01-01 00:59:45,RUN072,6.31,1.093,0.02,0,6.1,1.063,0.006,0.088,Normal,Normal,0,0,None,866,S005,Synthetic_Adapted
+2024-01-01 00:59:50,RUN072,5.77,1.092,0.013,0,5.95,1.07,0.006,-0.001,Normal,Normal,0,0,None,246,S004,Synthetic_Adapted
+2024-01-01 00:59:55,RUN072,6.26,1.048,0.046,0,5.93,1.06,0.015,-0.044,Normal,Normal,0,0,None,689,S004,Synthetic_Adapted
+2024-01-01 01:00:00,RUN073,1.72,0.264,0.157,1,1.72,0.264,0.0,0.0,Low Tank,High,1,0,None,770,S001,Synthetic_Adapted
+2024-01-01 01:00:05,RUN073,2.24,0.31,0.149,1,1.98,0.287,0.004,0.046,Low Tank,High,1,0,None,391,S001,Synthetic_Adapted
+2024-01-01 01:00:10,RUN073,2.54,0.401,0.136,1,2.17,0.325,0.009,0.091,Low Tank,High,1,0,None,53,S008,Synthetic_Adapted
+2024-01-01 01:00:15,RUN073,2.08,0.389,0.127,1,2.15,0.341,0.012,-0.012,Low Tank,High,1,0,None,243,S005,Synthetic_Adapted
+2024-01-01 01:00:20,RUN073,2.88,0.319,0.154,1,2.29,0.337,0.011,-0.07,Low Tank,High,1,0,None,813,S010,Synthetic_Adapted
+2024-01-01 01:00:25,RUN073,2.17,0.325,0.135,1,2.38,0.349,0.01,0.006,Low Tank,High,1,0,None,23,S005,Synthetic_Adapted
+2024-01-01 01:00:30,RUN073,2.32,0.323,0.124,1,2.4,0.351,0.01,-0.002,Low Tank,High,1,0,None,641,S010,Synthetic_Adapted
+2024-01-01 01:00:35,RUN073,2.32,0.31,0.146,1,2.35,0.333,0.011,-0.013,Low Tank,High,1,0,None,414,S006,Synthetic_Adapted
+2024-01-01 01:00:40,RUN073,1.84,0.293,0.184,1,2.31,0.314,0.02,-0.017,Low Tank,High,1,0,None,543,S005,Synthetic_Adapted
+2024-01-01 01:00:45,RUN073,2.17,0.365,0.134,1,2.16,0.323,0.021,0.072,Low Tank,High,1,0,None,85,S006,Synthetic_Adapted
+2024-01-01 01:00:50,RUN074,2.34,0.394,0.141,1,2.34,0.394,0.0,0.0,Low Tank,High,1,0,None,452,S007,Synthetic_Adapted
+2024-01-01 01:00:55,RUN074,2.3,0.364,0.083,1,2.32,0.379,0.029,-0.03,Low Tank,High,1,0,None,198,S010,Synthetic_Adapted
+2024-01-01 01:01:00,RUN074,1.71,0.377,0.121,1,2.12,0.378,0.024,0.013,Low Tank,High,1,0,None,523,S006,Synthetic_Adapted
+2024-01-01 01:01:05,RUN074,3.02,0.421,0.14,1,2.34,0.389,0.023,0.044,Low Tank,High,1,0,None,538,S002,Synthetic_Adapted
+2024-01-01 01:01:10,RUN074,2.89,0.28,0.132,1,2.45,0.367,0.021,-0.141,Low Tank,High,1,0,None,95,S008,Synthetic_Adapted
+2024-01-01 01:01:15,RUN074,2.53,0.392,0.116,1,2.49,0.367,0.02,0.112,Low Tank,High,1,0,None,405,S006,Synthetic_Adapted
+2024-01-01 01:01:20,RUN074,2.24,0.354,0.123,1,2.48,0.365,0.009,-0.038,Low Tank,High,1,0,None,255,S009,Synthetic_Adapted
+2024-01-01 01:01:25,RUN074,2.11,0.369,0.115,1,2.56,0.363,0.01,0.015,Low Tank,High,1,0,None,116,S008,Synthetic_Adapted
+2024-01-01 01:01:30,RUN074,2.43,0.371,0.1,1,2.44,0.353,0.011,0.002,Low Tank,High,1,0,None,898,S010,Synthetic_Adapted
+2024-01-01 01:01:35,RUN074,1.83,0.324,0.127,1,2.23,0.362,0.009,-0.047,Low Tank,High,1,0,None,537,S006,Synthetic_Adapted
+2024-01-01 01:01:40,RUN075,8.67,0.471,0.307,0,8.67,0.471,0.0,0.0,Burst,High,1,1,Section A,934,S006,Synthetic_Adapted
+2024-01-01 01:01:45,RUN075,9.34,0.404,0.297,0,9.0,0.438,0.005,-0.067,Burst,High,1,1,Section A,800,S009,Synthetic_Adapted
+2024-01-01 01:01:50,RUN075,8.81,0.51,0.321,0,8.94,0.462,0.01,0.106,Burst,High,1,1,Section A,631,S004,Synthetic_Adapted
+2024-01-01 01:01:55,RUN075,8.95,0.499,0.323,0,8.94,0.471,0.011,-0.011,Burst,High,1,1,Section A,771,S001,Synthetic_Adapted
+2024-01-01 01:02:00,RUN075,9.03,0.455,0.297,0,8.96,0.468,0.011,-0.044,Burst,High,1,1,Section A,649,S009,Synthetic_Adapted
+2024-01-01 01:02:05,RUN075,8.91,0.484,0.316,0,9.01,0.47,0.011,0.029,Burst,High,1,1,Section A,465,S002,Synthetic_Adapted
+2024-01-01 01:02:10,RUN075,8.76,0.382,0.328,0,8.89,0.466,0.011,-0.102,Burst,High,1,1,Section A,287,S005,Synthetic_Adapted
+2024-01-01 01:02:15,RUN075,8.31,0.505,0.318,0,8.79,0.465,0.011,0.123,Burst,High,1,1,Section A,325,S006,Synthetic_Adapted
+2024-01-01 01:02:20,RUN075,8.86,0.511,0.297,0,8.77,0.467,0.012,0.006,Burst,High,1,1,Section A,764,S001,Synthetic_Adapted
+2024-01-01 01:02:25,RUN075,8.99,0.465,0.294,0,8.77,0.469,0.013,-0.046,Burst,High,1,1,Section A,450,S004,Synthetic_Adapted
+2024-01-01 01:02:30,RUN076,2.76,1.315,0.083,0,2.76,1.315,0.0,0.0,Blockage,Medium,1,0,None,971,S010,Synthetic_Adapted
+2024-01-01 01:02:35,RUN076,2.64,1.296,0.054,0,2.7,1.305,0.015,-0.019,Blockage,Medium,1,0,None,24,S008,Synthetic_Adapted
+2024-01-01 01:02:40,RUN076,2.63,1.243,0.072,0,2.68,1.285,0.012,-0.053,Blockage,Medium,1,0,None,751,S009,Synthetic_Adapted
+2024-01-01 01:02:45,RUN076,2.9,1.263,0.031,0,2.73,1.279,0.02,0.02,Blockage,Medium,1,0,None,623,S004,Synthetic_Adapted
+2024-01-01 01:02:50,RUN076,2.47,1.32,0.061,0,2.68,1.287,0.018,0.057,Blockage,Medium,1,0,None,959,S009,Synthetic_Adapted
+2024-01-01 01:02:55,RUN076,2.7,1.341,0.025,0,2.67,1.293,0.018,0.021,Blockage,Medium,1,0,None,540,S006,Synthetic_Adapted
+2024-01-01 01:03:00,RUN076,3.5,1.35,0.062,0,2.84,1.303,0.019,0.009,Blockage,Medium,1,0,None,118,S008,Synthetic_Adapted
+2024-01-01 01:03:05,RUN076,2.81,1.259,0.071,0,2.88,1.307,0.018,-0.091,Blockage,Medium,1,0,None,277,S002,Synthetic_Adapted
+2024-01-01 01:03:10,RUN076,2.9,1.328,0.02,0,2.88,1.32,0.021,0.069,Blockage,Medium,1,0,None,792,S009,Synthetic_Adapted
+2024-01-01 01:03:15,RUN076,2.46,1.242,0.063,0,2.87,1.304,0.021,-0.086,Blockage,Medium,1,0,None,318,S007,Synthetic_Adapted
+2024-01-01 01:03:20,RUN077,2.56,0.312,0.123,1,2.56,0.312,0.0,0.0,Low Tank,High,1,0,None,605,S005,Synthetic_Adapted
+2024-01-01 01:03:25,RUN077,2.38,0.341,0.113,1,2.47,0.327,0.005,0.029,Low Tank,High,1,0,None,133,S006,Synthetic_Adapted
+2024-01-01 01:03:30,RUN077,2.69,0.372,0.094,1,2.54,0.342,0.012,0.031,Low Tank,High,1,0,None,824,S005,Synthetic_Adapted
+2024-01-01 01:03:35,RUN077,2.22,0.409,0.113,1,2.46,0.358,0.01,0.037,Low Tank,High,1,0,None,474,S002,Synthetic_Adapted
+2024-01-01 01:03:40,RUN077,2.25,0.339,0.141,1,2.42,0.355,0.015,-0.07,Low Tank,High,1,0,None,987,S002,Synthetic_Adapted
+2024-01-01 01:03:45,RUN077,2.04,0.323,0.115,1,2.32,0.357,0.015,-0.016,Low Tank,High,1,0,None,891,S004,Synthetic_Adapted
+2024-01-01 01:03:50,RUN077,2.29,0.338,0.098,1,2.3,0.356,0.017,0.015,Low Tank,High,1,0,None,778,S008,Synthetic_Adapted
+2024-01-01 01:03:55,RUN077,1.93,0.367,0.1,1,2.15,0.355,0.015,0.029,Low Tank,High,1,0,None,307,S007,Synthetic_Adapted
+2024-01-01 01:04:00,RUN077,2.53,0.398,0.126,1,2.21,0.353,0.016,0.031,Low Tank,High,1,0,None,320,S007,Synthetic_Adapted
+2024-01-01 01:04:05,RUN077,2.23,0.314,0.126,1,2.2,0.348,0.012,-0.084,Low Tank,High,1,0,None,102,S003,Synthetic_Adapted
+2024-01-01 01:04:10,RUN078,3.1,1.311,0.08,0,3.1,1.311,0.0,0.0,Blockage,Medium,1,0,None,156,S003,Synthetic_Adapted
+2024-01-01 01:04:15,RUN078,3.89,1.322,0.055,0,3.5,1.317,0.013,0.011,Blockage,Medium,1,0,None,497,S005,Synthetic_Adapted
+2024-01-01 01:04:20,RUN078,3.17,1.242,0.061,0,3.39,1.292,0.011,-0.08,Blockage,Medium,1,0,None,421,S003,Synthetic_Adapted
+2024-01-01 01:04:25,RUN078,3.26,1.275,0.066,0,3.35,1.288,0.009,0.033,Blockage,Medium,1,0,None,984,S003,Synthetic_Adapted
+2024-01-01 01:04:30,RUN078,3.02,1.196,0.047,0,3.29,1.269,0.011,-0.079,Blockage,Medium,1,0,None,698,S010,Synthetic_Adapted
+2024-01-01 01:04:35,RUN078,3.28,1.248,0.079,0,3.32,1.257,0.011,0.052,Blockage,Medium,1,0,None,521,S009,Synthetic_Adapted
+2024-01-01 01:04:40,RUN078,2.99,1.32,0.086,0,3.14,1.256,0.014,0.072,Blockage,Medium,1,0,None,267,S008,Synthetic_Adapted
+2024-01-01 01:04:45,RUN078,3.37,1.263,0.076,0,3.18,1.26,0.014,-0.057,Blockage,Medium,1,0,None,822,S004,Synthetic_Adapted
+2024-01-01 01:04:50,RUN078,3.74,1.28,0.071,0,3.28,1.261,0.013,0.017,Blockage,Medium,1,0,None,650,S010,Synthetic_Adapted
+2024-01-01 01:04:55,RUN078,2.83,1.263,0.069,0,3.24,1.275,0.006,-0.017,Blockage,Medium,1,0,None,883,S005,Synthetic_Adapted
+2024-01-01 01:05:00,RUN079,1.99,0.393,0.122,1,1.99,0.393,0.0,0.0,Low Tank,High,1,0,None,208,S004,Synthetic_Adapted
+2024-01-01 01:05:05,RUN079,2.51,0.388,0.111,1,2.25,0.391,0.005,-0.005,Low Tank,High,1,0,None,980,S004,Synthetic_Adapted
+2024-01-01 01:05:10,RUN079,2.55,0.367,0.129,1,2.35,0.383,0.007,-0.021,Low Tank,High,1,0,None,823,S001,Synthetic_Adapted
+2024-01-01 01:05:15,RUN079,2.68,0.333,0.113,1,2.43,0.37,0.007,-0.034,Low Tank,High,1,0,None,637,S005,Synthetic_Adapted
+2024-01-01 01:05:20,RUN079,2.07,0.399,0.138,1,2.36,0.376,0.01,0.066,Low Tank,High,1,0,None,337,S006,Synthetic_Adapted
+2024-01-01 01:05:25,RUN079,1.84,0.368,0.122,1,2.33,0.371,0.01,-0.031,Low Tank,High,1,0,None,16,S003,Synthetic_Adapted
+2024-01-01 01:05:30,RUN079,2.76,0.353,0.129,1,2.38,0.364,0.008,-0.015,Low Tank,High,1,0,None,585,S009,Synthetic_Adapted
+2024-01-01 01:05:35,RUN079,2.17,0.403,0.118,1,2.3,0.371,0.009,0.05,Low Tank,High,1,0,None,378,S007,Synthetic_Adapted
+2024-01-01 01:05:40,RUN079,1.86,0.378,0.128,1,2.14,0.38,0.007,-0.025,Low Tank,High,1,0,None,259,S005,Synthetic_Adapted
+2024-01-01 01:05:45,RUN079,2.48,0.405,0.101,1,2.22,0.381,0.01,0.027,Low Tank,High,1,0,None,113,S006,Synthetic_Adapted
+2024-01-01 01:05:50,RUN080,3.84,1.227,0.057,0,3.84,1.227,0.0,0.0,Blockage,Medium,1,0,None,619,S010,Synthetic_Adapted
+2024-01-01 01:05:55,RUN080,3.22,1.336,0.059,0,3.53,1.282,0.001,0.109,Blockage,Medium,1,0,None,153,S003,Synthetic_Adapted
+2024-01-01 01:06:00,RUN080,3.07,1.315,0.048,0,3.38,1.293,0.005,-0.021,Blockage,Medium,1,0,None,9,S010,Synthetic_Adapted
+2024-01-01 01:06:05,RUN080,3.14,1.341,0.064,0,3.32,1.305,0.006,0.026,Blockage,Medium,1,0,None,812,S001,Synthetic_Adapted
+2024-01-01 01:06:10,RUN080,3.03,1.227,0.047,0,3.26,1.289,0.007,-0.114,Blockage,Medium,1,0,None,781,S007,Synthetic_Adapted
+2024-01-01 01:06:15,RUN080,3.7,1.245,0.081,0,3.23,1.293,0.012,0.018,Blockage,Medium,1,0,None,10,S004,Synthetic_Adapted
+2024-01-01 01:06:20,RUN080,2.99,1.321,0.04,0,3.19,1.29,0.015,0.076,Blockage,Medium,1,0,None,530,S002,Synthetic_Adapted
+2024-01-01 01:06:25,RUN080,3.74,1.361,0.069,0,3.32,1.299,0.015,0.04,Blockage,Medium,1,0,None,327,S004,Synthetic_Adapted
+2024-01-01 01:06:30,RUN080,3.61,1.197,0.026,0,3.41,1.27,0.02,-0.164,Blockage,Medium,1,0,None,519,S003,Synthetic_Adapted
+2024-01-01 01:06:35,RUN080,3.53,1.232,0.086,0,3.51,1.271,0.023,0.035,Blockage,Medium,1,0,None,711,S007,Synthetic_Adapted
+2024-01-01 01:06:40,RUN081,8.88,0.423,0.281,0,8.88,0.423,0.0,0.0,Burst,High,1,1,Section A,376,S004,Synthetic_Adapted
+2024-01-01 01:06:45,RUN081,9.34,0.441,0.29,0,9.11,0.432,0.004,0.018,Burst,High,1,1,Section A,525,S008,Synthetic_Adapted
+2024-01-01 01:06:50,RUN081,8.53,0.435,0.305,0,8.92,0.433,0.01,-0.006,Burst,High,1,1,Section A,170,S008,Synthetic_Adapted
+2024-01-01 01:06:55,RUN081,9.3,0.425,0.294,0,9.01,0.431,0.009,-0.01,Burst,High,1,1,Section A,315,S010,Synthetic_Adapted
+2024-01-01 01:07:00,RUN081,8.82,0.438,0.282,0,8.97,0.432,0.009,0.013,Burst,High,1,1,Section A,576,S001,Synthetic_Adapted
+2024-01-01 01:07:05,RUN081,9.41,0.356,0.28,0,9.08,0.419,0.009,-0.082,Burst,High,1,1,Section A,264,S010,Synthetic_Adapted
+2024-01-01 01:07:10,RUN081,8.61,0.414,0.309,0,8.93,0.414,0.012,0.058,Burst,High,1,1,Section A,94,S003,Synthetic_Adapted
+2024-01-01 01:07:15,RUN081,8.91,0.495,0.303,0,9.01,0.426,0.011,0.081,Burst,High,1,1,Section A,496,S006,Synthetic_Adapted
+2024-01-01 01:07:20,RUN081,9.46,0.458,0.29,0,9.04,0.432,0.011,-0.037,Burst,High,1,1,Section A,5,S003,Synthetic_Adapted
+2024-01-01 01:07:25,RUN081,9.34,0.417,0.289,0,9.15,0.428,0.01,-0.041,Burst,High,1,1,Section A,473,S003,Synthetic_Adapted
+2024-01-01 01:07:30,RUN082,8.49,0.512,0.362,0,8.49,0.512,0.0,0.0,Burst,High,1,1,Section B,602,S008,Synthetic_Adapted
+2024-01-01 01:07:35,RUN082,8.96,0.531,0.353,0,8.73,0.522,0.005,0.019,Burst,High,1,1,Section B,660,S004,Synthetic_Adapted
+2024-01-01 01:07:40,RUN082,9.32,0.644,0.359,0,8.92,0.562,0.004,0.113,Burst,High,1,1,Section B,178,S002,Synthetic_Adapted
+2024-01-01 01:07:45,RUN082,9.74,0.522,0.353,0,9.13,0.552,0.004,-0.122,Burst,High,1,1,Section B,439,S005,Synthetic_Adapted
+2024-01-01 01:07:50,RUN082,9.15,0.544,0.349,0,9.13,0.551,0.005,0.022,Burst,High,1,1,Section B,387,S008,Synthetic_Adapted
+2024-01-01 01:07:55,RUN082,8.75,0.549,0.374,0,9.18,0.558,0.009,0.005,Burst,High,1,1,Section B,380,S001,Synthetic_Adapted
+2024-01-01 01:08:00,RUN082,8.92,0.546,0.366,0,9.18,0.561,0.009,-0.003,Burst,High,1,1,Section B,716,S006,Synthetic_Adapted
+2024-01-01 01:08:05,RUN082,9.4,0.465,0.37,0,9.19,0.525,0.01,-0.081,Burst,High,1,1,Section B,668,S003,Synthetic_Adapted
+2024-01-01 01:08:10,RUN082,8.67,0.491,0.34,0,8.98,0.519,0.013,0.026,Burst,High,1,1,Section B,855,S005,Synthetic_Adapted
+2024-01-01 01:08:15,RUN082,9.06,0.544,0.361,0,8.96,0.519,0.012,0.053,Burst,High,1,1,Section B,491,S003,Synthetic_Adapted
+2024-01-01 01:08:20,RUN083,9.25,0.453,0.319,0,9.25,0.453,0.0,0.0,Burst,High,1,1,Section A,553,S010,Synthetic_Adapted
+2024-01-01 01:08:25,RUN083,9.33,0.511,0.356,0,9.29,0.482,0.018,0.058,Burst,High,1,1,Section A,63,S003,Synthetic_Adapted
+2024-01-01 01:08:30,RUN083,8.99,0.365,0.317,0,9.19,0.443,0.018,-0.146,Burst,High,1,1,Section A,495,S007,Synthetic_Adapted
+2024-01-01 01:08:35,RUN083,9.17,0.431,0.368,0,9.19,0.44,0.022,0.066,Burst,High,1,1,Section A,482,S003,Synthetic_Adapted
+2024-01-01 01:08:40,RUN083,9.28,0.484,0.35,0,9.2,0.449,0.02,0.053,Burst,High,1,1,Section A,372,S003,Synthetic_Adapted
+2024-01-01 01:08:45,RUN083,8.89,0.458,0.341,0,9.13,0.45,0.017,-0.026,Burst,High,1,1,Section A,999,S002,Synthetic_Adapted
+2024-01-01 01:08:50,RUN083,9.15,0.52,0.319,0,9.1,0.452,0.019,0.062,Burst,High,1,1,Section A,586,S005,Synthetic_Adapted
+2024-01-01 01:08:55,RUN083,9.56,0.473,0.338,0,9.21,0.473,0.016,-0.047,Burst,High,1,1,Section A,878,S007,Synthetic_Adapted
+2024-01-01 01:09:00,RUN083,9.35,0.441,0.335,0,9.25,0.475,0.01,-0.032,Burst,High,1,1,Section A,557,S003,Synthetic_Adapted
+2024-01-01 01:09:05,RUN083,9.23,0.515,0.32,0,9.24,0.481,0.009,0.074,Burst,High,1,1,Section A,221,S010,Synthetic_Adapted
+2024-01-01 01:09:10,RUN084,2.68,1.344,0.047,0,2.68,1.344,0.0,0.0,Blockage,Medium,1,0,None,879,S010,Synthetic_Adapted
+2024-01-01 01:09:15,RUN084,3.15,1.388,0.037,0,2.92,1.366,0.005,0.044,Blockage,Medium,1,0,None,601,S009,Synthetic_Adapted
+2024-01-01 01:09:20,RUN084,3.55,1.327,0.087,0,3.13,1.353,0.022,-0.061,Blockage,Medium,1,0,None,99,S004,Synthetic_Adapted
+2024-01-01 01:09:25,RUN084,3.38,1.314,0.042,0,3.19,1.343,0.02,-0.013,Blockage,Medium,1,0,None,767,S007,Synthetic_Adapted
+2024-01-01 01:09:30,RUN084,2.95,1.383,0.089,0,3.14,1.351,0.023,0.069,Blockage,Medium,1,0,None,913,S004,Synthetic_Adapted
+2024-01-01 01:09:35,RUN084,3.24,1.266,0.082,0,3.25,1.336,0.023,-0.117,Blockage,Medium,1,0,None,437,S002,Synthetic_Adapted
+2024-01-01 01:09:40,RUN084,2.66,1.322,0.074,0,3.16,1.322,0.017,0.056,Blockage,Medium,1,0,None,145,S006,Synthetic_Adapted
+2024-01-01 01:09:45,RUN084,3.33,1.329,0.047,0,3.11,1.323,0.019,0.007,Blockage,Medium,1,0,None,696,S006,Synthetic_Adapted
+2024-01-01 01:09:50,RUN084,3.47,1.339,0.064,0,3.13,1.328,0.015,0.01,Blockage,Medium,1,0,None,160,S001,Synthetic_Adapted
+2024-01-01 01:09:55,RUN084,2.93,1.436,0.079,0,3.13,1.338,0.013,0.097,Blockage,Medium,1,0,None,697,S009,Synthetic_Adapted
+2024-01-01 01:10:00,RUN085,2.4,0.371,0.117,1,2.4,0.371,0.0,0.0,Low Tank,High,1,0,None,487,S004,Synthetic_Adapted
+2024-01-01 01:10:05,RUN085,2.85,0.358,0.123,1,2.62,0.364,0.003,-0.013,Low Tank,High,1,0,None,884,S009,Synthetic_Adapted
+2024-01-01 01:10:10,RUN085,2.32,0.375,0.103,1,2.52,0.368,0.008,0.017,Low Tank,High,1,0,None,985,S010,Synthetic_Adapted
+2024-01-01 01:10:15,RUN085,2.57,0.41,0.132,1,2.54,0.379,0.011,0.035,Low Tank,High,1,0,None,690,S007,Synthetic_Adapted
+2024-01-01 01:10:20,RUN085,2.14,0.381,0.137,1,2.46,0.379,0.012,-0.029,Low Tank,High,1,0,None,289,S006,Synthetic_Adapted
+2024-01-01 01:10:25,RUN085,2.54,0.318,0.15,1,2.48,0.368,0.016,-0.063,Low Tank,High,1,0,None,429,S007,Synthetic_Adapted
+2024-01-01 01:10:30,RUN085,2.59,0.34,0.118,1,2.43,0.365,0.016,0.022,Low Tank,High,1,0,None,159,S010,Synthetic_Adapted
+2024-01-01 01:10:35,RUN085,2.22,0.399,0.11,1,2.41,0.37,0.014,0.059,Low Tank,High,1,0,None,931,S006,Synthetic_Adapted
+2024-01-01 01:10:40,RUN085,2.6,0.36,0.115,1,2.42,0.36,0.015,-0.039,Low Tank,High,1,0,None,342,S007,Synthetic_Adapted
+2024-01-01 01:10:45,RUN085,2.53,0.359,0.128,1,2.5,0.355,0.014,-0.001,Low Tank,High,1,0,None,715,S003,Synthetic_Adapted
+2024-01-01 01:10:50,RUN086,6.44,1.004,0.06,0,6.44,1.004,0.0,0.0,Normal,Normal,0,0,None,686,S005,Synthetic_Adapted
+2024-01-01 01:10:55,RUN086,5.62,1.143,0.103,0,6.03,1.074,0.021,0.139,Normal,Normal,0,0,None,90,S002,Synthetic_Adapted
+2024-01-01 01:11:00,RUN086,5.89,1.023,0.058,0,5.98,1.057,0.021,-0.12,Normal,Normal,0,0,None,996,S007,Synthetic_Adapted
+2024-01-01 01:11:05,RUN086,6.3,0.947,0.039,0,6.06,1.029,0.023,-0.076,Normal,Normal,0,0,None,501,S005,Synthetic_Adapted
+2024-01-01 01:11:10,RUN086,6.03,1.046,0.055,0,6.06,1.033,0.021,0.099,Normal,Normal,0,0,None,832,S010,Synthetic_Adapted
+2024-01-01 01:11:15,RUN086,6.32,1.128,0.066,0,6.03,1.057,0.021,0.082,Normal,Normal,0,0,None,515,S004,Synthetic_Adapted
+2024-01-01 01:11:20,RUN086,5.87,1.078,0.017,0,6.08,1.044,0.017,-0.05,Normal,Normal,0,0,None,894,S008,Synthetic_Adapted
+2024-01-01 01:11:25,RUN086,6.2,1.136,0.077,0,6.14,1.067,0.021,0.058,Normal,Normal,0,0,None,932,S006,Synthetic_Adapted
+2024-01-01 01:11:30,RUN086,6.08,1.064,0.039,0,6.1,1.09,0.021,-0.072,Normal,Normal,0,0,None,714,S003,Synthetic_Adapted
+2024-01-01 01:11:35,RUN086,6.15,1.115,0.057,0,6.12,1.104,0.021,0.051,Normal,Normal,0,0,None,857,S010,Synthetic_Adapted
+2024-01-01 01:11:40,RUN087,3.13,1.321,0.051,0,3.13,1.321,0.0,0.0,Blockage,Medium,1,0,None,768,S010,Synthetic_Adapted
+2024-01-01 01:11:45,RUN087,3.1,1.324,0.089,0,3.12,1.323,0.019,0.003,Blockage,Medium,1,0,None,919,S007,Synthetic_Adapted
+2024-01-01 01:11:50,RUN087,3.85,1.338,0.065,0,3.36,1.328,0.016,0.014,Blockage,Medium,1,0,None,719,S010,Synthetic_Adapted
+2024-01-01 01:11:55,RUN087,3.47,1.29,0.033,0,3.39,1.318,0.02,-0.048,Blockage,Medium,1,0,None,723,S006,Synthetic_Adapted
+2024-01-01 01:12:00,RUN087,2.79,1.343,0.086,0,3.27,1.323,0.021,0.053,Blockage,Medium,1,0,None,33,S009,Synthetic_Adapted
+2024-01-01 01:12:05,RUN087,3.52,1.392,0.056,0,3.35,1.337,0.021,0.049,Blockage,Medium,1,0,None,67,S008,Synthetic_Adapted
+2024-01-01 01:12:10,RUN087,3.58,1.421,0.066,0,3.44,1.357,0.017,0.029,Blockage,Medium,1,0,None,42,S005,Synthetic_Adapted
+2024-01-01 01:12:15,RUN087,2.92,1.339,0.039,0,3.26,1.357,0.019,-0.082,Blockage,Medium,1,0,None,502,S008,Synthetic_Adapted
+2024-01-01 01:12:20,RUN087,2.82,1.343,0.065,0,3.13,1.368,0.015,0.004,Blockage,Medium,1,0,None,901,S002,Synthetic_Adapted
+2024-01-01 01:12:25,RUN087,3.35,1.32,0.064,0,3.24,1.363,0.01,-0.023,Blockage,Medium,1,0,None,926,S010,Synthetic_Adapted
+2024-01-01 01:12:30,RUN088,3.2,1.299,0.06,0,3.2,1.299,0.0,0.0,Blockage,Medium,1,0,None,571,S002,Synthetic_Adapted
+2024-01-01 01:12:35,RUN088,2.9,1.364,0.061,0,3.05,1.332,0.001,0.065,Blockage,Medium,1,0,None,827,S010,Synthetic_Adapted
+2024-01-01 01:12:40,RUN088,2.4,1.245,0.048,0,2.83,1.303,0.006,-0.119,Blockage,Medium,1,0,None,20,S009,Synthetic_Adapted
+2024-01-01 01:12:45,RUN088,3.42,1.343,0.047,0,2.98,1.313,0.007,0.098,Blockage,Medium,1,0,None,253,S009,Synthetic_Adapted
+2024-01-01 01:12:50,RUN088,3.12,1.311,0.053,0,3.01,1.312,0.006,-0.032,Blockage,Medium,1,0,None,202,S005,Synthetic_Adapted
+2024-01-01 01:12:55,RUN088,2.59,1.362,0.069,0,2.89,1.325,0.008,0.051,Blockage,Medium,1,0,None,312,S009,Synthetic_Adapted
+2024-01-01 01:13:00,RUN088,3.81,1.363,0.069,0,3.07,1.325,0.01,0.001,Blockage,Medium,1,0,None,981,S003,Synthetic_Adapted
+2024-01-01 01:13:05,RUN088,2.83,1.297,0.085,0,3.15,1.335,0.013,-0.066,Blockage,Medium,1,0,None,354,S004,Synthetic_Adapted
+2024-01-01 01:13:10,RUN088,2.64,1.271,0.049,0,3.0,1.321,0.013,-0.026,Blockage,Medium,1,0,None,915,S008,Synthetic_Adapted
+2024-01-01 01:13:15,RUN088,3.08,1.406,0.073,0,2.99,1.34,0.012,0.135,Blockage,Medium,1,0,None,983,S003,Synthetic_Adapted
+2024-01-01 01:13:20,RUN089,6.33,1.098,0.066,0,6.33,1.098,0.0,0.0,Normal,Normal,0,0,None,222,S003,Synthetic_Adapted
+2024-01-01 01:13:25,RUN089,6.11,1.061,0.041,0,6.22,1.079,0.013,-0.037,Normal,Normal,0,0,None,286,S008,Synthetic_Adapted
+2024-01-01 01:13:30,RUN089,6.51,1.101,0.031,0,6.32,1.087,0.015,0.04,Normal,Normal,0,0,None,61,S010,Synthetic_Adapted
+2024-01-01 01:13:35,RUN089,6.49,1.069,0.066,0,6.36,1.082,0.015,-0.032,Normal,Normal,0,0,None,386,S006,Synthetic_Adapted
+2024-01-01 01:13:40,RUN089,6.22,1.021,0.041,0,6.33,1.07,0.014,-0.048,Normal,Normal,0,0,None,486,S009,Synthetic_Adapted
+2024-01-01 01:13:45,RUN089,5.5,1.068,0.022,0,6.17,1.064,0.015,0.047,Normal,Normal,0,0,None,291,S004,Synthetic_Adapted
+2024-01-01 01:13:50,RUN089,6.67,1.116,0.029,0,6.28,1.075,0.015,0.048,Normal,Normal,0,0,None,300,S005,Synthetic_Adapted
+2024-01-01 01:13:55,RUN089,6.2,1.026,0.063,0,6.22,1.06,0.018,-0.09,Normal,Normal,0,0,None,254,S005,Synthetic_Adapted
+2024-01-01 01:14:00,RUN089,5.99,1.052,0.039,0,6.12,1.057,0.014,0.026,Normal,Normal,0,0,None,425,S010,Synthetic_Adapted
+2024-01-01 01:14:05,RUN089,6.57,1.077,0.04,0,6.19,1.068,0.014,0.025,Normal,Normal,0,0,None,982,S001,Synthetic_Adapted
+2024-01-01 01:14:10,RUN090,7.11,0.81,0.149,0,7.11,0.81,0.0,0.0,Small Leak,Low,1,1,Section B,395,S007,Synthetic_Adapted
+2024-01-01 01:14:15,RUN090,7.4,0.948,0.118,0,7.26,0.879,0.015,0.138,Small Leak,Low,1,1,Section B,675,S005,Synthetic_Adapted
+2024-01-01 01:14:20,RUN090,6.67,0.929,0.142,0,7.06,0.896,0.013,-0.019,Small Leak,Low,1,1,Section B,793,S003,Synthetic_Adapted
+2024-01-01 01:14:25,RUN090,6.56,0.935,0.159,0,6.94,0.905,0.015,0.006,Small Leak,Low,1,1,Section B,165,S010,Synthetic_Adapted
+2024-01-01 01:14:30,RUN090,7.9,0.81,0.131,0,7.13,0.886,0.014,-0.125,Small Leak,Low,1,1,Section B,798,S009,Synthetic_Adapted
+2024-01-01 01:14:35,RUN090,6.82,0.91,0.107,0,7.07,0.906,0.018,0.1,Small Leak,Low,1,1,Section B,364,S005,Synthetic_Adapted
+2024-01-01 01:14:40,RUN090,6.65,0.869,0.12,0,6.92,0.891,0.018,-0.041,Small Leak,Low,1,1,Section B,323,S010,Synthetic_Adapted
+2024-01-01 01:14:45,RUN090,7.36,0.92,0.134,0,7.06,0.889,0.017,0.051,Small Leak,Low,1,1,Section B,6,S009,Synthetic_Adapted
+2024-01-01 01:14:50,RUN090,6.65,0.965,0.136,0,7.08,0.895,0.011,0.045,Small Leak,Low,1,1,Section B,917,S009,Synthetic_Adapted
+2024-01-01 01:14:55,RUN090,6.48,0.969,0.141,0,6.79,0.927,0.012,0.004,Small Leak,Low,1,1,Section B,444,S006,Synthetic_Adapted
+2024-01-01 01:15:00,RUN091,2.2,0.344,0.123,1,2.2,0.344,0.0,0.0,Low Tank,High,1,0,None,522,S002,Synthetic_Adapted
+2024-01-01 01:15:05,RUN091,2.62,0.458,0.104,1,2.41,0.401,0.01,0.114,Low Tank,High,1,0,None,409,S005,Synthetic_Adapted
+2024-01-01 01:15:10,RUN091,2.06,0.393,0.111,1,2.29,0.398,0.008,-0.065,Low Tank,High,1,0,None,57,S005,Synthetic_Adapted
+2024-01-01 01:15:15,RUN091,1.9,0.349,0.111,1,2.2,0.386,0.007,-0.044,Low Tank,High,1,0,None,938,S006,Synthetic_Adapted
+2024-01-01 01:15:20,RUN091,2.92,0.392,0.121,1,2.34,0.387,0.007,0.043,Low Tank,High,1,0,None,624,S004,Synthetic_Adapted
+2024-01-01 01:15:25,RUN091,2.58,0.294,0.099,1,2.42,0.377,0.007,-0.098,Low Tank,High,1,0,None,865,S010,Synthetic_Adapted
+2024-01-01 01:15:30,RUN091,2.21,0.407,0.128,1,2.33,0.367,0.01,0.113,Low Tank,High,1,0,None,25,S002,Synthetic_Adapted
+2024-01-01 01:15:35,RUN091,2.47,0.29,0.109,1,2.42,0.346,0.01,-0.117,Low Tank,High,1,0,None,26,S006,Synthetic_Adapted
+2024-01-01 01:15:40,RUN091,2.61,0.371,0.12,1,2.56,0.351,0.01,0.081,Low Tank,High,1,0,None,169,S002,Synthetic_Adapted
+2024-01-01 01:15:45,RUN091,2.43,0.302,0.127,1,2.46,0.333,0.011,-0.069,Low Tank,High,1,0,None,939,S007,Synthetic_Adapted
+2024-01-01 01:15:50,RUN092,1.86,0.306,0.089,1,1.86,0.306,0.0,0.0,Low Tank,High,1,0,None,4,S009,Synthetic_Adapted
+2024-01-01 01:15:55,RUN092,2.16,0.304,0.104,1,2.01,0.305,0.007,-0.002,Low Tank,High,1,0,None,924,S006,Synthetic_Adapted
+2024-01-01 01:16:00,RUN092,1.78,0.32,0.152,1,1.93,0.31,0.027,0.016,Low Tank,High,1,0,None,21,S010,Synthetic_Adapted
+2024-01-01 01:16:05,RUN092,2.1,0.34,0.106,1,1.98,0.318,0.024,0.02,Low Tank,High,1,0,None,172,S010,Synthetic_Adapted
+2024-01-01 01:16:10,RUN092,1.82,0.359,0.11,1,1.94,0.326,0.021,0.019,Low Tank,High,1,0,None,31,S001,Synthetic_Adapted
+2024-01-01 01:16:15,RUN092,2.06,0.307,0.137,1,1.98,0.326,0.019,-0.052,Low Tank,High,1,0,None,681,S004,Synthetic_Adapted
+2024-01-01 01:16:20,RUN092,2.24,0.291,0.131,1,2.0,0.323,0.017,-0.016,Low Tank,High,1,0,None,471,S008,Synthetic_Adapted
+2024-01-01 01:16:25,RUN092,1.98,0.429,0.125,1,2.04,0.345,0.012,0.138,Low Tank,High,1,0,None,356,S003,Synthetic_Adapted
+2024-01-01 01:16:30,RUN092,1.83,0.37,0.102,1,1.99,0.351,0.013,-0.059,Low Tank,High,1,0,None,594,S006,Synthetic_Adapted
+2024-01-01 01:16:35,RUN092,2.18,0.374,0.118,1,2.06,0.354,0.012,0.004,Low Tank,High,1,0,None,566,S009,Synthetic_Adapted
+2024-01-01 01:16:40,RUN093,8.59,0.494,0.394,0,8.59,0.494,0.0,0.0,Burst,High,1,1,Section C,761,S007,Synthetic_Adapted
+2024-01-01 01:16:45,RUN093,8.32,0.514,0.379,0,8.46,0.504,0.008,0.02,Burst,High,1,1,Section C,870,S002,Synthetic_Adapted
+2024-01-01 01:16:50,RUN093,8.33,0.629,0.396,0,8.41,0.546,0.008,0.115,Burst,High,1,1,Section C,215,S006,Synthetic_Adapted
+2024-01-01 01:16:55,RUN093,8.55,0.647,0.392,0,8.45,0.571,0.007,0.018,Burst,High,1,1,Section C,235,S009,Synthetic_Adapted
+2024-01-01 01:17:00,RUN093,9.01,0.645,0.402,0,8.56,0.586,0.008,-0.002,Burst,High,1,1,Section C,608,S007,Synthetic_Adapted
+2024-01-01 01:17:05,RUN093,8.32,0.65,0.407,0,8.51,0.617,0.01,0.005,Burst,High,1,1,Section C,868,S009,Synthetic_Adapted
+2024-01-01 01:17:10,RUN093,8.76,0.58,0.406,0,8.59,0.63,0.006,-0.07,Burst,High,1,1,Section C,990,S004,Synthetic_Adapted
+2024-01-01 01:17:15,RUN093,8.53,0.516,0.406,0,8.63,0.608,0.006,-0.064,Burst,High,1,1,Section C,119,S005,Synthetic_Adapted
+2024-01-01 01:17:20,RUN093,8.83,0.6,0.436,0,8.69,0.598,0.012,0.084,Burst,High,1,1,Section C,859,S002,Synthetic_Adapted
+2024-01-01 01:17:25,RUN093,8.38,0.564,0.399,0,8.56,0.582,0.013,-0.036,Burst,High,1,1,Section C,314,S002,Synthetic_Adapted
+2024-01-01 01:17:30,RUN094,7.43,0.91,0.06,0,7.43,0.91,0.0,0.0,Small Leak,Low,1,1,Section A,269,S001,Synthetic_Adapted
+2024-01-01 01:17:35,RUN094,6.55,0.816,0.044,0,6.99,0.863,0.008,-0.094,Small Leak,Low,1,1,Section A,962,S004,Synthetic_Adapted
+2024-01-01 01:17:40,RUN094,7.02,0.756,0.066,0,7.0,0.827,0.009,-0.06,Small Leak,Low,1,1,Section A,484,S001,Synthetic_Adapted
+2024-01-01 01:17:45,RUN094,6.77,0.858,0.105,0,6.94,0.835,0.022,0.102,Small Leak,Low,1,1,Section A,740,S002,Synthetic_Adapted
+2024-01-01 01:17:50,RUN094,7.33,0.885,0.06,0,7.02,0.845,0.02,0.027,Small Leak,Low,1,1,Section A,503,S010,Synthetic_Adapted
+2024-01-01 01:17:55,RUN094,7.06,0.787,0.081,0,6.95,0.82,0.021,-0.098,Small Leak,Low,1,1,Section A,319,S002,Synthetic_Adapted
+2024-01-01 01:18:00,RUN094,6.52,0.884,0.053,0,6.94,0.834,0.018,0.097,Small Leak,Low,1,1,Section A,972,S006,Synthetic_Adapted
+2024-01-01 01:18:05,RUN094,6.43,0.812,0.071,0,6.82,0.845,0.018,-0.072,Small Leak,Low,1,1,Section A,201,S006,Synthetic_Adapted
+2024-01-01 01:18:10,RUN094,6.51,0.884,0.095,0,6.77,0.85,0.015,0.072,Small Leak,Low,1,1,Section A,467,S006,Synthetic_Adapted
+2024-01-01 01:18:15,RUN094,7.22,0.915,0.078,0,6.75,0.856,0.014,0.031,Small Leak,Low,1,1,Section A,554,S001,Synthetic_Adapted
+2024-01-01 01:18:20,RUN095,7.81,0.912,0.247,0,7.81,0.912,0.0,0.0,Small Leak,Medium,1,1,Section C,843,S008,Synthetic_Adapted
+2024-01-01 01:18:25,RUN095,7.14,0.763,0.243,0,7.47,0.838,0.002,-0.149,Small Leak,Medium,1,1,Section C,424,S010,Synthetic_Adapted
+2024-01-01 01:18:30,RUN095,7.0,0.899,0.221,0,7.32,0.858,0.011,0.136,Small Leak,Medium,1,1,Section C,349,S001,Synthetic_Adapted
+2024-01-01 01:18:35,RUN095,7.34,0.931,0.267,0,7.32,0.876,0.016,0.032,Small Leak,Medium,1,1,Section C,526,S004,Synthetic_Adapted
+2024-01-01 01:18:40,RUN095,7.21,0.803,0.231,0,7.3,0.862,0.016,-0.128,Small Leak,Medium,1,1,Section C,242,S002,Synthetic_Adapted
+2024-01-01 01:18:45,RUN095,7.24,0.914,0.241,0,7.19,0.862,0.015,0.111,Small Leak,Medium,1,1,Section C,77,S001,Synthetic_Adapted
+2024-01-01 01:18:50,RUN095,7.69,0.855,0.215,0,7.3,0.88,0.018,-0.059,Small Leak,Medium,1,1,Section C,625,S001,Synthetic_Adapted
+2024-01-01 01:18:55,RUN095,7.28,0.864,0.235,0,7.35,0.873,0.017,0.009,Small Leak,Medium,1,1,Section C,512,S001,Synthetic_Adapted
+2024-01-01 01:19:00,RUN095,7.6,0.935,0.247,0,7.4,0.874,0.011,0.071,Small Leak,Medium,1,1,Section C,958,S005,Synthetic_Adapted
+2024-01-01 01:19:05,RUN095,7.59,0.883,0.255,0,7.48,0.89,0.014,-0.052,Small Leak,Medium,1,1,Section C,899,S001,Synthetic_Adapted
+2024-01-01 01:19:10,RUN096,3.07,1.238,0.02,0,3.07,1.238,0.0,0.0,Blockage,Medium,1,0,None,517,S008,Synthetic_Adapted
+2024-01-01 01:19:15,RUN096,2.92,1.302,0.05,0,3.0,1.27,0.015,0.064,Blockage,Medium,1,0,None,736,S007,Synthetic_Adapted
+2024-01-01 01:19:20,RUN096,3.53,1.314,0.057,0,3.17,1.285,0.016,0.012,Blockage,Medium,1,0,None,688,S003,Synthetic_Adapted
+2024-01-01 01:19:25,RUN096,2.58,1.287,0.018,0,3.02,1.285,0.017,-0.027,Blockage,Medium,1,0,None,988,S002,Synthetic_Adapted
+2024-01-01 01:19:30,RUN096,2.63,1.251,0.064,0,2.95,1.278,0.019,-0.036,Blockage,Medium,1,0,None,261,S005,Synthetic_Adapted
+2024-01-01 01:19:35,RUN096,3.04,1.29,0.049,0,2.94,1.289,0.016,0.039,Blockage,Medium,1,0,None,802,S002,Synthetic_Adapted
+2024-01-01 01:19:40,RUN096,2.95,1.357,0.045,0,2.95,1.3,0.016,0.067,Blockage,Medium,1,0,None,135,S003,Synthetic_Adapted
+2024-01-01 01:19:45,RUN096,2.96,1.318,0.028,0,2.83,1.301,0.016,-0.039,Blockage,Medium,1,0,None,727,S009,Synthetic_Adapted
+2024-01-01 01:19:50,RUN096,2.95,1.25,0.084,0,2.91,1.293,0.019,-0.068,Blockage,Medium,1,0,None,833,S006,Synthetic_Adapted
+2024-01-01 01:19:55,RUN096,3.06,1.396,0.053,0,2.99,1.322,0.018,0.146,Blockage,Medium,1,0,None,223,S008,Synthetic_Adapted
+2024-01-01 01:20:00,RUN097,6.7,0.797,0.056,0,6.7,0.797,0.0,0.0,Small Leak,Low,1,1,Section A,758,S009,Synthetic_Adapted
+2024-01-01 01:20:05,RUN097,6.29,0.914,0.113,0,6.5,0.856,0.029,0.117,Small Leak,Low,1,1,Section A,362,S006,Synthetic_Adapted
+2024-01-01 01:20:10,RUN097,6.95,0.891,0.066,0,6.65,0.867,0.025,-0.023,Small Leak,Low,1,1,Section A,406,S005,Synthetic_Adapted
+2024-01-01 01:20:15,RUN097,6.37,0.875,0.05,0,6.58,0.869,0.025,-0.016,Small Leak,Low,1,1,Section A,494,S009,Synthetic_Adapted
+2024-01-01 01:20:20,RUN097,7.27,0.884,0.078,0,6.72,0.872,0.022,0.009,Small Leak,Low,1,1,Section A,466,S008,Synthetic_Adapted
+2024-01-01 01:20:25,RUN097,7.34,0.777,0.084,0,6.84,0.868,0.021,-0.107,Small Leak,Low,1,1,Section A,578,S008,Synthetic_Adapted
+2024-01-01 01:20:30,RUN097,7.43,0.761,0.075,0,7.07,0.838,0.012,-0.016,Small Leak,Low,1,1,Section A,633,S008,Synthetic_Adapted
+2024-01-01 01:20:35,RUN097,7.2,0.822,0.061,0,7.12,0.824,0.012,0.061,Small Leak,Low,1,1,Section A,460,S001,Synthetic_Adapted
+2024-01-01 01:20:40,RUN097,7.18,0.868,0.094,0,7.28,0.822,0.011,0.046,Small Leak,Low,1,1,Section A,75,S010,Synthetic_Adapted
+2024-01-01 01:20:45,RUN097,6.8,0.74,0.106,0,7.19,0.794,0.015,-0.128,Small Leak,Low,1,1,Section A,293,S002,Synthetic_Adapted
+2024-01-01 01:20:50,RUN098,8.7,0.542,0.328,0,8.7,0.542,0.0,0.0,Burst,High,1,1,Section B,443,S009,Synthetic_Adapted
+2024-01-01 01:20:55,RUN098,8.79,0.49,0.335,0,8.74,0.516,0.004,-0.052,Burst,High,1,1,Section B,422,S003,Synthetic_Adapted
+2024-01-01 01:21:00,RUN098,8.86,0.528,0.395,0,8.78,0.52,0.03,0.038,Burst,High,1,1,Section B,867,S008,Synthetic_Adapted
+2024-01-01 01:21:05,RUN098,8.58,0.547,0.363,0,8.73,0.527,0.026,0.019,Burst,High,1,1,Section B,860,S001,Synthetic_Adapted
+2024-01-01 01:21:10,RUN098,9.24,0.458,0.338,0,8.83,0.513,0.025,-0.089,Burst,High,1,1,Section B,666,S004,Synthetic_Adapted
+2024-01-01 01:21:15,RUN098,8.36,0.546,0.337,0,8.77,0.514,0.023,0.088,Burst,High,1,1,Section B,227,S007,Synthetic_Adapted
+2024-01-01 01:21:20,RUN098,8.54,0.463,0.332,0,8.72,0.508,0.024,-0.083,Burst,High,1,1,Section B,105,S006,Synthetic_Adapted
+2024-01-01 01:21:25,RUN098,9.06,0.558,0.348,0,8.76,0.514,0.011,0.095,Burst,High,1,1,Section B,596,S005,Synthetic_Adapted
+2024-01-01 01:21:30,RUN098,9.51,0.479,0.355,0,8.94,0.501,0.008,-0.079,Burst,High,1,1,Section B,597,S001,Synthetic_Adapted
+2024-01-01 01:21:35,RUN098,9.09,0.437,0.354,0,8.91,0.497,0.009,-0.042,Burst,High,1,1,Section B,820,S006,Synthetic_Adapted
+2024-01-01 01:21:40,RUN099,6.57,1.069,0.005,0,6.57,1.069,0.0,0.0,Normal,Normal,0,0,None,516,S006,Synthetic_Adapted
+2024-01-01 01:21:45,RUN099,5.73,1.084,0.014,0,6.15,1.077,0.005,0.015,Normal,Normal,0,0,None,923,S009,Synthetic_Adapted
+2024-01-01 01:21:50,RUN099,5.64,1.056,0.031,0,5.98,1.07,0.011,-0.028,Normal,Normal,0,0,None,776,S009,Synthetic_Adapted
+2024-01-01 01:21:55,RUN099,6.75,1.052,0.031,0,6.17,1.065,0.011,-0.004,Normal,Normal,0,0,None,513,S001,Synthetic_Adapted
+2024-01-01 01:22:00,RUN099,5.81,0.999,0.033,0,6.1,1.052,0.011,-0.053,Normal,Normal,0,0,None,340,S009,Synthetic_Adapted
+2024-01-01 01:22:05,RUN099,6.16,1.08,0.025,0,6.02,1.054,0.007,0.081,Normal,Normal,0,0,None,967,S003,Synthetic_Adapted
+2024-01-01 01:22:10,RUN099,5.7,1.065,0.014,0,6.01,1.05,0.007,-0.015,Normal,Normal,0,0,None,844,S006,Synthetic_Adapted
+2024-01-01 01:22:15,RUN099,5.77,1.079,0.016,0,6.04,1.055,0.008,0.014,Normal,Normal,0,0,None,448,S009,Synthetic_Adapted
+2024-01-01 01:22:20,RUN099,6.73,1.044,0.031,0,6.03,1.053,0.008,-0.035,Normal,Normal,0,0,None,324,S002,Synthetic_Adapted
+2024-01-01 01:22:25,RUN099,5.75,1.012,0.018,0,6.02,1.056,0.006,-0.032,Normal,Normal,0,0,None,874,S006,Synthetic_Adapted
+2024-01-01 01:22:30,RUN100,9.37,0.605,0.413,0,9.37,0.605,0.0,0.0,Burst,High,1,1,Section C,821,S009,Synthetic_Adapted
+2024-01-01 01:22:35,RUN100,9.21,0.541,0.425,0,9.29,0.573,0.006,-0.064,Burst,High,1,1,Section C,396,S003,Synthetic_Adapted
+2024-01-01 01:22:40,RUN100,9.46,0.592,0.419,0,9.35,0.579,0.005,0.051,Burst,High,1,1,Section C,332,S006,Synthetic_Adapted
+2024-01-01 01:22:45,RUN100,8.67,0.571,0.426,0,9.18,0.577,0.005,-0.021,Burst,High,1,1,Section C,212,S001,Synthetic_Adapted
+2024-01-01 01:22:50,RUN100,9.27,0.54,0.405,0,9.2,0.57,0.008,-0.031,Burst,High,1,1,Section C,819,S006,Synthetic_Adapted
+2024-01-01 01:22:55,RUN100,8.38,0.556,0.395,0,9.0,0.56,0.012,0.016,Burst,High,1,1,Section C,200,S001,Synthetic_Adapted
+2024-01-01 01:23:00,RUN100,9.59,0.634,0.385,0,9.07,0.579,0.015,0.078,Burst,High,1,1,Section C,432,S004,Synthetic_Adapted
+2024-01-01 01:23:05,RUN100,9.02,0.632,0.426,0,8.99,0.587,0.016,-0.002,Burst,High,1,1,Section C,544,S007,Synthetic_Adapted
+2024-01-01 01:23:10,RUN100,8.69,0.6,0.417,0,8.99,0.592,0.015,-0.032,Burst,High,1,1,Section C,986,S002,Synthetic_Adapted
+2024-01-01 01:23:15,RUN100,9.28,0.556,0.414,0,8.99,0.596,0.015,-0.044,Burst,High,1,1,Section C,702,S006,Synthetic_Adapted

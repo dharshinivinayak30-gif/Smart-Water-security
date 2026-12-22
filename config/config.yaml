@@ -1,0 +1,198 @@
+project:
+  name: "Smart Water Infrastructure Management System"
+  version: "1.0.0"
+  random_state: 42
+
+paths:
+  raw_data: "data/raw/smart_water_infrastructure_dataset.csv"
+  processed_dir: "data/processed"
+  train_data: "data/processed/train.csv"
+  val_data: "data/processed/val.csv"
+  test_data: "data/processed/test.csv"
+  processed_full: "data/processed/full_processed.csv"
+  models_dir: "models"
+  anomaly_model: "models/anomaly_model.pkl"
+  fault_model: "models/fault_model.pkl"
+  risk_model: "models/risk_model.pkl"
+  location_model: "models/location_model.pkl"
+  metadata_file: "models/model_metadata.json"
+  reports_dir: "reports"
+  figures_dir: "reports/figures"
+  metrics_file: "reports/metrics.json"
+  classification_report: "reports/classification_report.txt"
+  dataset_summary: "reports/dataset_summary.csv"
+  logs_dir: "logs"
+
+columns:
+  timestamp: "Timestamp"
+  run_id: "Run_ID"
+  raw_features:
+    - "Flow_Rate_L_min"
+    - "Pressure_bar"
+    - "Vibration_g"
+    - "Tank_Low_Switch"
+  engineered_features:
+    - "Flow_Rolling_Mean_L_min"
+    - "Pressure_Rolling_Mean_bar"
+    - "Vibration_Rolling_Std_g"
+    - "Pressure_Change_bar"
+  model_features:
+    - "Flow_Rate_L_min"
+    - "Pressure_bar"
+    - "Vibration_g"
+    - "Tank_Low_Switch"
+    - "Flow_Rolling_Mean_L_min"
+    - "Pressure_Rolling_Mean_bar"
+    - "Vibration_Rolling_Std_g"
+    - "Pressure_Change_bar"
+  excluded_columns:
+    - "Timestamp"
+    - "Run_ID"
+    - "Fault_Type"
+    - "Risk_Level"
+    - "Anomaly_Status"
+    - "Leak_Status"
+    - "Leak_Section"
+    - "Source_Row_ID"
+    - "Source_Sensor_ID"
+    - "Data_Source"
+  targets:
+    anomaly: "Anomaly_Status"
+    fault: "Fault_Type"
+    risk: "Risk_Level"
+    leak_status: "Leak_Status"
+    location: "Leak_Section"
+  metadata_columns:
+    - "Source_Row_ID"
+    - "Source_Sensor_ID"
+    - "Data_Source"
+
+sensor_validation:
+  Flow_Rate_L_min:
+    min: 0.0
+    max: 50.0
+  Pressure_bar:
+    min: 0.0
+    max: 10.0
+  Vibration_g:
+    min: 0.0
+    max: 5.0
+  Tank_Low_Switch:
+    allowed_values: [0, 1]
+
+feature_engineering:
+  rolling_window: 5
+  min_periods: 1
+  std_ddof: 0
+  pressure_change_fill: 0.0
+
+split:
+  train_size: 0.60
+  val_size: 0.20
+  test_size: 0.20
+  group_column: "Run_ID"
+  stratify_columns:
+    - "Fault_Type"
+    - "Risk_Level"
+  random_state: 42
+
+labels:
+  fault_classes:
+    - "Normal"
+    - "Small Leak"
+    - "Burst"
+    - "Blockage"
+    - "Low Tank"
+  risk_classes:
+    - "Normal"
+    - "Low"
+    - "Medium"
+    - "High"
+  location_classes:
+    - "Section A"
+    - "Section B"
+    - "Section C"
+  no_leak_label: "None"
+  leak_fault_mapping:
+    Normal: 0
+    Small Leak: 1
+    Burst: 1
+    Blockage: 0
+    Low Tank: 0
+
+models:
+  anomaly_detector:
+    algorithm: "IsolationForest"
+    params:
+      n_estimators: 200
+      contamination: "auto"
+      max_samples: "auto"
+      random_state: 42
+      n_jobs: -1
+    threshold_strategy: "max_f1_validation"
+    normal_class_value: 0
+
+  fault_classifier:
+    algorithm: "RandomForestClassifier"
+    base_params:
+      n_estimators: 200
+      random_state: 42
+      class_weight: "balanced"
+      n_jobs: -1
+    tuning:
+      enabled: true
+      n_iter: 20
+      cv_splits: 4
+      scoring: "f1_macro"
+      param_distributions:
+        n_estimators: [100, 200, 300, 400]
+        max_depth: [null, 5, 10, 15, 20]
+        min_samples_split: [2, 5, 8, 10]
+        min_samples_leaf: [1, 2, 4]
+        max_features: ["sqrt", "log2", 0.5, 0.75]
+
+  risk_classifier:
+    algorithm: "RandomForestClassifier"
+    base_params:
+      n_estimators: 200
+      random_state: 42
+      class_weight: "balanced"
+      n_jobs: -1
+    tuning:
+      enabled: true
+      n_iter: 20
+      cv_splits: 4
+      scoring: "f1_macro"
+      param_distributions:
+        n_estimators: [100, 200, 300, 400]
+        max_depth: [null, 5, 10, 15, 20]
+        min_samples_split: [2, 5, 8, 10]
+        min_samples_leaf: [1, 2, 4]
+        max_features: ["sqrt", "log2", 0.5, 0.75]
+
+  leak_localizer:
+    algorithm: "RandomForestClassifier"
+    base_params:
+      n_estimators: 200
+      random_state: 42
+      class_weight: "balanced"
+      n_jobs: -1
+    tuning:
+      enabled: true
+      n_iter: 20
+      cv_splits: 4
+      scoring: "f1_macro"
+      param_distributions:
+        n_estimators: [100, 200, 300, 400]
+        max_depth: [null, 5, 10, 15, 20]
+        min_samples_split: [2, 5, 8, 10]
+        min_samples_leaf: [1, 2, 4]
+        max_features: ["sqrt", "log2", 0.5, 0.75]
+
+simulation:
+  default_interval_seconds: 5.0
+  speed_multiplier: 1.0
+
+logging:
+  level: "INFO"
+  log_file: "logs/smart_water_ml.log"

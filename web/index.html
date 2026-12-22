@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Water Infrastructure Management System</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --surface-2: #263349;
+      --border: #334155;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-dark: #0284c7;
+      --green: #22c55e;
+      --green-bg: rgba(34, 197, 94, 0.14);
+      --amber: #f59e0b;
+      --amber-bg: rgba(245, 158, 11, 0.16);
+      --red: #ef4444;
+      --red-bg: rgba(239, 68, 68, 0.16);
+      --radius: 14px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: linear-gradient(180deg, #0b1220 0%, #0f172a 100%);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.45;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 20px 20px 48px;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding: 18px 22px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      margin-bottom: 20px;
+    }
+
+    .title-group h1 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+    }
+
+    .title-group p {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .header-meta {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--green);
+    }
+
+    .tabs {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    .tab-btn {
+      background: var(--surface);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .tab-btn.active {
+      background: var(--accent-dark);
+      color: #fff;
+      border-color: var(--accent);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 380px 1fr;
+      gap: 20px;
+      align-items: start;
+    }
+
+    @media (max-width: 960px) {
+      .grid { grid-template-columns: 1fr; }
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+    }
+
+    .card h2 {
+      font-size: 1.02rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .form-group {
+      margin-bottom: 14px;
+    }
+
+    label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.84rem;
+      color: var(--muted);
+      margin-bottom: 6px;
+      font-weight: 500;
+    }
+
+    input[type="number"], select {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: #0f172a;
+      color: var(--text);
+      font-size: 0.95rem;
+      outline: none;
+    }
+
+    input[type="number"]:focus, select:focus {
+      border-color: var(--accent);
+    }
+
+    .presets {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 12px 0 16px;
+    }
+
+    .preset-btn {
+      font-size: 0.76rem;
+      padding: 5px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      cursor: pointer;
+    }
+
+    .preset-btn:hover { border-color: var(--accent); }
+
+    .btn-row {
+      display: flex;
+      gap: 10px;
+    }
+
+    .btn {
+      flex: 1;
+      padding: 11px 16px;
+      border-radius: 9px;
+      border: none;
+      font-weight: 700;
+      font-size: 0.92rem;
+      cursor: pointer;
+      transition: transform 0.08s ease, opacity 0.15s ease;
+    }
+
+    .btn:active { transform: scale(0.98); }
+    .btn-primary { background: var(--accent-dark); color: #fff; }
+    .btn-primary:hover { opacity: 0.92; }
+    .btn-secondary {
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .btn-danger {
+      background: var(--red-bg);
+      color: #fca5a5;
+      border: 1px solid rgba(239, 68, 68, 0.4);
+    }
+
+    .divider {
+      height: 1px;
+      background: var(--border);
+      margin: 18px 0;
+    }
+
+    .error-box {
+      display: none;
+      margin-top: 12px;
+      padding: 10px 12px;
+      border-radius: 8px;
+      background: var(--red-bg);
+      border: 1px solid rgba(239, 68, 68, 0.45);
+      color: #fecaca;
+      font-size: 0.85rem;
+    }
+
+    .status-banner {
+      padding: 16px 20px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .status-banner.Normal { background: var(--green-bg); border-color: rgba(34, 197, 94, 0.45); }
+    .status-banner.Warning, .status-banner.Attention { background: var(--amber-bg); border-color: rgba(245, 158, 11, 0.45); }
+    .status-banner.Critical { background: var(--red-bg); border-color: rgba(239, 68, 68, 0.5); }
+
+    .status-label { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.8px; color: var(--muted); }
+    .status-value { font-size: 1.55rem; font-weight: 800; }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .kpi {
+      background: #0f172a;
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 14px;
+    }
+
+    .kpi .k-label { font-size: 0.75rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.5px; }
+    .kpi .k-val { font-size: 1.25rem; font-weight: 700; margin-top: 4px; }
+    .kpi .k-sub { font-size: 0.78rem; color: var(--muted); margin-top: 2px; }
+
+    .advice-box {
+      padding: 14px 16px;
+      border-radius: 10px;
+      background: rgba(56, 189, 248, 0.08);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      margin-bottom: 16px;
+    }
+
+    .advice-box .a-title { font-size: 0.78rem; color: var(--accent); font-weight: 700; text-transform: uppercase; margin-bottom: 4px; }
+    .advice-box p { font-size: 0.92rem; }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+    }
+
+    @media (max-width: 700px) {
+      .features-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    .feat-box {
+      background: #0f172a;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 10px 12px;
+    }
+
+    .feat-box .f-name { font-size: 0.72rem; color: var(--muted); }
+    .feat-box .f-val { font-size: 1.05rem; font-weight: 700; margin-top: 2px; color: var(--accent); }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.85rem;
+    }
+
+    th, td {
+      padding: 10px 10px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+    }
+
+    th { color: var(--muted); font-weight: 600; font-size: 0.78rem; text-transform: uppercase; }
+    .table-wrap { overflow-x: auto; }
+
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+    }
+    .badge.Normal { background: var(--green-bg); color: #86efac; }
+    .badge.Warning, .badge.Attention { background: var(--amber-bg); color: #fcd34d; }
+    .badge.Critical { background: var(--red-bg); color: #fca5a5; }
+
+    .sim-status {
+      font-size: 0.8rem;
+      color: var(--accent);
+      margin-top: 8px;
+      min-height: 18px;
+    }
+
+    .charts-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+      gap: 16px;
+      margin-top: 16px;
+    }
+
+    .chart-card {
+      background: #0f172a;
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 12px;
+    }
+
+    .chart-card h3 {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 10px;
+      text-transform: capitalize;
+    }
+
+    .chart-card img {
+      width: 100%;
+      border-radius: 8px;
+      background: #fff;
+      display: block;
+    }
+
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="title-group">
+        <h1>Smart Water Infrastructure Management System</h1>
+        <p>Real-Time Anomaly Detection, Fault Classification, Risk Estimation &amp; Leak Localization</p>
+      </div>
+      <div class="header-meta">
+        <span class="pill"><span class="dot"></span> Models Ready</span>
+        <span class="pill" id="bufferPill">Buffer: 0 / 5</span>
+        <button class="preset-btn" onclick="resetSystem()">Reset Buffer</button>
+      </div>
+    </header>
+
+    <div class="tabs">
+      <button class="tab-btn active" id="tabLive" onclick="switchTab('live')">Live Monitor &amp; Prediction</button>
+      <button class="tab-btn" id="tabPerf" onclick="switchTab('perf')">Model Performance &amp; Charts</button>
+    </div>
+
+    <!-- LIVE MONITOR TAB -->
+    <section id="viewLive">
+      <div class="grid">
+        <!-- Input Panel -->
+        <div class="card">
+          <h2>Sensor Input</h2>
+          <form id="predictForm" onsubmit="submitPrediction(event)">
+            <div class="form-group">
+              <label for="flow">Flow Rate (L/min) <span>0 – 50</span></label>
+              <input id="flow" type="number" step="0.01" min="0" max="50" value="6.10" required />
+            </div>
+            <div class="form-group">
+              <label for="pressure">Pressure (bar) <span>0 – 10</span></label>
+              <input id="pressure" type="number" step="0.001" min="0" max="10" value="1.060" required />
+            </div>
+            <div class="form-group">
+              <label for="vibration">Vibration (g) <span>0 – 5</span></label>
+              <input id="vibration" type="number" step="0.001" min="0" max="5" value="0.035" required />
+            </div>
+            <div class="form-group">
+              <label for="tank">Tank Low Switch <span>Float Sensor</span></label>
+              <select id="tank">
+                <option value="0">0 — Normal Water Level (OK)</option>
+                <option value="1">1 — Low Tank Level (Alert)</option>
+              </select>
+            </div>
+
+            <div class="presets">
+              <button type="button" class="preset-btn" onclick="applyPreset(6.10, 1.060, 0.035, 0)">Normal</button>
+              <button type="button" class="preset-btn" onclick="applyPreset(7.55, 0.780, 0.200, 0)">Small Leak</button>
+              <button type="button" class="preset-btn" onclick="applyPreset(8.95, 0.520, 0.360, 0)">Burst</button>
+              <button type="button" class="preset-btn" onclick="applyPreset(3.10, 1.310, 0.055, 0)">Blockage</button>
+              <button type="button" class="preset-btn" onclick="applyPreset(2.25, 0.360, 0.120, 1)">Low Tank</button>
+            </div>
+
+            <div class="btn-row">
+              <button type="submit" class="btn btn-primary">Predict Status</button>
+              <button type="button" class="btn btn-secondary" onclick="resetSystem()">Reset</button>
+            </div>
+            <div id="errorBox" class="error-box"></div>
+          </form>
+
+          <div class="divider"></div>
+
+          <h2>ESP32 Sensor Simulation</h2>
+          <div class="form-group">
+            <label for="simScenario">Held-out Test Scenario</label>
+            <select id="simScenario">
+              <option value="Normal">Normal</option>
+              <option value="Small Leak">Small Leak</option>
+              <option value="Burst">Burst</option>
+              <option value="Blockage">Blockage</option>
+              <option value="Low Tank">Low Tank</option>
+            </select>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn btn-primary" id="simStartBtn" onclick="startSimulation()">Start Stream</button>
+            <button type="button" class="btn btn-danger" id="simStopBtn" onclick="stopSimulation()" disabled>Stop</button>
+          </div>
+          <div class="sim-status" id="simStatus"></div>
+        </div>
+
+        <!-- Output Panel -->
+        <div class="card">
+          <h2>Prediction Output <span id="outTimestamp" style="font-size:0.78rem; color:var(--muted); font-weight:400;">Waiting for input</span></h2>
+
+          <div id="statusBanner" class="status-banner">
+            <div>
+              <div class="status-label">System Status</div>
+              <div class="status-value" id="outStatus">—</div>
+            </div>
+            <div style="text-align:right;">
+              <div class="status-label">Leak Detection</div>
+              <div style="font-size:1.15rem; font-weight:700;" id="outLeak">—</div>
+            </div>
+          </div>
+
+          <div class="kpi-grid">
+            <div class="kpi">
+              <div class="k-label">Anomaly Status</div>
+              <div class="k-val" id="outAnomaly">—</div>
+              <div class="k-sub" id="outAnomalyScore">Score: —</div>
+            </div>
+            <div class="kpi">
+              <div class="k-label">Fault Type</div>
+              <div class="k-val" id="outFault">—</div>
+              <div class="k-sub" id="outFaultConf">Confidence: —</div>
+            </div>
+            <div class="kpi">
+              <div class="k-label">Risk Level</div>
+              <div class="k-val" id="outRisk">—</div>
+              <div class="k-sub" id="outRiskConf">Confidence: —</div>
+            </div>
+            <div class="kpi">
+              <div class="k-label">Leak Section</div>
+              <div class="k-val" id="outSection">—</div>
+              <div class="k-sub" id="outSectionConf">Conditional model</div>
+            </div>
+          </div>
+
+          <div class="advice-box">
+            <div class="a-title">Advisory Maintenance Recommendation</div>
+            <p id="outAdvice">Enter sensor readings or start an ESP32 simulation to view predictions and advisory actions.</p>
+          </div>
+
+          <h2 style="font-size:0.9rem; color:var(--muted); margin-bottom:10px;">Engineered Rolling Features (Window = 5)</h2>
+          <div class="features-grid">
+            <div class="feat-box">
+              <div class="f-name">Flow Rolling Mean</div>
+              <div class="f-val" id="fFlow">—</div>
+            </div>
+            <div class="feat-box">
+              <div class="f-name">Pressure Rolling Mean</div>
+              <div class="f-val" id="fPress">—</div>
+            </div>
+            <div class="feat-box">
+              <div class="f-name">Vibration Rolling Std</div>
+              <div class="f-val" id="fVib">—</div>
+            </div>
+            <div class="feat-box">
+              <div class="f-name">Pressure Change</div>
+              <div class="f-val" id="fDiff">—</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Recent History -->
+      <div class="card" style="margin-top:20px;">
+        <h2>Recent Prediction History</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Time</th>
+                <th>Flow</th>
+                <th>Pressure</th>
+                <th>Vibration</th>
+                <th>Tank</th>
+                <th>Status</th>
+                <th>Fault Type</th>
+                <th>Risk</th>
+                <th>Section</th>
+              </tr>
+            </thead>
+            <tbody id="historyBody">
+              <tr><td colspan="9" style="color:var(--muted); text-align:center;">No predictions yet.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODEL PERFORMANCE TAB -->
+    <section id="viewPerf" class="hidden">
+      <div class="card">
+        <h2>Held-Out Test Set Metrics</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Model</th>
+                <th>Samples</th>
+                <th>Accuracy</th>
+                <th>Precision</th>
+                <th>Recall</th>
+                <th>Macro F1</th>
+                <th>FPR</th>
+                <th>FNR</th>
+              </tr>
+            </thead>
+            <tbody id="metricsBody">
+              <tr><td colspan="8" style="color:var(--muted);">Loading metrics...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="charts-grid" id="chartsGrid"></div>
+    </section>
+  </div>
+
+  <script>
+    let simTimer = null;
+    let simQueue = [];
+    let simIndex = 0;
+    let metricsLoaded = false;
+
+    function switchTab(tab) {
+      const live = document.getElementById('viewLive');
+      const perf = document.getElementById('viewPerf');
+      document.getElementById('tabLive').classList.toggle('active', tab === 'live');
+      document.getElementById('tabPerf').classList.toggle('active', tab === 'perf');
+      live.classList.toggle('hidden', tab !== 'live');
+      perf.classList.toggle('hidden', tab !== 'perf');
+      if (tab === 'perf' && !metricsLoaded) loadMetrics();
+    }
+
+    function applyPreset(flow, pressure, vibration, tank) {
+      document.getElementById('flow').value = flow;
+      document.getElementById('pressure').value = pressure;
+      document.getElementById('vibration').value = vibration;
+      document.getElementById('tank').value = tank;
+    }
+
+    function showError(msg) {
+      const box = document.getElementById('errorBox');
+      if (!msg) { box.style.display = 'none'; box.textContent = ''; return; }
+      box.textContent = msg;
+      box.style.display = 'block';
+    }
+
+    function renderPrediction(data) {
+      document.getElementById('bufferPill').textContent = `Buffer: ${data.buffer_size} / 5`;
+      document.getElementById('outTimestamp').textContent = data.timestamp;
+
+      const banner = document.getElementById('statusBanner');
+      banner.className = `status-banner ${data.system_status}`;
+      document.getElementById('outStatus').textContent = data.system_status;
+      document.getElementById('outLeak').textContent = data.leak_status === 1 ? 'Leak Detected' : 'No Leak';
+
+      document.getElementById('outAnomaly').textContent = data.anomaly_status === 1 ? 'Abnormal (1)' : 'Normal (0)';
+      document.getElementById('outAnomalyScore').textContent = `Score: ${data.anomaly_score}`;
+
+      document.getElementById('outFault').textContent = data.fault_type;
+      document.getElementById('outFaultConf').textContent = `Confidence: ${(data.fault_confidence * 100).toFixed(1)}%`;
+
+      document.getElementById('outRisk').textContent = data.risk_level;
+      document.getElementById('outRiskConf').textContent = `Confidence: ${(data.risk_confidence * 100).toFixed(1)}%`;
+
+      document.getElementById('outSection').textContent = data.leak_section;
+      document.getElementById('outSectionConf').textContent =
+        data.location_confidence !== null ? `Confidence: ${(data.location_confidence * 100).toFixed(1)}%` : 'No active leak';
+
+      document.getElementById('outAdvice').textContent = data.maintenance_action;
+
+      const fe = data.engineered_features;
+      document.getElementById('fFlow').textContent = fe.Flow_Rolling_Mean_L_min.toFixed(2);
+      document.getElementById('fPress').textContent = fe.Pressure_Rolling_Mean_bar.toFixed(3);
+      document.getElementById('fVib').textContent = fe.Vibration_Rolling_Std_g.toFixed(3);
+      document.getElementById('fDiff').textContent = fe.Pressure_Change_bar.toFixed(3);
+    }
+
+    async function runPredict(payload) {
+      showError('');
+      const resp = await fetch('/api/predict', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload),
+      });
+      const data = await resp.json();
+      if (!resp.ok) {
+        showError(data.detail || 'Prediction request failed.');
+        return null;
+      }
+      renderPrediction(data);
+      refreshHistory();
+      return data;
+    }
+
+    async function submitPrediction(event) {
+      event.preventDefault();
+      await runPredict({
+        Flow_Rate_L_min: parseFloat(document.getElementById('flow').value),
+        Pressure_bar: parseFloat(document.getElementById('pressure').value),
+        Vibration_g: parseFloat(document.getElementById('vibration').value),
+        Tank_Low_Switch: parseInt(document.getElementById('tank').value, 10),
+      });
+    }
+
+    async function refreshHistory() {
+      const resp = await fetch('/api/history');
+      const data = await resp.json();
+      const tbody = document.getElementById('historyBody');
+      if (!data.history.length) {
+        tbody.innerHTML = '<tr><td colspan="9" style="color:var(--muted); text-align:center;">No predictions yet.</td></tr>';
+        return;
+      }
+      tbody.innerHTML = data.history.slice(0, 15).map(row => `
+        <tr>
+          <td>${row.timestamp}</td>
+          <td>${row.input.Flow_Rate_L_min.toFixed(2)}</td>
+          <td>${row.input.Pressure_bar.toFixed(3)}</td>
+          <td>${row.input.Vibration_g.toFixed(3)}</td>
+          <td>${row.input.Tank_Low_Switch === 1 ? 'LOW' : 'OK'}</td>
+          <td><span class="badge ${row.system_status}">${row.system_status}</span></td>
+          <td>${row.fault_type}</td>
+          <td>${row.risk_level}</td>
+          <td>${row.leak_section}</td>
+        </tr>
+      `).join('');
+    }
+
+    async function resetSystem() {
+      stopSimulation();
+      await fetch('/api/reset', { method: 'POST' });
+      document.getElementById('bufferPill').textContent = 'Buffer: 0 / 5';
+      document.getElementById('outTimestamp').textContent = 'Buffer cleared';
+      document.getElementById('statusBanner').className = 'status-banner';
+      ['outStatus', 'outLeak', 'outAnomaly', 'outFault', 'outRisk', 'outSection', 'fFlow', 'fPress', 'fVib', 'fDiff']
+        .forEach(id => document.getElementById(id).textContent = '—');
+      document.getElementById('outAdvice').textContent = 'Rolling buffer cleared. Ready for new sensor readings.';
+      document.getElementById('simStatus').textContent = '';
+      showError('');
+      refreshHistory();
+    }
+
+    async function startSimulation() {
+      stopSimulation();
+      const scenario = document.getElementById('simScenario').value;
+      const resp = await fetch(`/api/simulate/${encodeURIComponent(scenario)}`);
+      const data = await resp.json();
+      if (!resp.ok) { showError(data.detail || 'Simulation failed.'); return; }
+
+      await fetch('/api/reset', { method: 'POST' });
+      simQueue = data.readings;
+      simIndex = 0;
+      document.getElementById('simStartBtn').disabled = true;
+      document.getElementById('simStopBtn').disabled = false;
+
+      const step = async () => {
+        if (simIndex >= simQueue.length) {
+          document.getElementById('simStatus').textContent = `Completed ${data.run_id} (${scenario}).`;
+          stopSimulation();
+          return;
+        }
+        const r = simQueue[simIndex++];
+        applyPreset(r.Flow_Rate_L_min, r.Pressure_bar, r.Vibration_g, r.Tank_Low_Switch);
+        const pred = await runPredict({
+          Timestamp: r.Timestamp,
+          Flow_Rate_L_min: r.Flow_Rate_L_min,
+          Pressure_bar: r.Pressure_bar,
+          Vibration_g: r.Vibration_g,
+          Tank_Low_Switch: r.Tank_Low_Switch,
+        });
+        if (pred) {
+          const match = pred.fault_type === r.actual_fault ? 'MATCH' : 'MISMATCH';
+          document.getElementById('simStatus').textContent =
+            `${data.run_id} [${simIndex}/${simQueue.length}] Actual: ${r.actual_fault} | Pred: ${pred.fault_type} (${match})`;
+        }
+      };
+
+      await step();
+      simTimer = setInterval(step, 1000);
+    }
+
+    function stopSimulation() {
+      if (simTimer) { clearInterval(simTimer); simTimer = null; }
+      document.getElementById('simStartBtn').disabled = false;
+      document.getElementById('simStopBtn').disabled = true;
+    }
+
+    async function loadMetrics() {
+      const resp = await fetch('/api/metrics');
+      const data = await resp.json();
+      const models = data.metrics.models || {};
+      const tbody = document.getElementById('metricsBody');
+      tbody.innerHTML = Object.entries(models).map(([name, info]) => {
+        const t = info.test || {};
+        return `
+          <tr>
+            <td style="font-weight:600;">${name.replace('_', ' ')}</td>
+            <td>${t.samples ?? '-'}</td>
+            <td>${(t.accuracy ?? 0).toFixed(4)}</td>
+            <td>${(t.precision ?? 0).toFixed(4)}</td>
+            <td>${(t.recall ?? 0).toFixed(4)}</td>
+            <td>${(t.macro_f1 ?? 0).toFixed(4)}</td>
+            <td>${(t.false_positive_rate ?? 0).toFixed(4)}</td>
+            <td>${(t.false_negative_rate ?? 0).toFixed(4)}</td>
+          </tr>
+        `;
+      }).join('');
+
+      const chartsGrid = document.getElementById('chartsGrid');
+      chartsGrid.innerHTML = (data.figures || []).map(fname => `
+        <div class="chart-card">
+          <h3>${fname.replace('.png', '').replace(/_/g, ' ')}</h3>
+          <img src="/figures/${fname}" alt="${fname}" loading="lazy" />
+        </div>
+      `).join('');
+      metricsLoaded = true;
+    }
+  </script>
+</body>
+</html>
